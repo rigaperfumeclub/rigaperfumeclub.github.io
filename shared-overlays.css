@@ -83,7 +83,7 @@
   padding: 24px 28px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
 }
 
 .ov-header-block { padding-right: 40px; }
@@ -97,7 +97,7 @@
 .ov-photo-title {
   margin: 4px 0 0;
   font-family: "Lora", Georgia, serif;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 400;
   line-height: 1.15;
   letter-spacing: -0.015em;
@@ -207,13 +207,13 @@
   text-underline-offset: 3px;
 }
 
-.ov-note-sep { color: var(--border-strong); font-size: 12px; }
+.ov-note-sep { color: var(--ink-3); font-size: 12px; }
 
 /* Real Fragrantica accord bars */
 .ov-accords {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 8px;
 }
 
 .ov-acc-row {
@@ -423,7 +423,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 12px;
+  padding: 8px 12px;
   border-radius: 8px;
   background: var(--raised);
   font-size: 13px;
@@ -431,7 +431,7 @@
 }
 
 .ov-undo-bar button {
-  padding: 4px 10px;
+  padding: 4px 8px;
   border: 1px solid var(--border-strong);
   border-radius: 6px;
   background: var(--card);
@@ -447,7 +447,7 @@
   align-items: center;
   padding: 8px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 12px;
   background: var(--bg);
 }
 
@@ -511,7 +511,7 @@
   color: var(--ink-2);
 }
 
-.ov-total-row strong { font-size: 18px; font-weight: 500; color: var(--ink); }
+.ov-total-row strong { font-size: 20px; font-weight: 500; color: var(--ink); }
 
 .ov-avail-note {
   margin: -6px 0 0;
@@ -523,7 +523,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 10px 12px;
+  padding: 12px 12px;
   border-radius: 8px;
   border: 1px solid var(--border-strong);
   background: var(--bg);
@@ -624,7 +624,7 @@
   z-index: 80;
   background: var(--ink);
   color: var(--card);
-  padding: 10px 16px;
+  padding: 12px 16px;
   border-radius: 8px;
   font-size: 13px;
   pointer-events: none;
@@ -642,19 +642,19 @@
   }
   .ov-photo-grid { grid-template-columns: 1fr; }
   .ov-photo-media {
-    padding: 14px 16px;
+    padding: 16px 16px;
     border-right: 0;
     border-bottom: 1px solid var(--border);
   }
   .ov-photo-media img { max-height: 162px; }
-  .ov-photo-info { padding: 16px 16px 0; gap: 14px; }
+  .ov-photo-info { padding: 16px 16px 0; gap: 16px; }
   .ov-photo-title { font-size: 24px; }
   .ov-photo-actions {
     position: sticky;
     bottom: 0;
     z-index: 5;
     margin: 0 -16px;
-    padding: 12px 16px 14px;
+    padding: 12px 16px 16px;
     background: var(--card);
     border-top: 1px solid var(--border);
   }

@@ -212,6 +212,11 @@ export function getWhatsAppOrderUrl(text) {
   return `https://wa.me/${WHATSAPP_PARTS.join("")}?text=${encodeURIComponent(text)}`;
 }
 
+/** "Осень, зима": one phrase, so only the first season is capitalised. */
+export function formatSeasons(seasons, names = {}) {
+  return seasons.map((s, i) => (i ? (names[s] || s).toLowerCase() : names[s] || s)).join(", ");
+}
+
 export function formatEuro(amount) {
   const value = Number.isInteger(amount) ? String(amount) : amount.toFixed(2).replace(/\.00$/, "");
   return `${value} €`;

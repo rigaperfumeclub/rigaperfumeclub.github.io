@@ -3,6 +3,7 @@ import {
   computeDecantBag,
   formatEuro,
   formatInspiredText,
+  formatSeasons,
   formatTitle,
   getChannelDirectUrl,
   getChannelUrl,
@@ -271,7 +272,7 @@ export function mountSharedOverlays(getState, onChange) {
     }
     const seasons = item.seasons || [];
     if (seasons.length > 0) {
-      const seasonText = seasons.map((s) => d.seasons?.[s] || s).join(", ");
+      const seasonText = formatSeasons(seasons, d.seasons);
       cells.push(`
         <div class="ov-wear-cell">
           <span class="ov-block-label">${esc(d.wearSeasons)}</span>
