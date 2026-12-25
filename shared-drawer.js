@@ -11,9 +11,9 @@ import {
   getLocalizedField,
   getWhatsAppOrderUrl,
   resolveInspiredAction,
-} from "./catalog-utils.js?v=ca13db33f2";
-import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js?v=ca13db33f2";
-import { translateAccord, translateNote } from "./notes-i18n.js?v=ca13db33f2";
+} from "./catalog-utils.js?v=2107595745";
+import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js?v=2107595745";
+import { translateAccord, translateNote } from "./notes-i18n.js?v=2107595745";
 
 /**
  * Shared accessible native fragrance profile modal (studio bottle + verified Top/Heart/Base pyramid

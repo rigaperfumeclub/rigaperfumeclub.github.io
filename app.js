@@ -11,7 +11,7 @@ import {
   getLocalizedField,
   resolveInspiredAction,
   resolveModalCloseMode,
-} from "./catalog-utils.js?v=ca13db33f2";
+} from "./catalog-utils.js?v=2107595745";
 import {
   ACCORD_KEYS,
   I18N,
@@ -20,8 +20,8 @@ import {
   loadBag,
   saveBag,
   saveLang,
-} from "./i18n.js?v=ca13db33f2";
-import { mountSharedOverlays } from "./shared-drawer.js?v=ca13db33f2";
+} from "./i18n.js?v=2107595745";
+import { mountSharedOverlays } from "./shared-drawer.js?v=2107595745";
 
 const LANGS = ["en", "lv", "ru"];
 const SORT_KEYS = ["sortPopular", "sortRating", "sortDna", "sortBrand", "sortNewest", "sortName"];
