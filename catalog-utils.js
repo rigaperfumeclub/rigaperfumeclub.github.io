@@ -204,6 +204,14 @@ export function getChannelDirectUrl(lang = "en") {
   return `https://t.me/${handle}?direct`;
 }
 
+// The owner's own number, published by his decision; in parts so that simple number harvesters miss it
+const WHATSAPP_PARTS = ["371", "2207", "7005"];
+
+/** WhatsApp accepts ready text in the link, so the buyer only has to press send. */
+export function getWhatsAppOrderUrl(text) {
+  return `https://wa.me/${WHATSAPP_PARTS.join("")}?text=${encodeURIComponent(text)}`;
+}
+
 export function formatEuro(amount) {
   const value = Number.isInteger(amount) ? String(amount) : amount.toFixed(2).replace(/\.00$/, "");
   return `${value} €`;

@@ -593,6 +593,17 @@
   font-weight: 500;
 }
 
+.ov-wa-btn {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+
 .ov-ghost {
   height: 40px;
   padding: 0 12px;

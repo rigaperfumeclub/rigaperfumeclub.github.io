@@ -8,6 +8,7 @@ import {
   getChannelUrl,
   getLocalizedField,
   getTopPopularItems,
+  getWhatsAppOrderUrl,
   resolveInspiredAction,
 } from "./catalog-utils.js";
 import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js";
@@ -87,6 +88,7 @@ export function mountSharedOverlays(getState, onChange) {
             <a class="ov-tg-direct-link" id="ovTgDirectLink" href="#" target="_blank" rel="noopener noreferrer"></a>
           </div>
           <button type="button" class="ov-primary" id="ovSendTgBtn"></button>
+          <a class="ov-secondary ov-wa-btn" id="ovSendWaBtn" href="#" target="_blank" rel="noopener noreferrer"></a>
           <div class="ov-foot-row">
             <button type="button" class="ov-secondary" id="ovCopyBtn"></button>
             <button type="button" class="ov-ghost" id="ovClearBtn"></button>
@@ -432,6 +434,9 @@ export function mountSharedOverlays(getState, onChange) {
     document.getElementById("ovTotalVal").textContent = formatEuro(summary.totalEur);
     document.getElementById("ovAvailNote").textContent = d.availabilityNote;
     document.getElementById("ovSendTgBtn").textContent = d.sendTelegram;
+    const waBtn = document.getElementById("ovSendWaBtn");
+    waBtn.textContent = d.sendWhatsApp;
+    waBtn.href = getWhatsAppOrderUrl(buildDecantOrderMessage(st.bag, st.items, st.lang));
     document.getElementById("ovCopyBtn").textContent = d.copyOnly;
     document.getElementById("ovClearBtn").textContent = d.clearList;
   }
