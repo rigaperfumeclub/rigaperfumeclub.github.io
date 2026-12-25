@@ -28,7 +28,6 @@ function readFiltersFromUrl() {
   const p = new URLSearchParams(window.location.search);
   const validSorts = new Set(["popular", "rating", "dna", "brand", "newest", "name"]);
   return {
-    section: p.get("tab") === "bundles" ? "bundles" : "catalog",
     query: p.get("q") || "",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
     accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
@@ -45,7 +44,6 @@ const state = {
   items: [],
   assetPrefix: "",
   lang: detectLang(),
-  section: initialUrl.section,
   query: initialUrl.query,
   weather: initialUrl.weather,
   accord: initialUrl.accord,
@@ -66,7 +64,7 @@ function buildUrl() {
     else url.searchParams.set(k, v);
   };
   url.searchParams.set("lang", state.lang);
-  setOrDel("tab", state.section, "catalog");
+  url.searchParams.delete("tab");
   setOrDel("q", state.query.trim(), "");
   setOrDel("weather", state.weather, "all");
   setOrDel("accord", state.accord, "all");
@@ -109,7 +107,6 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyNoteFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
-      setSection("catalog");
       state.weather = "all";
       state.accord = "all";
       state.dnaHouse = "all";
@@ -124,7 +121,6 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyInspiredFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
-      setSection("catalog");
       state.weather = "all";
       state.accord = "all";
       state.brand = "all";
@@ -168,10 +164,6 @@ const overlays = mountSharedOverlays(
 );
 
 function scrollToHowTo() {
-  if (state.section !== "catalog") {
-    setSection("catalog");
-    syncUrl(false);
-  }
   const target = document.getElementById("howToOrder");
   if (target) target.scrollIntoView({ behavior: "smooth" });
 }
@@ -268,19 +260,6 @@ function getDynamicHeading() {
   return dict.pageTitle;
 }
 
-function setSection(section) {
-  state.section = section === "bundles" ? "bundles" : "catalog";
-  document.getElementById("catalogSection").hidden = state.section !== "catalog";
-  document.getElementById("bundlesSection").hidden = state.section !== "bundles";
-
-  document.querySelectorAll(".nav-tab").forEach((btn) => {
-    const active = btn.dataset.section === state.section;
-    btn.classList.toggle("active", active);
-    if (active) btn.setAttribute("aria-current", "page");
-    else btn.removeAttribute("aria-current");
-  });
-}
-
 function renderStatic() {
   const dict = d();
   document.documentElement.lang = state.lang;
@@ -293,8 +272,6 @@ function renderStatic() {
   document.getElementById("brandSelect").setAttribute("aria-label", dict.brandLabel);
 
   document.getElementById("navCatalogBtn").textContent = dict.navCatalog;
-  document.getElementById("navBundlesLabel").textContent = dict.navBundles;
-  document.getElementById("navBundlesSoon").textContent = dict.soonTag;
   document.getElementById("navHowToLink").textContent = dict.navHowTo;
   document.getElementById("mobileHowToLink").textContent = `${dict.navHowTo} ↓`;
 
@@ -304,12 +281,6 @@ function renderStatic() {
   document.getElementById("howToTitle").textContent = dict.howToTitle;
   document.getElementById("howToSteps").innerHTML = dict.howToSteps.map((s) => `<li>${esc(s)}</li>`).join("");
   document.getElementById("howToDelivery").textContent = dict.howToDelivery;
-
-  document.getElementById("bundlesTitle").textContent = dict.bundlesTitle;
-  document.getElementById("bundlesSub").textContent = dict.bundlesSub;
-  document.getElementById("bundlesEmptyTitle").textContent = dict.bundlesEmptyTitle;
-  document.getElementById("bundlesEmptyDesc").textContent = dict.bundlesEmptyDesc;
-  document.getElementById("bundlesCtaBtn").textContent = dict.bundlesCta;
 
   const handle = CHANNEL_HANDLES[state.lang] || CHANNEL_HANDLES.en;
   const chLink = document.getElementById("channelLink");
@@ -581,16 +552,12 @@ function resetFilters() {
 function bind() {
   document.getElementById("brandHome").addEventListener("click", (e) => {
     e.preventDefault();
-    setSection("catalog");
     resetFilters();
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
-  document.querySelectorAll(".nav-tab").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      setSection(btn.dataset.section);
-      syncUrl(false);
-    });
+  document.getElementById("navCatalogBtn").addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   document.getElementById("navHowToLink").addEventListener("click", (e) => {
@@ -601,12 +568,6 @@ function bind() {
   document.getElementById("mobileHowToLink").addEventListener("click", (e) => {
     e.preventDefault();
     scrollToHowTo();
-  });
-
-  document.getElementById("bundlesCtaBtn").addEventListener("click", () => {
-    setSection("catalog");
-    syncUrl(false);
-    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   document.querySelectorAll(".lang-seg button").forEach((btn) => {
@@ -737,14 +698,12 @@ function bind() {
   // Full popstate sync: restores BOTH modal AND all filters so URL and UI always match!
   window.addEventListener("popstate", () => {
     const next = readFiltersFromUrl();
-    state.section = next.section;
     state.weather = next.weather;
     state.accord = next.accord;
     state.dnaHouse = next.dnaHouse;
     state.brand = next.brand;
     state.sort = next.sort;
     syncSearchInputs(next.query);
-    setSection(state.section);
     renderStatic();
     renderSidebar();
     renderGrid();
@@ -768,7 +727,6 @@ function bind() {
       e.key === "/" &&
       document.activeElement?.tagName !== "INPUT" &&
       document.activeElement?.tagName !== "TEXTAREA" &&
-      state.section === "catalog" &&
       !overlays.isAnyOpen() &&
       !document.getElementById("sidebar").classList.contains("open")
     ) {
@@ -790,7 +748,9 @@ async function loadCatalog() {
   }
 
   syncSearchInputs(state.query);
-  setSection(state.section);
+  if (new URLSearchParams(window.location.search).has("tab")) {
+    syncUrl(false);
+  }
   renderStatic();
   renderSidebar();
   renderGrid();
