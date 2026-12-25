@@ -180,17 +180,6 @@ for (const [accKey, tr] of Object.entries(ACCORD_DICT)) {
   registerNoteEquiv([accKey.replaceAll("_", " "), tr?.en, tr?.ru, tr?.lv]);
 }
 
-export function getMinDecantPrice(items = []) {
-  let min = Infinity;
-  for (const it of items) {
-    const p2 = Number(it?.prices?.["2ml"]);
-    const p5 = Number(it?.prices?.["5ml"]);
-    if (p2 > 0 && p2 < min) min = p2;
-    if (p5 > 0 && p5 < min) min = p5;
-  }
-  return Number.isFinite(min) ? min : 1;
-}
-
 export function getTopPopularItems(items = [], count = 3) {
   return [...items]
     .sort((a, b) => {

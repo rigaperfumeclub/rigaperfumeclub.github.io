@@ -17,7 +17,6 @@ export const I18N = {
     navCatalog: "Catalog",
     navHowTo: "How to order",
     pageTitle: "Decant catalog",
-    introLine: (minPrice) => `Selling my personal collection · 2 & 5 ml spray decants, from ${minPrice}`,
     howToTitle: "How to order",
     howToSteps: [
       "Pick 2 or 5 ml — scents go straight into your cart. Spray vial with a printed label.",
@@ -112,7 +111,6 @@ export const I18N = {
     navCatalog: "Katalogs",
     navHowTo: "Kā pasūtīt",
     pageTitle: "Dekantu katalogs",
-    introLine: (minPrice) => `Izpārdodu personīgo kolekciju · 2 un 5 ml dekanti ar izsmidzinātāju, no ${minPrice}`,
     howToTitle: "Kā pasūtīt",
     howToSteps: [
       "Izvēlieties 2 vai 5 ml — aromāti tiks pievienoti grozam. Flakons ar izsmidzinātāju un drukātu nosaukumu.",
@@ -207,7 +205,6 @@ export const I18N = {
     navCatalog: "Каталог",
     navHowTo: "Как заказать",
     pageTitle: "Каталог отливантов",
-    introLine: (minPrice) => `Распродаю личную коллекцию · отливанты 2 и 5 мл со спреем, от ${minPrice}`,
     howToTitle: "Как заказать",
     howToSteps: [
       "Выберите 2 или 5 мл — ароматы попадут в корзину. Флакон со спреем, подписан напечатанным названием.",

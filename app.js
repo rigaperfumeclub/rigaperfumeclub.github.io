@@ -7,7 +7,6 @@ import {
   formatEuro,
   getChannelUrl,
   getLocalizedField,
-  getMinDecantPrice,
   resolveInspiredAction,
   resolveModalCloseMode,
 } from "./catalog-utils.js";
@@ -274,9 +273,6 @@ function renderStatic() {
   document.getElementById("navCatalogBtn").textContent = dict.navCatalog;
   document.getElementById("navHowToLink").textContent = dict.navHowTo;
   document.getElementById("mobileHowToLink").textContent = `${dict.navHowTo} ↓`;
-
-  const minPrice = getMinDecantPrice(state.items);
-  document.getElementById("pageIntro").textContent = dict.introLine(formatEuro(minPrice, state.lang));
 
   document.getElementById("howToTitle").textContent = dict.howToTitle;
   document.getElementById("howToSteps").innerHTML = dict.howToSteps.map((s) => `<li>${esc(s)}</li>`).join("");
