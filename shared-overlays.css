@@ -63,7 +63,7 @@
 }
 
 .ov-photo-media {
-  background: #ffffff;
+  background: var(--card);
   padding: 32px;
   display: flex;
   align-items: center;
@@ -125,6 +125,13 @@
   text-underline-offset: 2px;
 }
 
+.ov-inspired-note {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
 .ov-block {
   display: flex;
   flex-direction: column;
@@ -132,8 +139,23 @@
 }
 
 .ov-block[hidden],
-.ov-wear-row[hidden] {
+.ov-wear-row[hidden],
+.ov-pyramid[hidden],
+.ov-flat-notes[hidden],
+.ov-inspired-note[hidden] {
   display: none !important;
+}
+
+.ov-flat-notes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--ink);
 }
 
 .ov-block-label {

@@ -5,6 +5,7 @@ import {
   extractOriginalHouse,
   filterAndSortDecants,
   formatEuro,
+  formatInspiredText,
   getChannelDirectUrl,
   getChannelUrl,
   getLocalizedField,
@@ -22,8 +23,20 @@ import {
 } from "./i18n.js";
 import { mountSharedOverlays } from "./shared-drawer.js";
 
+const LANGS = ["en", "lv", "ru"];
+const SORT_KEYS = ["sortPopular", "sortRating", "sortDna", "sortBrand", "sortNewest", "sortName"];
+
 function scrollBehavior() {
   return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+}
+
+function stableLabelHtml(getText, activeLang, align = "start") {
+  return `<span class="stable-label sl-${align}">${LANGS.map((l) => {
+    const text = getText(l);
+    return l === activeLang
+      ? `<span>${esc(text)}</span>`
+      : `<span aria-hidden="true">${esc(text)}</span>`;
+  }).join("")}</span>`;
 }
 
 function readFiltersFromUrl() {
@@ -31,7 +44,7 @@ function readFiltersFromUrl() {
   const validSorts = new Set(["popular", "rating", "dna", "brand", "newest", "name"]);
   const rawLang = (p.get("lang") || "").toLowerCase();
   return {
-    lang: ["en", "lv", "ru"].includes(rawLang) ? rawLang : "",
+    lang: LANGS.includes(rawLang) ? rawLang : "",
     query: p.get("q") || "",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
     accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
@@ -121,7 +134,6 @@ const overlays = mountSharedOverlays(
       state.dnaHouse = "all";
       state.brand = "all";
       syncSearchInputs(action.note);
-      // Replace the modal ?scent= entry with the filtered view so Back cleanly returns to pre-modal state!
       syncUrl(false);
       syncDocumentTitle();
       renderSidebar();
@@ -213,20 +225,19 @@ function buildCardActionsHtml(item) {
         return `
           <div class="pick-stepper" data-var-box="${vKey}">
             <button type="button" class="step-btn" data-step="${esc(item.id)}" data-var="${vKey}" data-delta="-1" aria-label="${esc(dict.ariaDecrease)}">−</button>
-            <span class="step-val mono" title="${esc(dict.ml(ml))}">${entry.qty}</span>
+            <span class="step-val num" title="${esc(dict.ml(ml))}">${entry.qty}</span>
             <button type="button" class="step-btn" data-step="${esc(item.id)}" data-var="${vKey}" data-delta="1" aria-label="${esc(dict.ariaIncrease)}">+</button>
           </div>`;
       }
       return `
-        <button type="button" class="pick-btn mono" data-pick="${esc(item.id)}" data-var="${vKey}">
-          <span><span class="pick-plus">+</span> ${esc(dict.ml(ml))}</span>
-          <span>${esc(formatEuro(price, state.lang))}</span>
+        <button type="button" class="pick-btn num" data-pick="${esc(item.id)}" data-var="${vKey}">
+          <span class="pick-vol"><span class="pick-plus">+</span> ${esc(dict.ml(ml))}</span>
+          <span class="pick-price">${esc(formatEuro(price))}</span>
         </button>`;
     })
     .join("");
 }
 
-/** Update ONLY the clicked card's action buttons; restore focus only when triggered from the grid (never steal focus from open modal!). */
 function updateCardActionsInPlace(id, variant, restoreFocus = true) {
   const item = state.items.find((i) => i.id === id);
   const card = document.querySelector(`.card[data-card-id="${CSS.escape(id)}"]`);
@@ -246,6 +257,7 @@ function updateCardActionsInPlace(id, variant, restoreFocus = true) {
 function getDnaHouseRows(dnaCounts) {
   const allCounts = new Map();
   for (const item of state.items) {
+    if (item.disputed) continue;
     const h = extractOriginalHouse(getLocalizedField(item.inspired_by, state.lang));
     allCounts.set(h, (allCounts.get(h) || 0) + 1);
   }
@@ -283,22 +295,29 @@ function renderStatic() {
   document.getElementById("closeSidebarBtn").setAttribute("aria-label", dict.ariaClose);
   document.getElementById("bagBtn").setAttribute("aria-label", dict.ariaCart);
   document.getElementById("brandSelect").setAttribute("aria-label", dict.brandLabel);
+  document.getElementById("dnaSelect").setAttribute("aria-label", dict.dnaLabel);
 
-  document.getElementById("navCatalogBtn").textContent = dict.navCatalog;
-  document.getElementById("navHowToLink").textContent = dict.navHowTo;
+  // Zero-shift header & sort labels: reserve exact grid width of the longest language
+  document.getElementById("navCatalogBtn").innerHTML = stableLabelHtml((l) => I18N[l].navCatalog, state.lang, "center");
+  document.getElementById("navHowToLink").innerHTML = stableLabelHtml((l) => I18N[l].navHowTo, state.lang, "start");
   document.getElementById("mobileHowToLink").textContent = `${dict.navHowTo} ↓`;
 
   document.getElementById("howToTitle").textContent = dict.howToTitle;
   document.getElementById("howToSteps").innerHTML = dict.howToSteps.map((s) => `<li>${esc(s)}</li>`).join("");
   document.getElementById("howToDelivery").textContent = dict.howToDelivery;
 
-  const handle = CHANNEL_HANDLES[state.lang] || CHANNEL_HANDLES.en;
   const chLink = document.getElementById("channelLink");
   chLink.href = getChannelUrl(state.lang);
-  chLink.textContent = `@${handle} ↗`;
+  chLink.innerHTML = stableLabelHtml((l) => `@${CHANNEL_HANDLES[l]} ↗`, state.lang, "end");
+
+  const directUrl = getChannelDirectUrl(state.lang);
   const contactBtn = document.getElementById("contactBtn");
-  contactBtn.href = getChannelDirectUrl(state.lang);
-  contactBtn.textContent = dict.contact;
+  contactBtn.href = directUrl;
+  contactBtn.innerHTML = stableLabelHtml((l) => I18N[l].contact, state.lang, "center");
+
+  const mobileContactBtn = document.getElementById("mobileContactBtn");
+  mobileContactBtn.href = directUrl;
+  mobileContactBtn.textContent = dict.contact;
 
   const desktopSearch = document.getElementById("searchInput");
   const mobileSearch = document.getElementById("mobileSearchInput");
@@ -306,13 +325,13 @@ function renderStatic() {
   desktopSearch.setAttribute("aria-label", dict.search);
   mobileSearch.placeholder = dict.search;
   mobileSearch.setAttribute("aria-label", dict.search);
+
+  document.getElementById("sidebarTitle").textContent = dict.filters;
   document.getElementById("weatherHeading").textContent = dict.weatherLabel;
   document.getElementById("familyHeading").textContent = dict.familyLabel;
   document.getElementById("dnaHeading").textContent = dict.dnaLabel;
   document.getElementById("brandHeading").textContent = dict.brandLabel;
-  document.getElementById("sidebarMobileTitle").textContent = dict.filters;
-  document.getElementById("mobileFilterLabel").textContent = dict.filters;
-  document.getElementById("sortLabel").textContent = dict.sortLabel;
+  document.getElementById("mobileFilterLabel").innerHTML = stableLabelHtml((l) => I18N[l].filters, state.lang, "start");
   document.getElementById("resetBtn").textContent = dict.clearFilters;
 
   document.querySelectorAll(".lang-seg button").forEach((b) => {
@@ -320,6 +339,12 @@ function renderStatic() {
     b.classList.toggle("active", active);
     b.setAttribute("aria-pressed", String(active));
   });
+
+  document.getElementById("sortLabel").innerHTML = stableLabelHtml((l) => I18N[l].sortLabel, state.lang, "end");
+  const sizer = document.getElementById("sortSelectSizer");
+  if (!sizer.hasChildNodes()) {
+    sizer.innerHTML = LANGS.flatMap((l) => SORT_KEYS.map((k) => `<span>${esc(I18N[l][k])}</span>`)).join("");
+  }
 
   const sortSel = document.getElementById("sortSelect");
   sortSel.innerHTML = `
@@ -405,43 +430,47 @@ function renderSidebar() {
     return `
       <button type="button" class="facet-row ${state.accord === acc ? "active" : ""}" data-accord="${acc}" ${count === 0 && state.accord !== acc ? "disabled" : ""}>
         <span class="facet-name">${esc(dict.accords[acc])}</span>
-        <span class="facet-count mono">${count}</span>
+        <span class="facet-count num">${count}</span>
       </button>`;
   }).join("");
 
-  document.getElementById("dnaList").innerHTML = getDnaHouseRows(counts.dna)
-    .map(([key, count]) => {
-      const label =
-        key === "all"
-          ? dict.all
-          : key === "other"
-            ? dict.otherNiche
-            : key === "original"
-              ? dict.originalScents
-              : key;
-      return `
-        <button type="button" class="facet-row ${state.dnaHouse === key ? "active" : ""}" data-dna="${esc(key)}" ${count === 0 && state.dnaHouse !== key ? "disabled" : ""}>
-          <span class="facet-name">${esc(label)}</span>
-          <span class="facet-count mono">${count}</span>
-        </button>`;
-    })
-    .join("");
-
   const allBrands = [...new Set(state.items.map((i) => i.brand))].sort((a, b) => a.localeCompare(b));
-  const sel = document.getElementById("brandSelect");
-  sel.innerHTML = `<option value="all">${esc(dict.all)} (${counts.brandsTotal})</option>`;
+  const brandSel = document.getElementById("brandSelect");
+  brandSel.innerHTML = `<option value="all">${esc(dict.all)} (${counts.brandsTotal})</option>`;
   for (const b of allBrands) {
     const c = counts.brands[b] || 0;
     if (c === 0 && state.brand !== b) continue;
     const opt = document.createElement("option");
     opt.value = b;
     opt.textContent = `${b} (${c})`;
-    sel.appendChild(opt);
+    brandSel.appendChild(opt);
   }
-  sel.value = state.brand;
+  brandSel.value = state.brand;
+
+  const dnaSel = document.getElementById("dnaSelect");
+  dnaSel.innerHTML = "";
+  for (const [key, count] of getDnaHouseRows(counts.dna)) {
+    if (key !== "all" && count === 0 && state.dnaHouse !== key) continue;
+    const label =
+      key === "all"
+        ? dict.all
+        : key === "other"
+          ? dict.otherNiche
+          : key === "original"
+            ? dict.originalScents
+            : key;
+    const opt = document.createElement("option");
+    opt.value = key;
+    opt.textContent = `${label} (${count})`;
+    dnaSel.appendChild(opt);
+  }
+  dnaSel.value = state.dnaHouse;
 
   const dirty = hasActiveFilters();
-  document.getElementById("resetBtn").hidden = !dirty;
+  const resetBtn = document.getElementById("resetBtn");
+  resetBtn.classList.toggle("is-inactive", !dirty);
+  resetBtn.tabIndex = dirty ? 0 : -1;
+  resetBtn.setAttribute("aria-hidden", String(!dirty));
   document.getElementById("mobileFilterDot").hidden = !dirty;
 }
 
@@ -488,30 +517,31 @@ function renderGrid() {
   empty.hidden = true;
   grid.innerHTML = list
     .map((item, idx) => {
-      const insp = getLocalizedField(item.inspired_by, state.lang);
+      const inspText = formatInspiredText(item, state.lang, { inGrid: true });
       const imgSrc = item.bottle_image || item.image;
       const rating = item.fragrantica_rating?.score;
-      const imgLoadAttrs = idx < 4 ? 'fetchpriority="high"' : idx < 10 ? "" : 'loading="lazy"';
+      // Visible photos are decoded with the page, otherwise every filter change flashes empty cards
+      const imgLoadAttrs = idx < 4 ? 'fetchpriority="high" decoding="sync"' : idx < 10 ? 'decoding="sync"' : 'loading="lazy" decoding="async"';
 
       let inspHtml = "";
-      if (insp) {
+      if (inspText) {
         const action = resolveInspiredAction(item, state.items, state.lang);
         if (action.mode === "none") {
-          inspHtml = `<span class="card-inspired-text">${esc(dict.inspiredPrefix)} ${esc(insp)}</span>`;
+          inspHtml = `<span class="card-inspired-text">${esc(inspText)}</span>`;
         } else {
-          inspHtml = `<button type="button" class="card-inspired-btn" data-insp-mode="${esc(action.mode)}" data-insp-val="${esc(action.value)}">${esc(dict.inspiredPrefix)} ${esc(insp)}</button>`;
+          inspHtml = `<button type="button" class="card-inspired-btn" data-insp-mode="${esc(action.mode)}" data-insp-val="${esc(action.value)}">${esc(inspText)}</button>`;
         }
       }
 
       return `
         <article class="card" data-card-id="${esc(item.id)}">
           <button type="button" class="card-media" data-open="${esc(item.id)}" aria-label="${esc(item.brand + " " + item.name)}">
-            <img src="${esc(imgSrc)}" alt="${esc(item.brand + " " + item.name)}" width="400" height="400" ${imgLoadAttrs} decoding="async" />
+            <img src="${esc(imgSrc)}" alt="${esc(item.brand + " " + item.name)}" width="400" height="400" ${imgLoadAttrs} />
           </button>
           <div class="card-head">
             <div class="card-brand-row">
               <p class="card-brand">${esc(item.brand)}</p>
-              ${rating ? `<span class="card-rating mono" title="Fragrantica">★ ${rating.toFixed(1)}</span>` : ""}
+              ${rating ? `<span class="card-rating num" title="Fragrantica">★ ${rating.toFixed(1)}</span>` : ""}
             </div>
             <h2 class="card-name">
               <button type="button" class="card-name-btn" data-open="${esc(item.id)}">${esc(item.name)}</button>
@@ -525,13 +555,13 @@ function renderGrid() {
 }
 
 function renderBagButton() {
-  const dict = d();
   const s = computeDecantBag(state.bag, state.items);
   const btn = document.getElementById("bagBtn");
-  document.getElementById("bagBtnLabel").textContent = dict.cart;
+  document.getElementById("bagBtnLabel").innerHTML = stableLabelHtml((l) => I18N[l].cart, state.lang, "start");
   btn.classList.toggle("has-items", s.totalVials > 0);
-  document.getElementById("bagBtnMeta").textContent =
-    s.totalVials > 0 ? `${s.totalVials} · ${formatEuro(s.totalEur, state.lang)}` : "0";
+  document.getElementById("bagBtnMeta").innerHTML = s.totalVials > 0
+    ? `${s.totalVials}<span class="cart-sum"> · ${esc(formatEuro(s.totalEur))}</span>`
+    : "0";
 }
 
 function syncSearchInputs(val) {
@@ -636,17 +666,15 @@ function bind() {
     renderGrid();
   });
 
-  document.getElementById("dnaList").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-dna]");
-    if (!b || b.disabled) return;
-    state.dnaHouse = b.dataset.dna;
+  document.getElementById("brandSelect").addEventListener("change", (e) => {
+    state.brand = e.target.value;
     syncUrl(false);
     renderSidebar();
     renderGrid();
   });
 
-  document.getElementById("brandSelect").addEventListener("change", (e) => {
-    state.brand = e.target.value;
+  document.getElementById("dnaSelect").addEventListener("change", (e) => {
+    state.dnaHouse = e.target.value;
     syncUrl(false);
     renderSidebar();
     renderGrid();
@@ -670,7 +698,9 @@ function bind() {
     renderGrid();
   });
 
-  document.getElementById("resetBtn").addEventListener("click", resetFilters);
+  document.getElementById("resetBtn").addEventListener("click", () => {
+    if (hasActiveFilters()) resetFilters();
+  });
   document.getElementById("emptyReset").addEventListener("click", () => {
     if (state.loadError) loadCatalog();
     else resetFilters();
@@ -721,7 +751,6 @@ function bind() {
     if (open) overlays.openPhoto(open.dataset.open, { isDirect: false });
   });
 
-  // Full popstate sync: restores language, modal, AND all filters so URL and UI always match!
   window.addEventListener("popstate", () => {
     const next = readFiltersFromUrl();
     if (next.lang && next.lang !== state.lang) {
@@ -766,16 +795,6 @@ function bind() {
         return;
       }
     }
-    if (
-      e.key === "/" &&
-      document.activeElement?.tagName !== "INPUT" &&
-      document.activeElement?.tagName !== "TEXTAREA" &&
-      !overlays.isAnyOpen() &&
-      !sb.classList.contains("open")
-    ) {
-      e.preventDefault();
-      document.getElementById("searchInput").focus();
-    }
   });
 }
 
@@ -788,7 +807,9 @@ async function loadCatalog() {
     state.items = data.items || [];
     if (state.items.length > 0 && state.bag.length > 0) {
       const validIds = new Set(state.items.map((i) => i.id));
-      const pruned = state.bag.filter((b) => validIds.has(b.id) && b.qty > 0 && (b.variant === "2ml" || b.variant === "5ml"));
+      const pruned = state.bag.filter(
+        (b) => validIds.has(b.id) && b.qty > 0 && (b.variant === "2ml" || b.variant === "5ml"),
+      );
       if (pruned.length !== state.bag.length) {
         state.bag = pruned;
         saveBag(state.bag);

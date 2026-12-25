@@ -17,6 +17,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="fonts.css" />
   <link rel="stylesheet" href="shared-overlays.css" />
   <link rel="stylesheet" href="styles.css" />
@@ -24,28 +25,31 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" class="wordmark" id="brandHome">Riga Perfume Club</a>
+      <a href="#" class="wordmark" id="brandHome" aria-label="Riga Perfume Club">
+        <img class="wordmark-mark" src="logo-mark.svg" alt="" width="19" height="36" aria-hidden="true" />
+        <span class="wordmark-text">Riga Perfume Club</span>
+      </a>
 
       <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
-        <button type="button" class="nav-tab active" id="navCatalogBtn" aria-current="page">Catalog</button>
-        <a href="#howToOrder" class="nav-how-link" id="navHowToLink">How to order</a>
+        <button type="button" class="nav-tab active" id="navCatalogBtn" aria-current="page"></button>
+        <a href="#howToOrder" class="nav-how-link" id="navHowToLink"></a>
       </nav>
 
       <div class="topbar-right">
-        <a href="https://t.me/rigaperfumeclubeng" class="channel-link mono" id="channelLink" target="_blank" rel="noopener noreferrer">@rigaperfumeclubeng ↗</a>
+        <a href="https://t.me/rigaperfumeclubeng" class="channel-link num" id="channelLink" target="_blank" rel="noopener noreferrer"></a>
         <div class="lang-seg" id="langSeg" role="group" aria-label="Language">
           <button type="button" data-lang="en">EN</button>
           <button type="button" data-lang="lv">LV</button>
           <button type="button" data-lang="ru">RU</button>
         </div>
-        <a href="https://t.me/rigaperfumeclubeng?direct" class="contact-btn" id="contactBtn" target="_blank" rel="noopener noreferrer">Contact</a>
+        <a href="https://t.me/rigaperfumeclubeng?direct" class="contact-btn" id="contactBtn" target="_blank" rel="noopener noreferrer"></a>
         <button type="button" class="cart-btn" id="bagBtn" aria-label="Cart">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 8h12l1 12H5L6 8Z" />
             <path d="M9 8V6a3 3 0 0 1 6 0v2" />
           </svg>
-          <span class="cart-label" id="bagBtnLabel">Cart</span>
-          <span class="cart-meta mono" id="bagBtnMeta">0</span>
+          <span class="cart-label" id="bagBtnLabel"></span>
+          <span class="cart-meta num" id="bagBtnMeta">0</span>
         </button>
       </div>
     </div>
@@ -53,11 +57,14 @@
 
   <div class="shell" id="catalogSection">
     <aside class="sidebar" id="sidebar" aria-label="Filters">
-      <div class="sidebar-mobile-head">
-        <strong id="sidebarMobileTitle">Filters</strong>
-        <button type="button" class="icon-btn" id="closeSidebarBtn" aria-label="Close">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-        </button>
+      <div class="sidebar-head">
+        <strong class="sidebar-head-title" id="sidebarTitle">Filters</strong>
+        <div class="sidebar-head-actions">
+          <button type="button" class="reset-link is-inactive" id="resetBtn" tabindex="-1">Reset all</button>
+          <button type="button" class="icon-btn sidebar-close-btn" id="closeSidebarBtn" aria-label="Close">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
       </div>
 
       <div class="sidebar-scroll">
@@ -66,7 +73,6 @@
             <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
           </svg>
           <input type="search" id="searchInput" autocomplete="off" spellcheck="false" />
-          <kbd class="keycap mono">/</kbd>
         </div>
 
         <div class="facet-group">
@@ -75,21 +81,19 @@
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="brandHeading">Brand</p>
-          <select class="brand-select" id="brandSelect" aria-label="Brand"></select>
-        </div>
-
-        <div class="facet-group">
           <p class="facet-title" id="familyHeading">Scent family</p>
           <div class="facet-list" id="accordList"></div>
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="dnaHeading">Inspired by house</p>
-          <div class="facet-list" id="dnaList"></div>
+          <p class="facet-title" id="brandHeading">Brand</p>
+          <select class="facet-select" id="brandSelect" aria-label="Brand"></select>
         </div>
 
-        <button type="button" class="reset-link" id="resetBtn" hidden>Reset all</button>
+        <div class="facet-group">
+          <p class="facet-title" id="dnaHeading">Inspired by house</p>
+          <select class="facet-select" id="dnaSelect" aria-label="Inspired by house"></select>
+        </div>
       </div>
 
       <div class="sidebar-mobile-foot">
@@ -101,8 +105,11 @@
 
     <main class="main">
       <div class="main-head">
-        <div>
-          <h1 class="page-title" id="pageTitle">Decant catalog</h1>
+        <div class="main-title-block">
+          <div class="main-title-row">
+            <h1 class="page-title" id="pageTitle">Decant catalog</h1>
+            <a href="https://t.me/rigaperfumeclubeng?direct" class="mobile-contact-btn" id="mobileContactBtn" target="_blank" rel="noopener noreferrer">Contact</a>
+          </div>
           <div class="page-meta-row">
             <p class="page-sub" id="pageSub" aria-live="polite"></p>
             <a href="#howToOrder" class="mobile-howto-link" id="mobileHowToLink">How to order ↓</a>
@@ -122,8 +129,11 @@
               <span class="filter-dot" id="mobileFilterDot" hidden></span>
             </button>
             <label class="sort-wrap">
-              <span id="sortLabel">Sort</span>
-              <select id="sortSelect"></select>
+              <span class="sort-label" id="sortLabel"></span>
+              <span class="stable-select-wrap" id="sortSelectWrap">
+                <span class="stable-select-sizer" id="sortSelectSizer" aria-hidden="true"></span>
+                <select id="sortSelect"></select>
+              </span>
             </label>
           </div>
         </div>

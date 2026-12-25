@@ -2,6 +2,7 @@ import {
   buildDecantOrderMessage,
   computeDecantBag,
   formatEuro,
+  formatInspiredText,
   formatTitle,
   getChannelDirectUrl,
   getChannelUrl,
@@ -13,8 +14,8 @@ import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js";
 import { translateAccord, translateNote } from "./notes-i18n.js";
 
 /**
- * Shared accessible native fragrance profile modal (studio bottle + clickable Top/Heart/Base pyramid
- * + real Fragrantica accord bars + wear profile + Share) and Cart drawer (sync copy + iPhone fallback + Undo).
+ * Shared accessible native fragrance profile modal (studio bottle + verified Top/Heart/Base pyramid
+ * or flat card notes + real Fragrantica accord bars + wear profile + Share) and Cart drawer.
  */
 export function mountSharedOverlays(getState, onChange) {
   const root = document.createElement("div");
@@ -33,11 +34,13 @@ export function mountSharedOverlays(getState, onChange) {
               <p class="ov-photo-brand" id="ovPhotoBrand"></p>
               <h2 class="ov-photo-title" id="ovPhotoTitle"></h2>
               <div id="ovPhotoInspiredSlot"></div>
+              <p class="ov-inspired-note" id="ovPhotoDisclaimer" hidden></p>
             </div>
 
             <div class="ov-block" id="ovPyramidBlock">
               <p class="ov-block-label" id="ovPyramidLabel"></p>
               <dl class="ov-pyramid" id="ovPyramid"></dl>
+              <div class="ov-flat-notes" id="ovFlatNotes" hidden></div>
             </div>
 
             <div class="ov-block" id="ovAccordsBlock">
@@ -63,7 +66,7 @@ export function mountSharedOverlays(getState, onChange) {
         <div class="ov-drawer-head">
           <div>
             <h2 class="ov-drawer-title" id="ovBagTitle"></h2>
-            <p class="ov-drawer-sub mono" id="ovBagSub"></p>
+            <p class="ov-drawer-sub num" id="ovBagSub"></p>
           </div>
           <a href="#howToOrder" class="ov-drawer-howto" id="ovBagHowTo"></a>
           <button type="button" class="ov-close" id="ovBagClose" aria-label="Close">
@@ -75,12 +78,12 @@ export function mountSharedOverlays(getState, onChange) {
           <p class="ov-pickup" id="ovPickup"></p>
           <div class="ov-total-row">
             <span id="ovTotalLabel"></span>
-            <strong class="mono" id="ovTotalVal"></strong>
+            <strong class="num" id="ovTotalVal"></strong>
           </div>
           <p class="ov-avail-note" id="ovAvailNote"></p>
           <div class="ov-fallback-box" id="ovFallbackBox" hidden>
             <p class="ov-fallback-msg" id="ovFallbackMsg"></p>
-            <textarea class="ov-order-textarea mono" id="ovOrderTextarea" readonly></textarea>
+            <textarea class="ov-order-textarea num" id="ovOrderTextarea" readonly></textarea>
             <a class="ov-tg-direct-link" id="ovTgDirectLink" href="#" target="_blank" rel="noopener noreferrer"></a>
           </div>
           <button type="button" class="ov-primary" id="ovSendTgBtn"></button>
@@ -108,7 +111,6 @@ export function mountSharedOverlays(getState, onChange) {
   }
 
   function toast(msg) {
-    // Never show floating toast over the open Cart drawer where it could block buttons
     if (!document.getElementById("bagDrawerBackdrop").hidden) return;
     const el = document.getElementById("ovToast");
     el.textContent = msg;
@@ -127,9 +129,11 @@ export function mountSharedOverlays(getState, onChange) {
   }
 
   function trapFocus(container, e) {
-    const focusables = [...container.querySelectorAll(
-      'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
-    )].filter((el) => el.offsetParent !== null);
+    const focusables = [
+      ...container.querySelectorAll(
+        'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
+      ),
+    ].filter((el) => el.offsetParent !== null);
     if (focusables.length === 0) return;
     const first = focusables[0];
     const last = focusables[focusables.length - 1];
@@ -140,6 +144,15 @@ export function mountSharedOverlays(getState, onChange) {
       e.preventDefault();
       first.focus();
     }
+  }
+
+  function renderNoteButtons(notes, lang) {
+    return notes
+      .map((n) => {
+        const localized = translateNote(n, lang);
+        return `<button type="button" class="ov-note-btn" data-ov-note="${esc(localized)}">${esc(localized)}</button>`;
+      })
+      .join('<span class="ov-note-sep" aria-hidden="true">·</span>');
   }
 
   function renderPhoto(id, opts = {}) {
@@ -160,53 +173,63 @@ export function mountSharedOverlays(getState, onChange) {
     document.getElementById("ovPhotoBrand").textContent = item.brand;
     document.getElementById("ovPhotoTitle").textContent = item.name;
 
-    // Smart "Similar to ...": button only when >=2 scents match original or original house, else plain text
-    const insp = getLocalizedField(item.inspired_by, st.lang);
+    // A1 + A2 + A3: Honest similarity line + subtle disclaimer in modal only
+    const inspText = formatInspiredText(item, st.lang, { inGrid: false });
     const inspSlot = document.getElementById("ovPhotoInspiredSlot");
-    if (insp) {
+    const discEl = document.getElementById("ovPhotoDisclaimer");
+    if (inspText) {
       const action = resolveInspiredAction(item, st.items, st.lang);
       if (action.mode === "none") {
-        inspSlot.innerHTML = `<p class="ov-photo-inspired-text">${esc(d.inspiredPrefix)} ${esc(insp)}</p>`;
+        inspSlot.innerHTML = `<p class="ov-photo-inspired-text">${esc(inspText)}</p>`;
       } else {
-        inspSlot.innerHTML = `<button type="button" class="ov-photo-inspired" data-ov-insp-mode="${esc(action.mode)}" data-ov-insp-val="${esc(action.value)}">${esc(d.inspiredPrefix)} ${esc(insp)}</button>`;
+        inspSlot.innerHTML = `<button type="button" class="ov-photo-inspired" data-ov-insp-mode="${esc(action.mode)}" data-ov-insp-val="${esc(action.value)}">${esc(inspText)}</button>`;
       }
+      discEl.textContent = d.inspiredDisclaimer;
+      discEl.hidden = false;
     } else {
       inspSlot.innerHTML = "";
+      discEl.textContent = "";
+      discEl.hidden = true;
     }
 
-    // Native olfactory pyramid — hidden cleanly if unknown
+    // A4.2: Verified pyramid (Top/Heart/Base) OR flat Main notes directly from card_notes
     const pyr = item.pyramid || { top: [], heart: [], base: [] };
     const tiers = [
       [d.noteTop, pyr.top || []],
       [d.noteHeart, pyr.heart || []],
       [d.noteBase, pyr.base || []],
     ].filter(([, notes]) => notes.length > 0);
+    const cardNotes = item.card_notes || [];
 
     const pyrBlock = document.getElementById("ovPyramidBlock");
-    if (tiers.length > 0) {
+    const pyrEl = document.getElementById("ovPyramid");
+    const flatEl = document.getElementById("ovFlatNotes");
+
+    if (item.pyramid_verified !== false && tiers.length > 0) {
       pyrBlock.hidden = false;
       document.getElementById("ovPyramidLabel").textContent = d.pyramidTitle;
-      document.getElementById("ovPyramid").innerHTML = tiers
+      pyrEl.hidden = false;
+      flatEl.hidden = true;
+      pyrEl.innerHTML = tiers
         .map(
           ([label, notes]) => `
           <div class="ov-pyr-row">
             <dt>${esc(label)}</dt>
-            <dd>
-              ${notes
-                .map((n) => {
-                  const localized = translateNote(n, st.lang);
-                  return `<button type="button" class="ov-note-btn" data-ov-note="${esc(localized)}">${esc(localized)}</button>`;
-                })
-                .join('<span class="ov-note-sep" aria-hidden="true">·</span>')}
-            </dd>
+            <dd>${renderNoteButtons(notes, st.lang)}</dd>
           </div>`,
         )
         .join("");
+    } else if (cardNotes.length > 0) {
+      pyrBlock.hidden = false;
+      document.getElementById("ovPyramidLabel").textContent = d.mainNotesTitle;
+      pyrEl.hidden = true;
+      flatEl.hidden = false;
+      flatEl.innerHTML = renderNoteButtons(cardNotes, st.lang);
     } else {
       pyrBlock.hidden = true;
     }
 
-    // Real Fragrantica main accord bars — if pct is null/missing, show accord word cleanly without a bar!
+    // Real Fragrantica main accord bars
     const mainAccords = item.main_accords || [];
     const accBlock = document.getElementById("ovAccordsBlock");
     if (mainAccords.length > 0) {
@@ -241,7 +264,7 @@ export function mountSharedOverlays(getState, onChange) {
       cells.push(`
         <div class="ov-wear-cell">
           <span class="ov-block-label">${esc(d.ratingLabel)}</span>
-          <span class="ov-wear-val mono ov-nowrap">★ ${fr.score.toFixed(1)}${esc(votesFmt)}</span>
+          <span class="ov-wear-val num ov-nowrap">★ ${fr.score.toFixed(1)}${esc(votesFmt)}</span>
         </div>`);
     }
     const seasons = item.seasons || [];
@@ -285,14 +308,14 @@ export function mountSharedOverlays(getState, onChange) {
           return `
             <div class="ov-modal-stepper">
               <button type="button" data-ov-mstep="${esc(item.id)}" data-ov-var="${vKey}" data-ov-delta="-1" aria-label="${esc(d.ariaDecrease)}">−</button>
-              <span class="mono">${esc(d.ml(ml))} × ${entry.qty}</span>
+              <span class="num">${esc(d.ml(ml))} × ${entry.qty}</span>
               <button type="button" data-ov-mstep="${esc(item.id)}" data-ov-var="${vKey}" data-ov-delta="1" aria-label="${esc(d.ariaIncrease)}">+</button>
             </div>`;
         }
         return `
-          <button type="button" class="ov-decant-btn mono" data-ov-pick="${esc(item.id)}" data-ov-var="${vKey}">
+          <button type="button" class="ov-decant-btn num" data-ov-pick="${esc(item.id)}" data-ov-var="${vKey}">
             <span>+ ${esc(d.ml(ml))}</span>
-            <span>${esc(formatEuro(price, st.lang))}</span>
+            <span>${esc(formatEuro(price))}</span>
           </button>`;
       })
       .join("");
@@ -370,9 +393,9 @@ export function mountSharedOverlays(getState, onChange) {
                      <img class="ov-line-img" src="${esc(it.bottle_image || it.image)}" alt="${esc(formatTitle(it))}" width="44" height="44" loading="lazy" decoding="async" />
                      <div class="ov-line-main">
                        <p class="ov-line-name">${esc(formatTitle(it))}</p>
-                       <p class="ov-line-meta mono">${esc(formatEuro(p2, st.lang))}</p>
+                       <p class="ov-line-meta num">${esc(formatEuro(p2))}</p>
                      </div>
-                     <button type="button" class="ov-quick-add mono" data-ov-empty-add="${esc(it.id)}">+ ${esc(d.ml(2))}</button>
+                     <button type="button" class="ov-quick-add num" data-ov-empty-add="${esc(it.id)}">+ ${esc(d.ml(2))}</button>
                    </div>`;
                })
                .join("")}
@@ -393,11 +416,11 @@ export function mountSharedOverlays(getState, onChange) {
         <img class="ov-line-img" src="${esc(line.item.bottle_image || line.item.image)}" alt="${esc(formatTitle(line.item))}" width="44" height="44" loading="lazy" decoding="async" />
         <div class="ov-line-main">
           <p class="ov-line-name">${esc(formatTitle(line.item))}</p>
-          <p class="ov-line-meta mono">${esc(d.ml(line.ml))} · ${esc(formatEuro(line.lineTotal, st.lang))}</p>
+          <p class="ov-line-meta num">${esc(d.ml(line.ml))} · ${esc(formatEuro(line.lineTotal))}</p>
         </div>
         <div class="ov-qty">
           <button type="button" data-ov-qty="${esc(line.item.id)}" data-ov-var="${esc(line.variant)}" data-ov-delta="-1" aria-label="${esc(d.ariaDecrease)}">−</button>
-          <span class="mono">${line.qty}</span>
+          <span class="num">${line.qty}</span>
           <button type="button" data-ov-qty="${esc(line.item.id)}" data-ov-var="${esc(line.variant)}" data-ov-delta="1" aria-label="${esc(d.ariaIncrease)}">+</button>
         </div>
       </div>`,
@@ -406,7 +429,7 @@ export function mountSharedOverlays(getState, onChange) {
 
     document.getElementById("ovPickup").textContent = d.pickup;
     document.getElementById("ovTotalLabel").textContent = `${d.totalLabel} (${d.ml(summary.totalMl)})`;
-    document.getElementById("ovTotalVal").textContent = formatEuro(summary.totalEur, st.lang);
+    document.getElementById("ovTotalVal").textContent = formatEuro(summary.totalEur);
     document.getElementById("ovAvailNote").textContent = d.availabilityNote;
     document.getElementById("ovSendTgBtn").textContent = d.sendTelegram;
     document.getElementById("ovCopyBtn").textContent = d.copyOnly;
@@ -458,13 +481,16 @@ export function mountSharedOverlays(getState, onChange) {
     closePhoto({ skipHistoryNotify: true, skipFocusRestore: true });
     onChange({ type: "applyInspiredFromModal", mode, value: val });
   });
-  document.getElementById("ovPyramid").addEventListener("click", (e) => {
+  const onModalNoteClick = (e) => {
     const btn = e.target.closest("[data-ov-note]");
     if (!btn) return;
     const note = btn.dataset.ovNote;
     closePhoto({ skipHistoryNotify: true, skipFocusRestore: true });
     onChange({ type: "applyNoteFromModal", note });
-  });
+  };
+  document.getElementById("ovPyramid").addEventListener("click", onModalNoteClick);
+  document.getElementById("ovFlatNotes").addEventListener("click", onModalNoteClick);
+
   document.getElementById("ovPhotoActions").addEventListener("click", (e) => {
     const pick = e.target.closest("[data-ov-pick]");
     if (pick) {
@@ -542,7 +568,6 @@ export function mountSharedOverlays(getState, onChange) {
     renderBag();
   });
 
-  // Truly synchronous copy + immediate window.open for iPhone Safari; navigator.clipboard as fallback only!
   document.getElementById("ovSendTgBtn").addEventListener("click", () => {
     const st = getState();
     const text = buildDecantOrderMessage(st.bag, st.items, st.lang);
@@ -556,7 +581,6 @@ export function mountSharedOverlays(getState, onChange) {
       return;
     }
 
-    // Async fallback if execCommand failed — never call window.open on failure, show text + direct link
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard
         .writeText(text)

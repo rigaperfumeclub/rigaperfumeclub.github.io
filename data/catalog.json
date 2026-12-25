@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:25:12.471539+00:00",
+  "updated_at": "2026-12-25T18:55:50.095690+00:00",
   "channels": {
     "ru": "rigaperfumeclubru",
     "en": "rigaperfumeclubeng",
@@ -19,7 +19,7 @@
       "lv": 99
     },
     "new_images_downloaded": 0,
-    "elapsed_sec": 3.04
+    "elapsed_sec": 3.12
   },
   "items": [
     {
@@ -44,6 +44,8 @@
         "ru": "https://t.me/rigaperfumeclubru/142",
         "lv": "https://t.me/rigaperfumeclublv/113"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -100,7 +102,15 @@
           "key": "fresh",
           "pct": 49
         }
-      ]
+      ],
+      "card_notes": [
+        "Mandarin Orange",
+        "Orange",
+        "Ginger",
+        "Bergamot",
+        "Ambergris"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "swiss-arabian-patchouli-01",
@@ -124,44 +134,32 @@
         "ru": "https://t.me/rigaperfumeclubru/141",
         "lv": "https://t.me/rigaperfumeclublv/112"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "spicier",
       "accords": [
         "fresh",
         "woody",
         "spicy"
       ],
       "seasons": [
+        "spring",
+        "summer",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Pink Pepper",
-          "Patchouli",
-          "Cardamom"
-        ],
-        "heart": [
-          "Patchouli",
-          "Lavender",
-          "Cacao"
-        ],
-        "base": [
-          "Amber",
-          "Sandalwood",
-          "Vanilla",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
         "Pink Pepper",
         "Patchouli",
-        "Cardamom",
         "Lavender",
-        "Cacao",
-        "Amber",
-        "Sandalwood",
-        "Vanilla",
-        "Musk"
+        "Cardamom",
+        "Cashmere Wood",
+        "Bergamot"
       ],
       "bottle_image": "bottles/swiss-arabian-patchouli-01.webp",
       "fragrantica_rating": {
@@ -189,7 +187,17 @@
           "key": "warm_spicy",
           "pct": 76
         }
-      ]
+      ],
+      "disputed": true,
+      "card_notes": [
+        "Pink Pepper",
+        "Patchouli",
+        "Lavender",
+        "Cardamom",
+        "Cashmere Wood",
+        "Bergamot"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-mishlah",
@@ -213,6 +221,8 @@
         "ru": "https://t.me/rigaperfumeclubru/140",
         "lv": "https://t.me/rigaperfumeclublv/111"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "floral",
@@ -220,37 +230,22 @@
       ],
       "seasons": [
         "spring",
-        "autumn",
-        "winter"
+        "summer",
+        "autumn"
       ],
       "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Black Pepper",
-          "Bergamot",
-          "Elemi"
-        ],
-        "heart": [
-          "Metallic Musk",
-          "Lavender",
-          "Spices"
-        ],
-        "base": [
-          "Benzoin",
-          "Amberwood",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Black Pepper",
-        "Bergamot",
-        "Elemi",
-        "Metallic Musk",
+        "Pepper",
         "Lavender",
-        "Spices",
-        "Benzoin",
-        "Amberwood",
-        "Musk"
+        "Musk",
+        "Amber",
+        "Olibanum (Frankincense)",
+        "Iris"
       ],
       "bottle_image": "bottles/lattafa-mishlah.webp",
       "fragrantica_rating": {
@@ -278,7 +273,16 @@
           "key": "lavender",
           "pct": 69
         }
-      ]
+      ],
+      "card_notes": [
+        "Pepper",
+        "Lavender",
+        "Musk",
+        "Amber",
+        "Olibanum (Frankincense)",
+        "Iris"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "the-woods-collection-dusk",
@@ -302,6 +306,8 @@
         "ru": "https://t.me/rigaperfumeclubru/139",
         "lv": "https://t.me/rigaperfumeclublv/110"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -309,44 +315,23 @@
         "woody"
       ],
       "seasons": [
+        "spring",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Apple",
-          "Lavender",
-          "Mandarin"
-        ],
-        "heart": [
-          "Violet",
-          "Geranium",
-          "Jasmine"
-        ],
-        "base": [
-          "Vanilla",
-          "Cardamom",
-          "Sandalwood",
-          "Pepper",
-          "Guaiac Wood",
-          "Patchouli"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Apple",
-        "Lavender",
-        "Mandarin",
-        "Violet",
-        "Geranium",
-        "Jasmine",
         "Vanilla",
         "Cardamom",
-        "Sandalwood",
+        "Apple",
+        "Lavender",
         "Pepper",
-        "Guaiac Wood",
-        "Patchouli"
+        "Woody Notes"
       ],
       "bottle_image": "bottles/the-woods-collection-dusk.webp",
       "fragrantica_rating": {
@@ -374,7 +359,16 @@
           "key": "woody",
           "pct": 77
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cardamom",
+        "Apple",
+        "Lavender",
+        "Pepper",
+        "Woody Notes"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "maison-alhambra-dark-aoud",
@@ -398,6 +392,8 @@
         "ru": "https://t.me/rigaperfumeclubru/138",
         "lv": "https://t.me/rigaperfumeclublv/109"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "woody",
@@ -405,10 +401,11 @@
         "smoky"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Rosewood",
@@ -463,7 +460,16 @@
           "key": "oud",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Agarwood (Oud)",
+        "Cardamom",
+        "Pepper",
+        "Sandalwood",
+        "Brazilian Rosewood",
+        "Vetiver"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-odyssey-spectra",
@@ -487,16 +493,19 @@
         "ru": "https://t.me/rigaperfumeclubru/137",
         "lv": "https://t.me/rigaperfumeclublv/108"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "spicy",
         "floral"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cinnamon",
@@ -556,7 +565,16 @@
           "key": "lavender",
           "pct": 80
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cinnamon",
+        "Lavender",
+        "Apple",
+        "Tobacco",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-odyssey-candee",
@@ -580,6 +598,8 @@
         "ru": "https://t.me/rigaperfumeclubru/136",
         "lv": "https://t.me/rigaperfumeclublv/107"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -588,9 +608,10 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Strawberry",
@@ -649,7 +670,16 @@
           "key": "woody",
           "pct": 57
         }
-      ]
+      ],
+      "card_notes": [
+        "Strawberry",
+        "Patchouli",
+        "Caramel",
+        "Raspberry",
+        "Musk",
+        "Geranium"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-odyssey-limoni-fresh",
@@ -673,6 +703,8 @@
         "ru": "https://t.me/rigaperfumeclubru/135",
         "lv": "https://t.me/rigaperfumeclublv/106"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy"
@@ -738,7 +770,16 @@
           "key": "green",
           "pct": 51
         }
-      ]
+      ],
+      "card_notes": [
+        "Lemon",
+        "Tea",
+        "Orange",
+        "Mandarin Orange",
+        "Bergamot",
+        "Orange Blossom"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-odyssey-dubai-chocolat",
@@ -762,6 +803,8 @@
         "ru": "https://t.me/rigaperfumeclubru/134",
         "lv": "https://t.me/rigaperfumeclublv/105"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -773,34 +816,17 @@
       ],
       "time_of_day": "night",
       "pyramid": {
-        "top": [
-          "Coffee",
-          "Pistachio",
-          "Hazelnut",
-          "Praline"
-        ],
-        "heart": [
-          "Dark Chocolate",
-          "Vanilla",
-          "Cardamom"
-        ],
-        "base": [
-          "Caramel",
-          "Amberwood",
-          "Tonka Bean"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
+        "Dark Chocolate",
         "Coffee",
         "Pistachio",
         "Hazelnut",
         "Praline",
-        "Dark Chocolate",
-        "Vanilla",
-        "Cardamom",
-        "Caramel",
-        "Amberwood",
-        "Tonka Bean"
+        "Knafeh"
       ],
       "bottle_image": "bottles/armaf-odyssey-dubai-chocolat.webp",
       "fragrantica_rating": {
@@ -828,7 +854,16 @@
           "key": "coffee",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Dark Chocolate",
+        "Coffee",
+        "Pistachio",
+        "Hazelnut",
+        "Praline",
+        "Knafeh"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-hala",
@@ -852,16 +887,19 @@
         "ru": "https://t.me/rigaperfumeclubru/133",
         "lv": "https://t.me/rigaperfumeclublv/104"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "woody",
         "smoky"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Nutmeg",
@@ -910,7 +948,16 @@
           "key": "warm_spicy",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Incense",
+        "Cedar",
+        "Pepper",
+        "Labdanum",
+        "Nutmeg",
+        "Amber"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-vibrant-vetiver-delight",
@@ -934,6 +981,8 @@
         "ru": "https://t.me/rigaperfumeclubru/132",
         "lv": "https://t.me/rigaperfumeclublv/103"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "woody",
@@ -946,36 +995,17 @@
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Bergamot",
-          "Amalfi Lemon",
-          "Black Currant",
-          "Marigold"
-        ],
-        "heart": [
-          "Violet",
-          "Jasmine",
-          "Cyclamen"
-        ],
-        "base": [
-          "Vetiver",
-          "Amber",
-          "Musk",
-          "Cedar"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Bergamot",
-        "Amalfi Lemon",
-        "Black Currant",
-        "Marigold",
-        "Violet",
-        "Jasmine",
-        "Cyclamen",
+        "Lemon",
         "Vetiver",
-        "Amber",
-        "Musk",
-        "Cedar"
+        "Bergamot",
+        "Black Currant",
+        "Orange Blossom",
+        "Musk"
       ],
       "bottle_image": "bottles/paris-corner-vibrant-vetiver-delight.webp",
       "fragrantica_rating": {
@@ -1003,7 +1033,16 @@
           "key": "fruity",
           "pct": 62
         }
-      ]
+      ],
+      "card_notes": [
+        "Lemon",
+        "Vetiver",
+        "Bergamot",
+        "Black Currant",
+        "Orange Blossom",
+        "Musk"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "al-wataniah-kayaan-classic",
@@ -1027,43 +1066,31 @@
         "ru": "https://t.me/rigaperfumeclubru/131",
         "lv": "https://t.me/rigaperfumeclublv/102"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "woody",
         "sweet"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
       "time_of_day": "night",
       "pyramid": {
-        "top": [
-          "Bergamot",
-          "Orange"
-        ],
-        "heart": [
-          "Tuscan Iris",
-          "Rose"
-        ],
-        "base": [
-          "Leather",
-          "Ambrette",
-          "Sandalwood",
-          "Vanilla",
-          "Cedar"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Bergamot",
-        "Orange",
-        "Tuscan Iris",
-        "Rose",
-        "Leather",
-        "Ambrette",
-        "Sandalwood",
+        "Iris",
         "Vanilla",
-        "Cedar"
+        "Sandalwood",
+        "Musk",
+        "Spicy Notes",
+        "Orange"
       ],
       "bottle_image": "bottles/al-wataniah-kayaan-classic.webp",
       "fragrantica_rating": {
@@ -1091,7 +1118,16 @@
           "key": "violet",
           "pct": 67
         }
-      ]
+      ],
+      "card_notes": [
+        "Iris",
+        "Vanilla",
+        "Sandalwood",
+        "Musk",
+        "Spicy Notes",
+        "Orange"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-niche-emarati-toleen",
@@ -1115,16 +1151,18 @@
         "ru": "https://t.me/rigaperfumeclubru/130",
         "lv": "https://t.me/rigaperfumeclublv/101"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "floral",
         "fresh"
       ],
       "seasons": [
-        "spring",
-        "summer"
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "night",
       "pyramid": {
         "top": [
           "Pear",
@@ -1175,7 +1213,16 @@
           "key": "fresh",
           "pct": 56
         }
-      ]
+      ],
+      "card_notes": [
+        "Amber",
+        "Rose",
+        "Ginger",
+        "Ambroxan",
+        "Orange Blossom",
+        "Pear"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-niche-emarati-al-dana",
@@ -1199,6 +1246,8 @@
         "ru": "https://t.me/rigaperfumeclubru/129",
         "lv": "https://t.me/rigaperfumeclublv/100"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "woody",
@@ -1211,7 +1260,7 @@
         "summer",
         "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Pineapple",
@@ -1274,7 +1323,16 @@
           "key": "fruity",
           "pct": 63
         }
-      ]
+      ],
+      "card_notes": [
+        "Pineapple",
+        "Lime",
+        "Patchouli",
+        "Bergamot",
+        "Woody Notes",
+        "Lemon"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-zikra",
@@ -1298,6 +1356,8 @@
         "ru": "https://t.me/rigaperfumeclubru/128",
         "lv": "https://t.me/rigaperfumeclublv/99"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "woody",
@@ -1307,7 +1367,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cognac",
@@ -1360,7 +1420,16 @@
           "key": "cinnamon",
           "pct": 77
         }
-      ]
+      ],
+      "card_notes": [
+        "Cognac",
+        "Cinnamon",
+        "Praline",
+        "Vanilla",
+        "Sandalwood",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-niche-emarati-antique",
@@ -1384,6 +1453,8 @@
         "ru": "https://t.me/rigaperfumeclubru/127",
         "lv": "https://t.me/rigaperfumeclublv/98"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "floral",
@@ -1392,9 +1463,9 @@
         "fruity"
       ],
       "seasons": [
+        "spring",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -1459,7 +1530,16 @@
           "key": "fruity",
           "pct": 73
         }
-      ]
+      ],
+      "card_notes": [
+        "Fig",
+        "Sandalwood",
+        "Tea",
+        "Iris",
+        "Cardamom",
+        "Milk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "hugo-boss-bottled-absolu",
@@ -1483,6 +1563,8 @@
         "ru": "https://t.me/rigaperfumeclubru/126",
         "lv": "https://t.me/rigaperfumeclublv/97"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "woody",
@@ -1541,7 +1623,16 @@
           "key": "smoky",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Myrrh",
+        "Incense",
+        "Patchouli",
+        "Leather",
+        "Cedar",
+        "Davana"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "rabanne-ultrared-man",
@@ -1565,6 +1656,8 @@
         "ru": "https://t.me/rigaperfumeclubru/125",
         "lv": "https://t.me/rigaperfumeclublv/96"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fresh",
@@ -1572,9 +1665,10 @@
         "spicy"
       ],
       "seasons": [
+        "spring",
+        "summer",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -1623,7 +1717,15 @@
           "key": "warm_spicy",
           "pct": 58
         }
-      ]
+      ],
+      "card_notes": [
+        "Blood Orange",
+        "Praline",
+        "Vanilla",
+        "Patchouli",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-coconut-lagoon",
@@ -1647,6 +1749,8 @@
         "ru": "https://t.me/rigaperfumeclubru/124",
         "lv": "https://t.me/rigaperfumeclublv/95"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "fruity",
@@ -1707,7 +1811,16 @@
           "key": "ozonic",
           "pct": 64
         }
-      ]
+      ],
+      "card_notes": [
+        "Lemon",
+        "Coconut",
+        "Watermelon",
+        "Caramel",
+        "Mandarin Orange",
+        "Vanilla"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-jasoor",
@@ -1731,6 +1844,8 @@
         "ru": "https://t.me/rigaperfumeclubru/123",
         "lv": "https://t.me/rigaperfumeclublv/94"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -1739,10 +1854,10 @@
       ],
       "seasons": [
         "spring",
-        "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cardamom",
@@ -1799,7 +1914,16 @@
           "key": "tobacco",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Apple",
+        "Tobacco",
+        "Lavender",
+        "Cardamom",
+        "Tonka Bean",
+        "Bergamot"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-atlantis",
@@ -1823,6 +1947,8 @@
         "ru": "https://t.me/rigaperfumeclubru/122",
         "lv": "https://t.me/rigaperfumeclublv/93"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "fruity",
@@ -1885,7 +2011,16 @@
           "key": "amber",
           "pct": 69
         }
-      ]
+      ],
+      "card_notes": [
+        "Watermelon",
+        "Coconut",
+        "Orange",
+        "Mandarin Orange",
+        "Cacao Pod",
+        "Ambergris"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-mashrabya",
@@ -1909,6 +2044,8 @@
         "ru": "https://t.me/rigaperfumeclubru/121",
         "lv": "https://t.me/rigaperfumeclublv/92"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "smoky",
@@ -1973,7 +2110,16 @@
           "key": "caramel",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Apple Shisha",
+        "Tobacco",
+        "Oud Smoke",
+        "Cinnamon",
+        "Dates",
+        "Caramel"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "jean-paul-gaultier-ultra-male",
@@ -1997,6 +2143,8 @@
         "ru": "https://t.me/rigaperfumeclubru/119",
         "lv": "https://t.me/rigaperfumeclublv/90"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fruity",
@@ -2068,7 +2216,16 @@
           "key": "cinnamon",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Pear",
+        "Cinnamon",
+        "Lavender",
+        "Amber",
+        "Mint"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "4711-jasmine-eau-de-cologne",
@@ -2092,6 +2249,8 @@
         "ru": "https://t.me/rigaperfumeclubru/116",
         "lv": "https://t.me/rigaperfumeclublv/87"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "fresh",
@@ -2152,7 +2311,16 @@
           "key": "fresh",
           "pct": 61
         }
-      ]
+      ],
+      "card_notes": [
+        "Jasmine",
+        "Neroli",
+        "Bergamot",
+        "Tea",
+        "Musk",
+        "Cedar"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-her-confession",
@@ -2176,6 +2344,8 @@
         "ru": "https://t.me/rigaperfumeclubru/115",
         "lv": "https://t.me/rigaperfumeclublv/86"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "floral",
@@ -2241,7 +2411,16 @@
           "key": "warm_spicy",
           "pct": 71
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Tuberose",
+        "Musk",
+        "Tonka Bean",
+        "Jasmine",
+        "Incense"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-tiramisu-speculoos",
@@ -2265,6 +2444,8 @@
         "ru": "https://t.me/rigaperfumeclubru/114",
         "lv": "https://t.me/rigaperfumeclublv/85"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet"
@@ -2273,7 +2454,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Coffee",
@@ -2322,7 +2503,15 @@
           "key": "coffee",
           "pct": 59
         }
-      ]
+      ],
+      "card_notes": [
+        "Cinnamon",
+        "Vanilla",
+        "Cacao Pod",
+        "Coffee",
+        "Musk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-dalal",
@@ -2346,6 +2535,8 @@
         "ru": "https://t.me/rigaperfumeclubru/113",
         "lv": "https://t.me/rigaperfumeclublv/84"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "floral",
@@ -2354,36 +2545,22 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Mandarin",
-          "Apple",
-          "Cinnamon"
-        ],
-        "heart": [
-          "Ylang-Ylang",
-          "Jasmine",
-          "Orange Blossom"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Oakmoss"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Mandarin",
-        "Apple",
-        "Cinnamon",
-        "Ylang-Ylang",
         "Jasmine",
-        "Orange Blossom",
+        "Apple",
+        "Ylang-Ylang",
         "Vanilla",
-        "Musk",
-        "Oakmoss"
+        "Mandarin Orange",
+        "Orange"
       ],
       "bottle_image": "bottles/lattafa-dalal.webp",
       "fragrantica_rating": {
@@ -2411,7 +2588,16 @@
           "key": "yellow_floral",
           "pct": 82
         }
-      ]
+      ],
+      "card_notes": [
+        "Jasmine",
+        "Apple",
+        "Ylang-Ylang",
+        "Vanilla",
+        "Mandarin Orange",
+        "Orange"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "maison-alhambra-love-spark",
@@ -2435,6 +2621,8 @@
         "ru": "https://t.me/rigaperfumeclubru/112",
         "lv": "https://t.me/rigaperfumeclublv/83"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "fruity",
@@ -2495,7 +2683,16 @@
           "key": "soft_spicy",
           "pct": 62
         }
-      ]
+      ],
+      "card_notes": [
+        "Cherry",
+        "Musk",
+        "Pink Pepper",
+        "Ginger",
+        "Jasmine",
+        "Ambrettolide"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-obsidian",
@@ -2519,47 +2716,31 @@
         "ru": "https://t.me/rigaperfumeclubru/111",
         "lv": "https://t.me/rigaperfumeclublv/82"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh",
         "sweet"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Bergamot",
-          "Grapefruit",
-          "Bitter Orange"
-        ],
-        "heart": [
-          "Cognac",
-          "Cinnamon",
-          "Myrrh",
-          "Tonka Bean"
-        ],
-        "base": [
-          "Oak",
-          "Vanilla",
-          "Sandalwood",
-          "Praline"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Bergamot",
         "Grapefruit",
-        "Bitter Orange",
-        "Cognac",
-        "Cinnamon",
-        "Myrrh",
+        "Aldehydes",
+        "Amber",
+        "Bergamot",
         "Tonka Bean",
-        "Oak",
-        "Vanilla",
-        "Sandalwood",
-        "Praline"
+        "Vanilla"
       ],
       "bottle_image": "bottles/french-avenue-obsidian.webp",
       "fragrantica_rating": {
@@ -2587,7 +2768,16 @@
           "key": "aromatic",
           "pct": 64
         }
-      ]
+      ],
+      "card_notes": [
+        "Grapefruit",
+        "Aldehydes",
+        "Amber",
+        "Bergamot",
+        "Tonka Bean",
+        "Vanilla"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "paris-corner-mawj-moscow-mule",
@@ -2611,6 +2801,8 @@
         "ru": "https://t.me/rigaperfumeclubru/110",
         "lv": "https://t.me/rigaperfumeclublv/81"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy"
@@ -2670,7 +2862,16 @@
           "key": "fresh",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Ginger",
+        "Lemon",
+        "Mint",
+        "Bergamot",
+        "Cypress",
+        "Oakmoss"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "maison-alhambra-jean-lowe-immortal",
@@ -2694,6 +2895,8 @@
         "ru": "https://t.me/rigaperfumeclubru/109",
         "lv": "https://t.me/rigaperfumeclublv/80"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh"
@@ -2759,7 +2962,16 @@
           "key": "fresh",
           "pct": 62
         }
-      ]
+      ],
+      "card_notes": [
+        "Ginger",
+        "Grapefruit",
+        "Ambroxan",
+        "Bergamot",
+        "Rosemary",
+        "Water"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-maahir-legacy",
@@ -2775,7 +2987,7 @@
       "is_custom_price": false,
       "inspired_by": {
         "en": "Parfums de Marly Sedley",
-        "ru": "Parfums De Parfums de Marly Sedley",
+        "ru": "Parfums de Marly Sedley",
         "lv": "Parfums de Marly Sedley"
       },
       "telegram_urls": {
@@ -2783,6 +2995,8 @@
         "ru": "https://t.me/rigaperfumeclubru/108",
         "lv": "https://t.me/rigaperfumeclublv/79"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -2859,7 +3073,16 @@
           "key": "woody",
           "pct": 63
         }
-      ]
+      ],
+      "card_notes": [
+        "Lime",
+        "Mint",
+        "Grapefruit",
+        "Ambroxan",
+        "Lavender",
+        "Pepper"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lalique-white",
@@ -2883,6 +3106,8 @@
         "ru": "https://t.me/rigaperfumeclubru/107",
         "lv": "https://t.me/rigaperfumeclublv/78"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh",
@@ -2953,7 +3178,16 @@
           "key": "woody",
           "pct": 67
         }
-      ]
+      ],
+      "card_notes": [
+        "Petitgrain",
+        "Pepper",
+        "Bergamot",
+        "Tamarind",
+        "Cedar",
+        "Musk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "nikos-sculpture-homme",
@@ -2977,6 +3211,8 @@
         "ru": "https://t.me/rigaperfumeclubru/106",
         "lv": "https://t.me/rigaperfumeclublv/77"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "floral",
@@ -3048,7 +3284,16 @@
           "key": "vanilla",
           "pct": 59
         }
-      ]
+      ],
+      "card_notes": [
+        "Orange Blossom",
+        "Lemon",
+        "Tonka Bean",
+        "Bergamot",
+        "Benzoin",
+        "Jasmine"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-mango-jugoso",
@@ -3072,6 +3317,8 @@
         "ru": "https://t.me/rigaperfumeclubru/105",
         "lv": "https://t.me/rigaperfumeclublv/76"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -3083,34 +3330,17 @@
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Mango",
-          "Blackberry",
-          "Grapefruit"
-        ],
-        "heart": [
-          "Melon",
-          "Coconut",
-          "Jasmine",
-          "Orris"
-        ],
-        "base": [
-          "Vanilla",
-          "Musk",
-          "Violet"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
         "Mango",
-        "Blackberry",
+        "Blood Orange",
         "Grapefruit",
         "Melon",
-        "Coconut",
-        "Jasmine",
-        "Orris",
-        "Vanilla",
-        "Musk",
-        "Violet"
+        "Pineapple",
+        "Peach"
       ],
       "bottle_image": "bottles/paris-corner-mango-jugoso.webp",
       "fragrantica_rating": {
@@ -3138,7 +3368,16 @@
           "key": "fresh",
           "pct": 51
         }
-      ]
+      ],
+      "card_notes": [
+        "Mango",
+        "Blood Orange",
+        "Grapefruit",
+        "Melon",
+        "Pineapple",
+        "Peach"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-dynasty",
@@ -3162,6 +3401,8 @@
         "ru": "https://t.me/rigaperfumeclubru/104",
         "lv": "https://t.me/rigaperfumeclublv/75"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "smoky",
@@ -3170,6 +3411,7 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn",
         "winter"
       ],
@@ -3230,7 +3472,16 @@
           "key": "herbal",
           "pct": 74
         }
-      ]
+      ],
+      "card_notes": [
+        "Rooibos Red Tea",
+        "Bergamot",
+        "Ginger",
+        "Suede",
+        "Cedar",
+        "Clary Sage"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lalique-encre-noire",
@@ -3254,6 +3505,8 @@
         "ru": "https://t.me/rigaperfumeclubru/103",
         "lv": "https://t.me/rigaperfumeclublv/74"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh",
@@ -3262,10 +3515,9 @@
       ],
       "seasons": [
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cypress"
@@ -3312,7 +3564,14 @@
           "key": "fresh_spicy",
           "pct": 51
         }
-      ]
+      ],
+      "card_notes": [
+        "Vetiver",
+        "Cypress",
+        "Cashmere Wood",
+        "Musk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-ameer-al-oudh-intense-oud",
@@ -3336,6 +3595,8 @@
         "ru": "https://t.me/rigaperfumeclubru/102",
         "lv": "https://t.me/rigaperfumeclublv/73"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "sweet",
@@ -3348,27 +3609,17 @@
       ],
       "time_of_day": "night",
       "pyramid": {
-        "top": [
-          "Woody Notes",
-          "Oud"
-        ],
-        "heart": [
-          "Sugar",
-          "Vanilla"
-        ],
-        "base": [
-          "Oud",
-          "Sandalwood",
-          "Herbal Notes"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
         "Woody Notes",
-        "Oud",
         "Sugar",
         "Vanilla",
+        "Agarwood (Oud)",
         "Sandalwood",
-        "Herbal Notes"
+        "Green Notes"
       ],
       "bottle_image": "bottles/lattafa-ameer-al-oudh-intense-oud.webp",
       "fragrantica_rating": {
@@ -3396,7 +3647,16 @@
           "key": "powdery",
           "pct": 62
         }
-      ]
+      ],
+      "card_notes": [
+        "Woody Notes",
+        "Sugar",
+        "Vanilla",
+        "Agarwood (Oud)",
+        "Sandalwood",
+        "Green Notes"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "khadlaj-shiyaaka-silver",
@@ -3420,6 +3680,8 @@
         "ru": "https://t.me/rigaperfumeclubru/101",
         "lv": "https://t.me/rigaperfumeclublv/72"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh",
@@ -3431,7 +3693,7 @@
         "summer",
         "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Rosemary",
@@ -3490,7 +3752,16 @@
           "key": "iris",
           "pct": 68
         }
-      ]
+      ],
+      "card_notes": [
+        "Neroli",
+        "Orris Root",
+        "Rosemary",
+        "Jasmine",
+        "Petitgrain",
+        "Pepper"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "maison-alhambra-tabac-smoky",
@@ -3514,6 +3785,8 @@
         "ru": "https://t.me/rigaperfumeclubru/100",
         "lv": "https://t.me/rigaperfumeclublv/71"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fruity",
@@ -3579,7 +3852,16 @@
           "key": "amber",
           "pct": 78
         }
-      ]
+      ],
+      "card_notes": [
+        "Honey",
+        "Tobacco",
+        "Smoke",
+        "Plum",
+        "Amber",
+        "Peach"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "maison-alhambra-fusion-intense",
@@ -3603,6 +3885,8 @@
         "ru": "https://t.me/rigaperfumeclubru/99",
         "lv": "https://t.me/rigaperfumeclublv/70"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh",
@@ -3610,10 +3894,11 @@
         "sweet"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Clary Sage",
@@ -3671,7 +3956,16 @@
           "key": "vanilla",
           "pct": 82
         }
-      ]
+      ],
+      "card_notes": [
+        "Leather",
+        "Almond",
+        "Lavender",
+        "Woody Notes",
+        "Clary Sage",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-rifaaqat",
@@ -3695,6 +3989,8 @@
         "ru": "https://t.me/rigaperfumeclubru/98",
         "lv": "https://t.me/rigaperfumeclublv/69"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -3757,7 +4053,16 @@
           "key": "aromatic",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Olibanum (Frankincense)",
+        "Pepper",
+        "Elemi",
+        "Pink Pepper",
+        "Cedar"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-aether",
@@ -3781,6 +4086,8 @@
         "ru": "https://t.me/rigaperfumeclubru/97",
         "lv": "https://t.me/rigaperfumeclublv/68"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh",
@@ -3848,7 +4155,16 @@
           "key": "powdery",
           "pct": 72
         }
-      ]
+      ],
+      "card_notes": [
+        "Apple",
+        "Cedar",
+        "Bergamot",
+        "Musk",
+        "Oakmoss",
+        "Petitgrain"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "fragrance-world-olfactory-music-fest",
@@ -3872,6 +4188,8 @@
         "ru": "https://t.me/rigaperfumeclubru/96",
         "lv": "https://t.me/rigaperfumeclublv/67"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -3937,7 +4255,16 @@
           "key": "citrus",
           "pct": 78
         }
-      ]
+      ],
+      "card_notes": [
+        "Pink Pepper",
+        "Rum",
+        "Vetiver",
+        "Neroli",
+        "Lemon",
+        "Sage"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "swiss-arabian-cardamom-and-apple",
@@ -3961,44 +4288,31 @@
         "ru": "https://t.me/rigaperfumeclubru/95",
         "lv": "https://t.me/rigaperfumeclublv/66"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh",
         "fruity"
       ],
       "seasons": [
+        "spring",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Green Apple",
-          "Cardamom",
-          "Bergamot"
-        ],
-        "heart": [
-          "Cinnamon",
-          "Lavender",
-          "Nutmeg"
-        ],
-        "base": [
-          "Cedar",
-          "Amber",
-          "Vanilla"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Green Apple",
+        "Apple",
         "Cardamom",
-        "Bergamot",
-        "Cinnamon",
-        "Lavender",
-        "Nutmeg",
-        "Cedar",
         "Amber",
-        "Vanilla"
+        "Lavender",
+        "Tonka Bean",
+        "Leather"
       ],
       "bottle_image": "bottles/swiss-arabian-cardamom-and-apple.webp",
       "fragrantica_rating": {
@@ -4026,7 +4340,16 @@
           "key": "fresh_spicy",
           "pct": 68
         }
-      ]
+      ],
+      "card_notes": [
+        "Apple",
+        "Cardamom",
+        "Amber",
+        "Lavender",
+        "Tonka Bean",
+        "Leather"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-al-nashama-caprice",
@@ -4050,6 +4373,8 @@
         "ru": "https://t.me/rigaperfumeclubru/94",
         "lv": "https://t.me/rigaperfumeclublv/60"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -4057,11 +4382,11 @@
         "woody"
       ],
       "seasons": [
+        "spring",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cardamom",
@@ -4120,7 +4445,16 @@
           "key": "woody",
           "pct": 69
         }
-      ]
+      ],
+      "card_notes": [
+        "Cardamom",
+        "Lavender",
+        "Amber",
+        "Ginger",
+        "Cedar",
+        "Geranium"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-zenith-deep",
@@ -4144,6 +4478,8 @@
         "ru": "https://t.me/rigaperfumeclubru/89",
         "lv": "https://t.me/rigaperfumeclublv/57"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh",
@@ -4152,8 +4488,7 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn",
-        "winter"
+        "autumn"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -4216,7 +4551,16 @@
           "key": "woody",
           "pct": 67
         }
-      ]
+      ],
+      "card_notes": [
+        "Incense",
+        "Grapefruit",
+        "Lemon",
+        "Mint",
+        "Nutmeg",
+        "Ginger"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "nusuk-sama",
@@ -4240,6 +4584,8 @@
         "ru": "https://t.me/rigaperfumeclubru/88",
         "lv": "https://t.me/rigaperfumeclublv/56"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -4251,30 +4597,17 @@
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Italian Lemon",
-          "Bergamot"
-        ],
-        "heart": [
-          "Sea Moss",
-          "Sage",
-          "Geranium"
-        ],
-        "base": [
-          "Cedar",
-          "Musk",
-          "Amberwood"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Italian Lemon",
+        "Lemon",
         "Bergamot",
-        "Sea Moss",
         "Sage",
-        "Geranium",
-        "Cedar",
-        "Musk",
-        "Amberwood"
+        "Oakmoss",
+        "Ozonic Notes",
+        "Musk"
       ],
       "bottle_image": "bottles/nusuk-sama.webp",
       "fragrantica_rating": {
@@ -4302,7 +4635,16 @@
           "key": "musky",
           "pct": 61
         }
-      ]
+      ],
+      "card_notes": [
+        "Lemon",
+        "Bergamot",
+        "Sage",
+        "Oakmoss",
+        "Ozonic Notes",
+        "Musk"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "french-avenue-vulcan-feu",
@@ -4326,6 +4668,8 @@
         "ru": "https://t.me/rigaperfumeclubru/87",
         "lv": "https://t.me/rigaperfumeclublv/55"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -4334,10 +4678,9 @@
       ],
       "seasons": [
         "spring",
-        "summer",
-        "autumn"
+        "summer"
       ],
-      "time_of_day": "both",
+      "time_of_day": "day",
       "pyramid": {
         "top": [
           "Mango",
@@ -4398,7 +4741,16 @@
           "key": "woody",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Mango",
+        "Lemon",
+        "Ginger",
+        "Tonka Bean",
+        "Cedar",
+        "Pink Pepper"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-brioche-vanille",
@@ -4422,6 +4774,8 @@
         "ru": "https://t.me/rigaperfumeclubru/83",
         "lv": "https://t.me/rigaperfumeclublv/54"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "woody",
@@ -4431,7 +4785,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Brioche",
@@ -4484,7 +4838,16 @@
           "key": "amber",
           "pct": 77
         }
-      ]
+      ],
+      "card_notes": [
+        "Brioche",
+        "Fir",
+        "Vanilla",
+        "Benzoin",
+        "Praline",
+        "Heliotrope"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "rasasi-la-yuqawam-homme",
@@ -4508,6 +4871,8 @@
         "ru": "https://t.me/rigaperfumeclubru/81",
         "lv": "https://t.me/rigaperfumeclublv/53"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "smoky",
         "fruity",
@@ -4575,7 +4940,16 @@
           "key": "amber",
           "pct": 57
         }
-      ]
+      ],
+      "card_notes": [
+        "Leather",
+        "Raspberry",
+        "Suede",
+        "Woody Notes",
+        "Saffron",
+        "Olibanum (Frankincense)"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "paris-corner-papillon-des-vents",
@@ -4599,6 +4973,8 @@
         "ru": "https://t.me/rigaperfumeclubru/80",
         "lv": "https://t.me/rigaperfumeclublv/52"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "spicy",
@@ -4607,24 +4983,22 @@
       ],
       "seasons": [
         "spring",
-        "summer"
+        "summer",
+        "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Vanilla"
-        ],
-        "heart": [
-          "Vanilla Orchid"
-        ],
-        "base": [
-          "Ozonic Notes"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
+        "Peony",
+        "Orange Blossom",
+        "Ambroxan",
         "Vanilla",
-        "Vanilla Orchid",
-        "Ozonic Notes"
+        "Mandarin Orange",
+        "Tonka Bean"
       ],
       "bottle_image": "bottles/paris-corner-papillon-des-vents.webp",
       "fragrantica_rating": {
@@ -4652,7 +5026,16 @@
           "key": "fresh",
           "pct": 81
         }
-      ]
+      ],
+      "card_notes": [
+        "Peony",
+        "Orange Blossom",
+        "Ambroxan",
+        "Vanilla",
+        "Mandarin Orange",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "maison-alhambra-luxe-emerald",
@@ -4676,6 +5059,8 @@
         "ru": "https://t.me/rigaperfumeclubru/79",
         "lv": "https://t.me/rigaperfumeclublv/51"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "fresh",
@@ -4687,36 +5072,15 @@
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Cassis",
-          "Lychee",
-          "Mandarin"
-        ],
-        "heart": [
-          "Peony",
-          "Water Lily",
-          "Jasmine"
-        ],
-        "base": [
-          "Ambroxan",
-          "Praline",
-          "Vanilla",
-          "Oakmoss",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Cassis",
-        "Lychee",
-        "Mandarin",
         "Peony",
-        "Water Lily",
-        "Jasmine",
-        "Ambroxan",
-        "Praline",
-        "Vanilla",
-        "Oakmoss",
-        "Musk"
+        "Grapefruit",
+        "Magnolia",
+        "Apple"
       ],
       "bottle_image": "bottles/maison-alhambra-luxe-emerald.webp",
       "fragrantica_rating": {
@@ -4744,7 +5108,14 @@
           "key": "fruity",
           "pct": 54
         }
-      ]
+      ],
+      "card_notes": [
+        "Peony",
+        "Grapefruit",
+        "Magnolia",
+        "Apple"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "french-avenue-zenith-noire",
@@ -4768,6 +5139,8 @@
         "ru": "https://t.me/rigaperfumeclubru/76",
         "lv": "https://t.me/rigaperfumeclublv/50"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "smoky",
@@ -4775,6 +5148,7 @@
         "fresh"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
@@ -4833,7 +5207,13 @@
           "key": "earthy",
           "pct": 63
         }
-      ]
+      ],
+      "card_notes": [
+        "Incense",
+        "Vetiver",
+        "Amber"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-zenith-blue",
@@ -4857,6 +5237,8 @@
         "ru": "https://t.me/rigaperfumeclubru/75",
         "lv": "https://t.me/rigaperfumeclublv/49"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fresh",
@@ -4865,38 +5247,22 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Bergamot",
-          "Pepper"
-        ],
-        "heart": [
-          "Lavender",
-          "Sichuan Pepper",
-          "Pink Pepper",
-          "Elemi",
-          "Geranium"
-        ],
-        "base": [
-          "Ambroxan",
-          "Cedar",
-          "Labdanum"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
         "Bergamot",
         "Pepper",
-        "Lavender",
-        "Sichuan Pepper",
-        "Pink Pepper",
-        "Elemi",
-        "Geranium",
         "Ambroxan",
-        "Cedar",
-        "Labdanum"
+        "Lavender",
+        "Vetiver",
+        "Elemi"
       ],
       "bottle_image": "bottles/french-avenue-zenith-blue.webp",
       "fragrantica_rating": {
@@ -4924,7 +5290,16 @@
           "key": "woody",
           "pct": 60
         }
-      ]
+      ],
+      "card_notes": [
+        "Bergamot",
+        "Pepper",
+        "Ambroxan",
+        "Lavender",
+        "Vetiver",
+        "Elemi"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "zimaya-sharaf-divine",
@@ -4948,6 +5323,8 @@
         "ru": "https://t.me/rigaperfumeclubru/74",
         "lv": "https://t.me/rigaperfumeclublv/48"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -4958,36 +5335,19 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Raspberry",
-          "Cognac",
-          "Bergamot"
-        ],
-        "heart": [
-          "Cinnamon",
-          "Rose",
-          "Tonka Bean"
-        ],
-        "base": [
-          "Oak",
-          "Praline",
-          "Sandalwood",
-          "Vanilla"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
         "Raspberry",
         "Cognac",
-        "Bergamot",
         "Cinnamon",
-        "Rose",
-        "Tonka Bean",
-        "Oak",
-        "Praline",
-        "Sandalwood",
-        "Vanilla"
+        "Apple",
+        "Vanilla",
+        "Amber"
       ],
       "bottle_image": "bottles/zimaya-sharaf-divine.webp",
       "fragrantica_rating": {
@@ -5015,7 +5375,16 @@
           "key": "vanilla",
           "pct": 71
         }
-      ]
+      ],
+      "card_notes": [
+        "Raspberry",
+        "Cognac",
+        "Cinnamon",
+        "Apple",
+        "Vanilla",
+        "Amber"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "ahmed-al-maghribi-kaaf",
@@ -5039,6 +5408,8 @@
         "ru": "https://t.me/rigaperfumeclubru/73",
         "lv": "https://t.me/rigaperfumeclublv/47"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "fresh"
@@ -5106,7 +5477,16 @@
           "key": "powdery",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Lavender",
+        "Musk",
+        "Watermelon",
+        "Sandalwood",
+        "Ambroxan",
+        "Lily-of-the-Valley"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-asad-bourbon",
@@ -5130,6 +5510,8 @@
         "ru": "https://t.me/rigaperfumeclubru/72",
         "lv": "https://t.me/rigaperfumeclublv/46"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "floral",
@@ -5194,7 +5576,16 @@
           "key": "fresh_spicy",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cacao Pod",
+        "Lavender",
+        "Amber",
+        "Nutmeg",
+        "Mirabelle"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-breeze",
@@ -5218,6 +5609,8 @@
         "ru": "https://t.me/rigaperfumeclubru/70",
         "lv": "https://t.me/rigaperfumeclublv/44"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "woody",
@@ -5229,30 +5622,17 @@
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Bergamot",
-          "Incense",
-          "Cardamom"
-        ],
-        "heart": [
-          "Cyclamen",
-          "Lily-of-the-Valley"
-        ],
-        "base": [
-          "Sandalwood",
-          "Cedar",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
+        "Jasmine",
         "Bergamot",
-        "Incense",
-        "Cardamom",
+        "Musk",
         "Cyclamen",
-        "Lily-of-the-Valley",
-        "Sandalwood",
         "Cedar",
-        "Musk"
+        "Incense"
       ],
       "bottle_image": "bottles/lattafa-breeze.webp",
       "fragrantica_rating": {
@@ -5280,7 +5660,16 @@
           "key": "powdery",
           "pct": 87
         }
-      ]
+      ],
+      "card_notes": [
+        "Jasmine",
+        "Bergamot",
+        "Musk",
+        "Cyclamen",
+        "Cedar",
+        "Incense"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "paris-corner-mawj-appletini",
@@ -5304,6 +5693,8 @@
         "ru": "https://t.me/rigaperfumeclubru/69",
         "lv": "https://t.me/rigaperfumeclublv/43"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "woody",
@@ -5311,11 +5702,11 @@
         "fresh"
       ],
       "seasons": [
-        "autumn",
-        "winter",
-        "spring"
+        "spring",
+        "summer",
+        "autumn"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cardamom",
@@ -5372,7 +5763,16 @@
           "key": "green",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Apple",
+        "Brandy",
+        "Cardamom",
+        "Rum",
+        "Vanilla",
+        "Cedar"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-kashan",
@@ -5396,6 +5796,8 @@
         "ru": "https://t.me/rigaperfumeclubru/68",
         "lv": "https://t.me/rigaperfumeclublv/42"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "floral",
@@ -5404,9 +5806,11 @@
       ],
       "seasons": [
         "spring",
-        "autumn"
+        "summer",
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Pepper",
@@ -5461,7 +5865,16 @@
           "key": "amber",
           "pct": 73
         }
-      ]
+      ],
+      "card_notes": [
+        "Cashmeran",
+        "Clary Sage",
+        "Pepper",
+        "Sandalwood",
+        "Raspberry",
+        "Musk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-natural-oud",
@@ -5485,6 +5898,8 @@
         "ru": "https://t.me/rigaperfumeclubru/67",
         "lv": "https://t.me/rigaperfumeclublv/41"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "smoky",
         "spicy",
@@ -5494,35 +5909,19 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
-        "top": [
-          "Oud",
-          "Saffron",
-          "Nutmeg"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Amber"
-        ],
-        "base": [
-          "Oud",
-          "Sandalwood",
-          "Patchouli",
-          "Musk"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Oud",
+        "Agarwood (Oud)",
+        "Red Fruits",
         "Saffron",
+        "Cedar",
         "Nutmeg",
-        "Rose",
-        "Jasmine",
-        "Amber",
-        "Sandalwood",
-        "Patchouli",
-        "Musk"
+        "Benzoin"
       ],
       "bottle_image": "bottles/lattafa-natural-oud.webp",
       "fragrantica_rating": {
@@ -5550,7 +5949,16 @@
           "key": "fruity",
           "pct": 68
         }
-      ]
+      ],
+      "card_notes": [
+        "Agarwood (Oud)",
+        "Red Fruits",
+        "Saffron",
+        "Cedar",
+        "Nutmeg",
+        "Benzoin"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-art-of-wood",
@@ -5574,6 +5982,8 @@
         "ru": "https://t.me/rigaperfumeclubru/66",
         "lv": "https://t.me/rigaperfumeclublv/40"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "woody",
@@ -5581,9 +5991,10 @@
       ],
       "seasons": [
         "spring",
-        "summer"
+        "summer",
+        "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Grapefruit",
@@ -5638,7 +6049,16 @@
           "key": "vanilla",
           "pct": 67
         }
-      ]
+      ],
+      "card_notes": [
+        "Grapefruit",
+        "Vanilla",
+        "Bergamot",
+        "Vetiver",
+        "Cedar",
+        "Oakmoss"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-artisan-ethnique",
@@ -5662,6 +6082,8 @@
         "ru": "https://t.me/rigaperfumeclubru/64",
         "lv": "https://t.me/rigaperfumeclublv/39"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "spicy",
@@ -5671,7 +6093,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Cinnamon",
@@ -5730,7 +6152,16 @@
           "key": "woody",
           "pct": 71
         }
-      ]
+      ],
+      "card_notes": [
+        "Cinnamon",
+        "Rum",
+        "Sugar",
+        "Vanilla",
+        "Caramel",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-his-confession",
@@ -5754,6 +6185,8 @@
         "ru": "https://t.me/rigaperfumeclubru/63",
         "lv": "https://t.me/rigaperfumeclublv/38"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -5826,7 +6259,16 @@
           "key": "iris",
           "pct": 74
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Iris",
+        "Tonka Bean",
+        "Lavender",
+        "Cinnamon",
+        "Benzoin"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-art-of-arabia-iii",
@@ -5850,6 +6292,8 @@
         "ru": "https://t.me/rigaperfumeclubru/62",
         "lv": "https://t.me/rigaperfumeclublv/37"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet"
@@ -5919,7 +6363,16 @@
           "key": "balsamic",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Dates",
+        "Myrrh",
+        "Vanilla",
+        "Tobacco",
+        "Olibanum (Frankincense)",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-affection",
@@ -5943,6 +6396,8 @@
         "ru": "https://t.me/rigaperfumeclubru/61",
         "lv": "https://t.me/rigaperfumeclublv/36"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "woody",
@@ -5950,10 +6405,11 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn",
         "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Pistachio",
@@ -6009,7 +6465,16 @@
           "key": "white_floral",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Lactones",
+        "Pistachio",
+        "Vanilla",
+        "Hazelnut",
+        "Tonka Bean",
+        "Jasmine"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-la-african-drummer",
@@ -6033,6 +6498,8 @@
         "ru": "https://t.me/rigaperfumeclubru/60",
         "lv": "https://t.me/rigaperfumeclublv/35"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "sweet",
@@ -6095,7 +6562,16 @@
           "key": "coconut",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Ylang-Ylang",
+        "Musk",
+        "Coconut",
+        "Jasmine",
+        "Ambroxan",
+        "Vanilla"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-la-collection-d-antiquit-s-1505",
@@ -6119,6 +6595,8 @@
         "ru": "https://t.me/rigaperfumeclubru/59",
         "lv": "https://t.me/rigaperfumeclublv/34"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fruity",
@@ -6183,7 +6661,16 @@
           "key": "fresh_spicy",
           "pct": 57
         }
-      ]
+      ],
+      "card_notes": [
+        "Black Cherry",
+        "Balsamic Notes",
+        "Olibanum (Frankincense)",
+        "Guaiac Wood",
+        "Saffron",
+        "Styrax"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-la-collection-d-antiquit-s-1910",
@@ -6207,6 +6694,8 @@
         "ru": "https://t.me/rigaperfumeclubru/58",
         "lv": "https://t.me/rigaperfumeclublv/33"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fruity",
@@ -6214,10 +6703,11 @@
         "woody"
       ],
       "seasons": [
+        "spring",
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Apple",
@@ -6270,7 +6760,16 @@
           "key": "sweet",
           "pct": 68
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Tonka Bean",
+        "Apple",
+        "Davana",
+        "Cedar",
+        "Osmanthus"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-masa",
@@ -6294,6 +6793,8 @@
         "ru": "https://t.me/rigaperfumeclubru/57",
         "lv": "https://t.me/rigaperfumeclublv/32"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "fruity",
@@ -6302,6 +6803,7 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn",
         "winter"
       ],
@@ -6366,7 +6868,16 @@
           "key": "sweet",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Mineral Notes",
+        "Mango",
+        "Suede",
+        "Saffron",
+        "Violet Leaf",
+        "Osmanthus"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-ajwaa",
@@ -6390,6 +6901,8 @@
         "ru": "https://t.me/rigaperfumeclubru/56",
         "lv": "https://t.me/rigaperfumeclublv/31"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -6399,7 +6912,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Dates",
@@ -6452,7 +6965,16 @@
           "key": "aromatic",
           "pct": 68
         }
-      ]
+      ],
+      "card_notes": [
+        "Licorice",
+        "Dates",
+        "Myrrh",
+        "Elemi",
+        "Benzoin",
+        "Incense"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "afnan-turathi-brown",
@@ -6476,6 +6998,8 @@
         "ru": "https://t.me/rigaperfumeclubru/55",
         "lv": "https://t.me/rigaperfumeclublv/30"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "spicy",
@@ -6485,7 +7009,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Amber",
@@ -6540,7 +7064,16 @@
           "key": "patchouli",
           "pct": 82
         }
-      ]
+      ],
+      "card_notes": [
+        "Spicy Notes",
+        "Amber",
+        "Vanilla",
+        "Patchouli",
+        "Woody Notes",
+        "Balsamic Notes"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "pepe-jeans-for-him-cocktail",
@@ -6564,6 +7097,8 @@
         "ru": "https://t.me/rigaperfumeclubru/53",
         "lv": "https://t.me/rigaperfumeclublv/29"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -6626,7 +7161,16 @@
           "key": "green",
           "pct": 55
         }
-      ]
+      ],
+      "card_notes": [
+        "Yuzu",
+        "Grapefruit",
+        "Ginger",
+        "Cedar",
+        "Dry Wood",
+        "Cardamom"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-odyssey-aqua-edition",
@@ -6650,6 +7194,8 @@
         "ru": "https://t.me/rigaperfumeclubru/47",
         "lv": "https://t.me/rigaperfumeclublv/28"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -6712,7 +7258,16 @@
           "key": "woody",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Mint",
+        "Orange",
+        "Ambroxan",
+        "Grapefruit",
+        "Cypress",
+        "Lavender"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-al-qiam-gold",
@@ -6736,6 +7291,8 @@
         "ru": "https://t.me/rigaperfumeclubru/46",
         "lv": "https://t.me/rigaperfumeclublv/27"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "smoky",
         "spicy",
@@ -6747,30 +7304,17 @@
       ],
       "time_of_day": "night",
       "pyramid": {
-        "top": [
-          "Saffron",
-          "Raspberry"
-        ],
-        "heart": [
-          "Leather",
-          "Patchouli"
-        ],
-        "base": [
-          "Oud",
-          "Amber",
-          "Guaiac Wood",
-          "Vetiver"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
+        "Leather",
+        "Agarwood (Oud)",
         "Saffron",
         "Raspberry",
-        "Leather",
         "Patchouli",
-        "Oud",
-        "Amber",
-        "Guaiac Wood",
-        "Vetiver"
+        "Benzoin"
       ],
       "bottle_image": "bottles/lattafa-al-qiam-gold.webp",
       "fragrantica_rating": {
@@ -6798,7 +7342,16 @@
           "key": "woody",
           "pct": 77
         }
-      ]
+      ],
+      "card_notes": [
+        "Leather",
+        "Agarwood (Oud)",
+        "Saffron",
+        "Raspberry",
+        "Patchouli",
+        "Benzoin"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-shaheen-silver",
@@ -6822,6 +7375,8 @@
         "ru": "https://t.me/rigaperfumeclubru/45",
         "lv": "https://t.me/rigaperfumeclublv/26"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh"
@@ -6829,9 +7384,10 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Bergamot",
@@ -6882,7 +7438,16 @@
           "key": "patchouli",
           "pct": 75
         }
-      ]
+      ],
+      "card_notes": [
+        "Oakmoss",
+        "Bergamot",
+        "Patchouli",
+        "Currant Leaf and Bud",
+        "Musk",
+        "Amber"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-shaheen-gold",
@@ -6906,6 +7471,8 @@
         "ru": "https://t.me/rigaperfumeclubru/44",
         "lv": "https://t.me/rigaperfumeclublv/25"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fruity",
@@ -6917,7 +7484,7 @@
         "summer",
         "autumn"
       ],
-      "time_of_day": "day",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Pineapple",
@@ -6968,7 +7535,16 @@
           "key": "lavender",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Pineapple",
+        "Vanilla",
+        "Fig",
+        "Grapefruit",
+        "Lavender",
+        "Patchouli"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-ansaam-gold",
@@ -6992,6 +7568,8 @@
         "ru": "https://t.me/rigaperfumeclubru/43",
         "lv": "https://t.me/rigaperfumeclublv/24"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fruity",
@@ -7000,6 +7578,7 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn",
         "winter"
       ],
@@ -7056,7 +7635,16 @@
           "key": "vanilla",
           "pct": 60
         }
-      ]
+      ],
+      "card_notes": [
+        "Candies",
+        "Mandarin Orange",
+        "Musk",
+        "Vanilla",
+        "Jasmine",
+        "Raspberry"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-tharwah-silver",
@@ -7080,6 +7668,8 @@
         "ru": "https://t.me/rigaperfumeclubru/42",
         "lv": "https://t.me/rigaperfumeclublv/23"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -7142,7 +7732,16 @@
           "key": "lavender",
           "pct": 61
         }
-      ]
+      ],
+      "card_notes": [
+        "Mint",
+        "Clary Sage",
+        "Lavender",
+        "Bergamot",
+        "Vetiver",
+        "Musk"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-tharwah-gold",
@@ -7166,6 +7765,8 @@
         "ru": "https://t.me/rigaperfumeclubru/41",
         "lv": "https://t.me/rigaperfumeclublv/22"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "floral",
         "fresh",
@@ -7228,7 +7829,16 @@
           "key": "amber",
           "pct": 67
         }
-      ]
+      ],
+      "card_notes": [
+        "Orange Blossom",
+        "Vanilla",
+        "Lavender",
+        "Amber",
+        "Jasmine",
+        "Bergamot"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-al-qiam-silver",
@@ -7252,6 +7862,8 @@
         "ru": "https://t.me/rigaperfumeclubru/40",
         "lv": "https://t.me/rigaperfumeclublv/21"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "floral",
@@ -7311,7 +7923,16 @@
           "key": "woody",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Grapefruit",
+        "Ambroxan",
+        "Ginger",
+        "Musk",
+        "Vetiver",
+        "Sandalwood"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-ishq-al-shuyukh-gold",
@@ -7335,6 +7956,8 @@
         "ru": "https://t.me/rigaperfumeclubru/39",
         "lv": "https://t.me/rigaperfumeclublv/20"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "smoky",
         "sweet",
@@ -7398,7 +8021,16 @@
           "key": "amber",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Suede",
+        "Leather",
+        "Vanilla",
+        "Caramel",
+        "Tonka Bean",
+        "Saffron"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-ishq-al-shuyukh-silver",
@@ -7422,6 +8054,8 @@
         "ru": "https://t.me/rigaperfumeclubru/38",
         "lv": "https://t.me/rigaperfumeclublv/19"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fresh",
@@ -7432,7 +8066,8 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -7487,7 +8122,16 @@
           "key": "fresh_spicy",
           "pct": 88
         }
-      ]
+      ],
+      "card_notes": [
+        "Pineapple",
+        "Vanilla",
+        "Pepper",
+        "Lemon",
+        "Bergamot",
+        "Amberwood"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-nebras",
@@ -7511,6 +8155,8 @@
         "ru": "https://t.me/rigaperfumeclubru/37",
         "lv": "https://t.me/rigaperfumeclublv/18"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "spicy"
@@ -7519,7 +8165,7 @@
         "autumn",
         "winter"
       ],
-      "time_of_day": "night",
+      "time_of_day": "both",
       "pyramid": {
         "top": [
           "Red Berries",
@@ -7574,7 +8220,16 @@
           "key": "amber",
           "pct": 61
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cacao Pod",
+        "Sugar",
+        "Tonka Bean",
+        "Red Berries",
+        "Amber"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "swiss-arabian-zahra",
@@ -7598,6 +8253,8 @@
         "ru": "https://t.me/rigaperfumeclubru/31",
         "lv": "https://t.me/rigaperfumeclublv/16"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -7605,40 +8262,23 @@
       ],
       "seasons": [
         "spring",
-        "summer"
+        "summer",
+        "autumn",
+        "winter"
       ],
       "time_of_day": "day",
       "pyramid": {
-        "top": [
-          "Marigold",
-          "Fruity Notes",
-          "Green Notes"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Mimosa",
-          "Saffron"
-        ],
-        "base": [
-          "Sandalwood",
-          "Vanilla",
-          "Musk",
-          "Vetiver"
-        ]
+        "top": [],
+        "heart": [],
+        "base": []
       },
       "notes": [
-        "Marigold",
         "Fruity Notes",
-        "Green Notes",
-        "Rose",
-        "Jasmine",
+        "Red Berries",
         "Mimosa",
-        "Saffron",
-        "Sandalwood",
+        "French Marigold",
         "Vanilla",
-        "Musk",
-        "Vetiver"
+        "Musk"
       ],
       "bottle_image": "bottles/swiss-arabian-zahra.webp",
       "fragrantica_rating": {
@@ -7666,7 +8306,16 @@
           "key": "yellow_floral",
           "pct": 60
         }
-      ]
+      ],
+      "card_notes": [
+        "Fruity Notes",
+        "Red Berries",
+        "Mimosa",
+        "French Marigold",
+        "Vanilla",
+        "Musk"
+      ],
+      "pyramid_verified": false
     },
     {
       "id": "lattafa-vintage-radio",
@@ -7690,6 +8339,8 @@
         "ru": "https://t.me/rigaperfumeclubru/19",
         "lv": "https://t.me/rigaperfumeclublv/15"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fruity",
@@ -7697,9 +8348,9 @@
         "spicy"
       ],
       "seasons": [
+        "spring",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -7756,7 +8407,16 @@
           "key": "citrus",
           "pct": 70
         }
-      ]
+      ],
+      "card_notes": [
+        "Plum",
+        "Palo Santo",
+        "Lavender",
+        "Sandalwood",
+        "Sage",
+        "Bergamot"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-teriaq-intense",
@@ -7780,6 +8440,8 @@
         "ru": "https://t.me/rigaperfumeclubru/17",
         "lv": "https://t.me/rigaperfumeclublv/14"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "fruity",
@@ -7840,7 +8502,16 @@
           "key": "aromatic",
           "pct": 72
         }
-      ]
+      ],
+      "card_notes": [
+        "Plum Brandy",
+        "Cinnamon",
+        "Amber",
+        "Tonka Bean",
+        "Saffron",
+        "Benzoin"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-eternal-oud",
@@ -7864,6 +8535,8 @@
         "ru": "https://t.me/rigaperfumeclubru/16",
         "lv": "https://t.me/rigaperfumeclublv/13"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet",
@@ -7931,7 +8604,16 @@
           "key": "fruity",
           "pct": 53
         }
-      ]
+      ],
+      "card_notes": [
+        "Amber",
+        "Benzoin",
+        "Vanilla",
+        "Labdanum",
+        "Plum",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-atlas",
@@ -7955,6 +8637,8 @@
         "ru": "https://t.me/rigaperfumeclubru/15",
         "lv": "https://t.me/rigaperfumeclublv/12"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "spicy",
@@ -8017,7 +8701,16 @@
           "key": "mossy",
           "pct": 60
         }
-      ]
+      ],
+      "card_notes": [
+        "Sea Water",
+        "Salt",
+        "Ambergris",
+        "Oakmoss",
+        "Lemon",
+        "Sandalwood"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-art-of-universe",
@@ -8041,6 +8734,8 @@
         "ru": "https://t.me/rigaperfumeclubru/14",
         "lv": "https://t.me/rigaperfumeclublv/11"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "fruity",
@@ -8049,7 +8744,8 @@
       ],
       "seasons": [
         "spring",
-        "summer"
+        "summer",
+        "autumn"
       ],
       "time_of_day": "day",
       "pyramid": {
@@ -8106,7 +8802,16 @@
           "key": "green",
           "pct": 65
         }
-      ]
+      ],
+      "card_notes": [
+        "Pear",
+        "Mandarin Orange",
+        "Musk",
+        "Ginger",
+        "Bergamot",
+        "Orange Blossom"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-bade-e-al-oud-honor-and-glory",
@@ -8130,6 +8835,8 @@
         "ru": "https://t.me/rigaperfumeclubru/13",
         "lv": "https://t.me/rigaperfumeclublv/10"
       },
+      "inspired_kind": "",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "spicy",
@@ -8137,9 +8844,10 @@
         "woody"
       ],
       "seasons": [
+        "spring",
+        "summer",
         "autumn",
-        "winter",
-        "spring"
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -8198,7 +8906,16 @@
           "key": "woody",
           "pct": 61
         }
-      ]
+      ],
+      "card_notes": [
+        "Pineapple",
+        "Crème Brûlée",
+        "Vanilla",
+        "Cinnamon",
+        "Sandalwood",
+        "Curcuma (Turmeric)"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-asad",
@@ -8222,6 +8939,8 @@
         "ru": "https://t.me/rigaperfumeclubru/12",
         "lv": "https://t.me/rigaperfumeclublv/9"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "lighter",
       "accords": [
         "spicy",
         "woody",
@@ -8290,7 +9009,16 @@
           "key": "vanilla",
           "pct": 85
         }
-      ]
+      ],
+      "card_notes": [
+        "Pepper",
+        "Vanilla",
+        "Amber",
+        "Tobacco",
+        "Dry Wood",
+        "Patchouli"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "armaf-club-de-nuit-intense-men-edt",
@@ -8314,6 +9042,8 @@
         "ru": "https://t.me/rigaperfumeclubru/11",
         "lv": "https://t.me/rigaperfumeclublv/8"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "fresh",
         "fruity",
@@ -8387,7 +9117,16 @@
           "key": "woody",
           "pct": 62
         }
-      ]
+      ],
+      "card_notes": [
+        "Lemon",
+        "Birch",
+        "Pineapple",
+        "Bergamot",
+        "Musk",
+        "Black Currant"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "rasasi-hawas-tropical",
@@ -8411,6 +9150,8 @@
         "ru": "https://t.me/rigaperfumeclubru/10",
         "lv": "https://t.me/rigaperfumeclublv/7"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "fresh",
@@ -8476,7 +9217,16 @@
           "key": "vanilla",
           "pct": 76
         }
-      ]
+      ],
+      "card_notes": [
+        "Coconut",
+        "Coconut Water",
+        "Fig",
+        "Mint",
+        "Sandalwood",
+        "Tonka Bean"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "rasasi-hawas-black",
@@ -8500,6 +9250,8 @@
         "ru": "https://t.me/rigaperfumeclubru/9",
         "lv": "https://t.me/rigaperfumeclublv/6"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "woody",
         "fresh",
@@ -8508,7 +9260,8 @@
       "seasons": [
         "spring",
         "summer",
-        "autumn"
+        "autumn",
+        "winter"
       ],
       "time_of_day": "both",
       "pyramid": {
@@ -8565,7 +9318,16 @@
           "key": "fresh_spicy",
           "pct": 60
         }
-      ]
+      ],
+      "card_notes": [
+        "Oakmoss",
+        "Bergamot",
+        "Woody Notes",
+        "Pineapple",
+        "Grapefruit",
+        "Patchouli"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "french-avenue-liquid-brun",
@@ -8589,6 +9351,8 @@
         "ru": "https://t.me/rigaperfumeclubru/8",
         "lv": "https://t.me/rigaperfumeclublv/5"
       },
+      "inspired_kind": "close",
+      "inspired_nuance": "",
       "accords": [
         "sweet",
         "spicy",
@@ -8655,7 +9419,16 @@
           "key": "white_floral",
           "pct": 69
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cinnamon",
+        "Praline",
+        "Orange Blossom",
+        "Cardamom",
+        "Ambroxan"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "lattafa-khamrah-qahwa",
@@ -8679,6 +9452,8 @@
         "ru": "https://t.me/rigaperfumeclubru/7",
         "lv": "https://t.me/rigaperfumeclublv/4"
       },
+      "inspired_kind": "far",
+      "inspired_nuance": "",
       "accords": [
         "spicy",
         "sweet"
@@ -8746,7 +9521,16 @@
           "key": "coffee",
           "pct": 66
         }
-      ]
+      ],
+      "card_notes": [
+        "Vanilla",
+        "Cinnamon",
+        "Coffee",
+        "Praline",
+        "Tonka Bean",
+        "Cardamom"
+      ],
+      "pyramid_verified": true
     },
     {
       "id": "afnan-supremacy-collectors-edition",
@@ -8770,6 +9554,8 @@
         "ru": "https://t.me/rigaperfumeclubru/6",
         "lv": "https://t.me/rigaperfumeclublv/3"
       },
+      "inspired_kind": "style",
+      "inspired_nuance": "",
       "accords": [
         "fruity",
         "sweet",
@@ -8779,6 +9565,7 @@
       ],
       "seasons": [
         "spring",
+        "summer",
         "autumn",
         "winter"
       ],
@@ -8839,7 +9626,16 @@
           "key": "amber",
           "pct": 77
         }
-      ]
+      ],
+      "card_notes": [
+        "Pineapple",
+        "Bergamot",
+        "Oakmoss",
+        "Orange Blossom",
+        "White Flowers",
+        "Musk"
+      ],
+      "pyramid_verified": true
     }
   ]
 }

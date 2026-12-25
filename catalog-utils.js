@@ -204,9 +204,60 @@ export function getChannelDirectUrl(lang = "en") {
   return `https://t.me/${handle}?direct`;
 }
 
-export function formatEuro(amount, lang = "en") {
+export function formatEuro(amount) {
   const value = Number.isInteger(amount) ? String(amount) : amount.toFixed(2).replace(/\.00$/, "");
-  return lang === "en" ? `€${value}` : `${value} €`;
+  return `${value} €`;
+}
+
+const INSPIRED_TEMPLATES = {
+  ru: {
+    close: (x) => `Похож на ${x}`,
+    style: (x) => `В духе ${x}`,
+    far: (x) => `Отдалённо напоминает ${x}`,
+    disputed: (x) => `Кому-то напоминает ${x}, но большинство не согласно`,
+    nuance: {
+      lighter: ", но легче",
+      spicier: ", но прянее",
+      fresher: ", но свежее",
+      sweeter: ", но слаще",
+    },
+  },
+  lv: {
+    close: (x) => `Līdzīgs ${x}`,
+    style: (x) => `${x} stilā`,
+    far: (x) => `Attāli atgādina ${x}`,
+    disputed: (x) => `Dažiem atgādina ${x}, bet vairākums nepiekrīt`,
+    nuance: {
+      lighter: ", bet vieglāks",
+      spicier: ", bet pikantāks",
+      fresher: ", bet svaigāks",
+      sweeter: ", bet saldāks",
+    },
+  },
+  en: {
+    close: (x) => `Similar to ${x}`,
+    style: (x) => `In the style of ${x}`,
+    far: (x) => `Distantly recalls ${x}`,
+    disputed: (x) => `Some find it close to ${x}, most disagree`,
+    nuance: {
+      lighter: ", but lighter",
+      spicier: ", but spicier",
+      fresher: ", but fresher",
+      sweeter: ", but sweeter",
+    },
+  },
+};
+
+export function formatInspiredText(item, lang = "en", { inGrid = false } = {}) {
+  const insp = getLocalizedField(item?.inspired_by, lang).trim();
+  if (!insp) return "";
+  const tpl = INSPIRED_TEMPLATES[lang] || INSPIRED_TEMPLATES.en;
+  if (item?.disputed) {
+    return inGrid ? "" : tpl.disputed(insp);
+  }
+  const kind = item?.inspired_kind && tpl[item.inspired_kind] ? item.inspired_kind : "style";
+  const nuance = item?.inspired_nuance && tpl.nuance[item.inspired_nuance] ? tpl.nuance[item.inspired_nuance] : "";
+  return `${tpl[kind](insp)}${nuance}`;
 }
 
 export function formatTitle(item) {
@@ -243,12 +294,13 @@ export function getWeatherBucket(seasons = []) {
 }
 
 export function resolveInspiredAction(item, allItems, lang = "en") {
+  if (item?.disputed) return { mode: "none" };
   const insp = getLocalizedField(item?.inspired_by, lang).trim();
   if (!insp) return { mode: "none" };
 
   const inspLow = insp.toLowerCase();
   const sameOriginalCount = allItems.filter(
-    (it) => getLocalizedField(it.inspired_by, lang).trim().toLowerCase() === inspLow,
+    (it) => !it.disputed && getLocalizedField(it.inspired_by, lang).trim().toLowerCase() === inspLow,
   ).length;
   if (sameOriginalCount >= 2) {
     return { mode: "query", value: insp };
@@ -257,7 +309,7 @@ export function resolveInspiredAction(item, allItems, lang = "en") {
   const house = extractOriginalHouse(insp);
   if (house !== "original" && house !== "other") {
     const sameHouseCount = allItems.filter(
-      (it) => extractOriginalHouse(getLocalizedField(it.inspired_by, lang)) === house,
+      (it) => !it.disputed && extractOriginalHouse(getLocalizedField(it.inspired_by, lang)) === house,
     ).length;
     if (sameHouseCount >= 2) {
       return { mode: "dnaHouse", value: house };
@@ -352,6 +404,7 @@ function getSearchIndex(item) {
     ...(item.pyramid?.top || []),
     ...(item.pyramid?.heart || []),
     ...(item.pyramid?.base || []),
+    ...(item.card_notes || []),
     ...(item.notes || []),
   ];
   const localizedNotes = pyramidNotes.flatMap((n) => getAllNoteForms(n));
@@ -493,7 +546,10 @@ export function filterAndSortDecants(items, options = {}) {
       if (weather === "warm" && bucket === "cool") continue;
       if (weather === "cool" && bucket === "warm") continue;
     }
-    if (dnaHouse && dnaHouse !== "all" && house !== dnaHouse) continue;
+    if (dnaHouse && dnaHouse !== "all") {
+      if (item.disputed) continue;
+      if (house !== dnaHouse) continue;
+    }
 
     let maxTier = 0;
     if (isStrictNoteOrAccord) {
@@ -575,6 +631,7 @@ export function computeFacetCounts(items, filters = {}) {
   const forDna = filterAndSortDecants(items, { query, weather, accord, brand, dnaHouse: "all", lang });
   const dna = { all: forDna.length };
   for (const it of forDna) {
+    if (it.disputed) continue;
     const h = extractOriginalHouse(getLocalizedField(it.inspired_by, lang));
     dna[h] = (dna[h] || 0) + 1;
   }
