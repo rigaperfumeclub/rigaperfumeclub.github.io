@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:55:50.095690+00:00",
+  "updated_at": "2026-12-25T19:20:52.521332+00:00",
   "channels": {
     "ru": "rigaperfumeclubru",
     "en": "rigaperfumeclubeng",
@@ -19,7 +19,7 @@
       "lv": 99
     },
     "new_images_downloaded": 0,
-    "elapsed_sec": 3.12
+    "elapsed_sec": 3.77
   },
   "items": [
     {
@@ -47,9 +47,7 @@
       "inspired_kind": "style",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
-        "spicy",
-        "sweet"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -137,7 +135,6 @@
       "inspired_kind": "style",
       "inspired_nuance": "spicier",
       "accords": [
-        "fresh",
         "woody",
         "spicy"
       ],
@@ -225,8 +222,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "floral",
-        "fresh"
+        "floral"
       ],
       "seasons": [
         "spring",
@@ -311,7 +307,6 @@
       "accords": [
         "spicy",
         "sweet",
-        "fresh",
         "woody"
       ],
       "seasons": [
@@ -397,7 +392,6 @@
       "accords": [
         "spicy",
         "woody",
-        "fresh",
         "smoky"
       ],
       "seasons": [
@@ -497,8 +491,7 @@
       "inspired_nuance": "",
       "accords": [
         "sweet",
-        "spicy",
-        "floral"
+        "spicy"
       ],
       "seasons": [
         "spring",
@@ -706,8 +699,7 @@
       "inspired_kind": "",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
-        "spicy"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -1155,8 +1147,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "floral",
-        "fresh"
+        "floral"
       ],
       "seasons": [
         "autumn",
@@ -1251,7 +1242,6 @@
       "accords": [
         "fresh",
         "woody",
-        "spicy",
         "sweet",
         "fruity"
       ],
@@ -1661,8 +1651,7 @@
       "accords": [
         "sweet",
         "fresh",
-        "woody",
-        "spicy"
+        "woody"
       ],
       "seasons": [
         "spring",
@@ -1847,7 +1836,6 @@
       "inspired_kind": "close",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
         "spicy",
         "fruity",
         "smoky"
@@ -2148,7 +2136,6 @@
       "accords": [
         "sweet",
         "fruity",
-        "fresh",
         "spicy"
       ],
       "seasons": [
@@ -2253,8 +2240,7 @@
       "inspired_nuance": "",
       "accords": [
         "floral",
-        "fresh",
-        "spicy"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -2624,7 +2610,6 @@
       "inspired_kind": "close",
       "inspired_nuance": "",
       "accords": [
-        "floral",
         "fruity",
         "sweet",
         "spicy"
@@ -2804,8 +2789,7 @@
       "inspired_kind": "style",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
-        "spicy"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -2898,8 +2882,8 @@
       "inspired_kind": "close",
       "inspired_nuance": "",
       "accords": [
-        "spicy",
-        "fresh"
+        "fresh",
+        "spicy"
       ],
       "seasons": [
         "spring",
@@ -2999,7 +2983,6 @@
       "inspired_nuance": "",
       "accords": [
         "fresh",
-        "spicy",
         "woody"
       ],
       "seasons": [
@@ -3109,8 +3092,8 @@
       "inspired_kind": "",
       "inspired_nuance": "",
       "accords": [
-        "spicy",
         "fresh",
+        "spicy",
         "woody"
       ],
       "seasons": [
@@ -3216,8 +3199,7 @@
       "accords": [
         "fresh",
         "floral",
-        "spicy",
-        "sweet"
+        "spicy"
       ],
       "seasons": [
         "spring",
@@ -3404,7 +3386,6 @@
       "inspired_kind": "",
       "inspired_nuance": "",
       "accords": [
-        "spicy",
         "smoky",
         "woody",
         "fresh"
@@ -3508,10 +3489,7 @@
       "inspired_kind": "",
       "inspired_nuance": "",
       "accords": [
-        "woody",
-        "fresh",
-        "floral",
-        "spicy"
+        "woody"
       ],
       "seasons": [
         "autumn",
@@ -3684,7 +3662,6 @@
       "inspired_nuance": "",
       "accords": [
         "woody",
-        "fresh",
         "spicy",
         "floral"
       ],
@@ -3889,7 +3866,6 @@
       "inspired_nuance": "",
       "accords": [
         "woody",
-        "fresh",
         "smoky",
         "sweet"
       ],
@@ -3993,8 +3969,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "sweet",
-        "fresh"
+        "sweet"
       ],
       "seasons": [
         "autumn",
@@ -4292,7 +4267,6 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "fresh",
         "fruity"
       ],
       "seasons": [
@@ -4376,9 +4350,7 @@
       "inspired_kind": "close",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
         "spicy",
-        "floral",
         "woody"
       ],
       "seasons": [
@@ -4481,8 +4453,8 @@
       "inspired_kind": "style",
       "inspired_nuance": "",
       "accords": [
-        "spicy",
         "fresh",
+        "spicy",
         "woody"
       ],
       "seasons": [
@@ -4587,9 +4559,7 @@
       "inspired_kind": "style",
       "inspired_nuance": "",
       "accords": [
-        "fresh",
-        "spicy",
-        "floral"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -4876,8 +4846,7 @@
       "accords": [
         "smoky",
         "fruity",
-        "sweet",
-        "spicy"
+        "sweet"
       ],
       "seasons": [
         "autumn",
@@ -5063,8 +5032,7 @@
       "inspired_nuance": "",
       "accords": [
         "floral",
-        "fresh",
-        "fruity"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -5144,8 +5112,7 @@
       "accords": [
         "spicy",
         "smoky",
-        "woody",
-        "fresh"
+        "woody"
       ],
       "seasons": [
         "spring",
@@ -5240,8 +5207,8 @@
       "inspired_kind": "close",
       "inspired_nuance": "",
       "accords": [
-        "spicy",
         "fresh",
+        "spicy",
         "woody"
       ],
       "seasons": [
@@ -5411,8 +5378,8 @@
       "inspired_kind": "style",
       "inspired_nuance": "",
       "accords": [
-        "floral",
-        "fresh"
+        "fresh",
+        "floral"
       ],
       "seasons": [
         "spring",
@@ -5514,7 +5481,6 @@
       "inspired_nuance": "",
       "accords": [
         "sweet",
-        "floral",
         "spicy"
       ],
       "seasons": [
@@ -5801,7 +5767,6 @@
       "accords": [
         "woody",
         "floral",
-        "fresh",
         "spicy"
       ],
       "seasons": [
@@ -6501,8 +6466,8 @@
       "inspired_kind": "",
       "inspired_nuance": "",
       "accords": [
-        "floral",
         "sweet",
+        "floral",
         "fruity"
       ],
       "seasons": [
@@ -6905,8 +6870,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "sweet",
-        "fresh"
+        "sweet"
       ],
       "seasons": [
         "autumn",
@@ -7101,7 +7065,6 @@
       "inspired_nuance": "",
       "accords": [
         "fresh",
-        "spicy",
         "woody"
       ],
       "seasons": [
@@ -7198,7 +7161,6 @@
       "inspired_nuance": "",
       "accords": [
         "fresh",
-        "spicy",
         "woody"
       ],
       "seasons": [
@@ -7476,8 +7438,7 @@
       "accords": [
         "sweet",
         "fruity",
-        "fresh",
-        "floral"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -7573,8 +7534,7 @@
       "accords": [
         "sweet",
         "fruity",
-        "fresh",
-        "floral"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -7672,9 +7632,7 @@
       "inspired_nuance": "",
       "accords": [
         "fresh",
-        "spicy",
-        "woody",
-        "floral"
+        "woody"
       ],
       "seasons": [
         "spring",
@@ -7866,7 +7824,6 @@
       "inspired_nuance": "",
       "accords": [
         "fresh",
-        "floral",
         "spicy",
         "woody"
       ],
@@ -8060,8 +8017,7 @@
         "sweet",
         "fresh",
         "fruity",
-        "woody",
-        "spicy"
+        "woody"
       ],
       "seasons": [
         "spring",
@@ -8344,8 +8300,7 @@
       "accords": [
         "woody",
         "fruity",
-        "fresh",
-        "spicy"
+        "fresh"
       ],
       "seasons": [
         "spring",
@@ -8444,8 +8399,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "fruity",
-        "fresh"
+        "fruity"
       ],
       "seasons": [
         "autumn",
@@ -8539,9 +8493,7 @@
       "inspired_nuance": "",
       "accords": [
         "spicy",
-        "sweet",
-        "floral",
-        "fruity"
+        "sweet"
       ],
       "seasons": [
         "autumn",
@@ -8739,7 +8691,6 @@
       "accords": [
         "fresh",
         "fruity",
-        "spicy",
         "sweet"
       ],
       "seasons": [
@@ -9254,8 +9205,7 @@
       "inspired_nuance": "",
       "accords": [
         "woody",
-        "fresh",
-        "spicy"
+        "fresh"
       ],
       "seasons": [
         "spring",

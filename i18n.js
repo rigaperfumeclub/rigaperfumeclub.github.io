@@ -46,7 +46,6 @@ export const I18N = {
     sortName: "Name A–Z",
     ratingLabel: "Fragrantica",
     otherNiche: "Other niche & designer",
-    originalScents: "Original compositions",
     showing: (n, total) => (n === total ? `${total} scents` : `${n} of ${total}`),
     emptyTitle: "No matching scents",
     emptySub: "Try another original name or reset filters",
@@ -100,7 +99,7 @@ export const I18N = {
       woody: "Woody & vetiver",
       smoky: "Oud, leather & smoke",
       fruity: "Fruity & tropical",
-      floral: "Floral & iris",
+      floral: "Floral & powdery",
     },
   },
   lv: {
@@ -137,7 +136,6 @@ export const I18N = {
     sortName: "Nosaukums A–Z",
     ratingLabel: "Fragrantica",
     otherNiche: "Citi nišas un dizaineru",
-    originalScents: "Oriģinālas kompozīcijas",
     showing: (n, total) => (n === total ? `${pluralLv(total, "aromāts", "aromāti")}` : `${n} no ${total}`),
     emptyTitle: "Nekas netika atrasts",
     emptySub: "Pamēģini citu oriģinālu vai notīri filtrus",
@@ -191,7 +189,7 @@ export const I18N = {
       woody: "Koksne un vetivērija",
       smoky: "Ūds, āda un dūmi",
       fruity: "Augļu un tropiski",
-      floral: "Ziedu un īriss",
+      floral: "Ziedu un pūdera",
     },
   },
   ru: {
@@ -228,7 +226,6 @@ export const I18N = {
     sortName: "По названию A–Z",
     ratingLabel: "Fragrantica",
     otherNiche: "Другая ниша и люкс",
-    originalScents: "Самостоятельные ароматы",
     showing: (n, total) => (n === total ? pluralRu(total, "аромат", "аромата", "ароматов") : `${n} из ${total}`),
     emptyTitle: "Ничего не найдено",
     emptySub: "Попробуйте другое название оригинала или сбросьте фильтры",
@@ -282,7 +279,7 @@ export const I18N = {
       woody: "Древесные и ветивер",
       smoky: "Уд, кожа и дым",
       fruity: "Фруктовые и тропики",
-      floral: "Цветочные и ирис",
+      floral: "Цветочные и пудровые",
     },
   },
 };
@@ -299,10 +296,8 @@ export function detectLang() {
   } catch {
     // ignore
   }
-  const nav = (navigator.language || "en").toLowerCase();
-  if (nav.startsWith("ru")) return "ru";
-  if (nav.startsWith("lv")) return "lv";
-  return "en";
+  // The owner sells in Riga: a new visitor always starts in Latvian
+  return "lv";
 }
 
 export function saveLang(lang) {

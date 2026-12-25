@@ -48,7 +48,7 @@ function readFiltersFromUrl() {
     query: p.get("q") || "",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
     accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
-    dnaHouse: p.get("dna") || "all",
+    dnaHouse: p.get("dna") && p.get("dna") !== "original" ? p.get("dna") : "all",
     brand: p.get("brand") || "all",
     sort: validSorts.has(p.get("sort")) ? p.get("sort") : "popular",
     scent: p.get("scent") || "",
@@ -267,7 +267,6 @@ function getDnaHouseRows(dnaCounts) {
     .map(([k]) => [k, dnaCounts[k] || 0]);
   const rows = [["all", dnaCounts.all || 0], ...named];
   if (allCounts.get("other")) rows.push(["other", dnaCounts.other || 0]);
-  if (allCounts.get("original")) rows.push(["original", dnaCounts.original || 0]);
   return rows;
 }
 
@@ -275,7 +274,6 @@ function getDynamicHeading() {
   const dict = d();
   if (state.dnaHouse !== "all") {
     if (state.dnaHouse === "other") return dict.otherNiche;
-    if (state.dnaHouse === "original") return dict.originalScents;
     return state.dnaHouse;
   }
   if (state.brand !== "all") return state.brand;
@@ -381,9 +379,7 @@ function renderActiveFilterChips() {
     const lbl =
       state.dnaHouse === "other"
         ? dict.otherNiche
-        : state.dnaHouse === "original"
-          ? dict.originalScents
-          : state.dnaHouse;
+        : state.dnaHouse;
     chips.push(["dnaHouse", lbl]);
   }
 
@@ -456,9 +452,7 @@ function renderSidebar() {
         ? dict.all
         : key === "other"
           ? dict.otherNiche
-          : key === "original"
-            ? dict.originalScents
-            : key;
+          : key;
     const opt = document.createElement("option");
     opt.value = key;
     opt.textContent = `${label} (${count})`;
