@@ -22,10 +22,16 @@ import {
 } from "./i18n.js";
 import { mountSharedOverlays } from "./shared-drawer.js";
 
+function scrollBehavior() {
+  return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+}
+
 function readFiltersFromUrl() {
   const p = new URLSearchParams(window.location.search);
   const validSorts = new Set(["popular", "rating", "dna", "brand", "newest", "name"]);
+  const rawLang = (p.get("lang") || "").toLowerCase();
   return {
+    lang: ["en", "lv", "ru"].includes(rawLang) ? rawLang : "",
     query: p.get("q") || "",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
     accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
@@ -40,7 +46,6 @@ const initialUrl = readFiltersFromUrl();
 
 const state = {
   items: [],
-  assetPrefix: "",
   lang: detectLang(),
   query: initialUrl.query,
   weather: initialUrl.weather,
@@ -61,7 +66,6 @@ function buildUrl() {
     else url.searchParams.set(k, v);
   };
   url.searchParams.set("lang", state.lang);
-  url.searchParams.delete("tab");
   setOrDel("q", state.query.trim(), "");
   setOrDel("weather", state.weather, "all");
   setOrDel("accord", state.accord, "all");
@@ -70,6 +74,18 @@ function buildUrl() {
   setOrDel("sort", state.sort, "popular");
   setOrDel("scent", state.activeScentId, "");
   return url;
+}
+
+function syncDocumentTitle() {
+  const base = d().clubName;
+  if (state.activeScentId) {
+    const active = state.items.find((i) => i.id === state.activeScentId);
+    if (active) {
+      document.title = `${active.brand} ${active.name} — ${base}`;
+      return;
+    }
+  }
+  document.title = base;
 }
 
 function syncUrl(push = false) {
@@ -107,9 +123,10 @@ const overlays = mountSharedOverlays(
       syncSearchInputs(action.note);
       // Replace the modal ?scent= entry with the filtered view so Back cleanly returns to pre-modal state!
       syncUrl(false);
+      syncDocumentTitle();
       renderSidebar();
       renderGrid();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollBehavior() });
       return;
     } else if (action.type === "applyInspiredFromModal") {
       state.activeScentId = "";
@@ -125,12 +142,14 @@ const overlays = mountSharedOverlays(
         syncSearchInputs(action.value);
       }
       syncUrl(false);
+      syncDocumentTitle();
       renderSidebar();
       renderGrid();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollBehavior() });
       return;
     } else if (action.type === "modalOpened") {
       state.activeScentId = action.id;
+      syncDocumentTitle();
       if (action.isDirect) {
         state.modalPushedHistory = false;
         syncUrl(false);
@@ -143,6 +162,7 @@ const overlays = mountSharedOverlays(
       const mode = resolveModalCloseMode({ pushedBySite: state.modalPushedHistory });
       state.activeScentId = "";
       state.modalPushedHistory = false;
+      syncDocumentTitle();
       if (mode === "back") {
         window.history.back();
       } else {
@@ -158,7 +178,7 @@ const overlays = mountSharedOverlays(
 
 function scrollToHowTo() {
   const target = document.getElementById("howToOrder");
-  if (target) target.scrollIntoView({ behavior: "smooth" });
+  if (target) target.scrollIntoView({ behavior: scrollBehavior() });
 }
 
 function d() {
@@ -280,8 +300,12 @@ function renderStatic() {
   contactBtn.href = getChannelDirectUrl(state.lang);
   contactBtn.textContent = dict.contact;
 
-  document.getElementById("searchInput").placeholder = dict.search;
-  document.getElementById("mobileSearchInput").placeholder = dict.search;
+  const desktopSearch = document.getElementById("searchInput");
+  const mobileSearch = document.getElementById("mobileSearchInput");
+  desktopSearch.placeholder = dict.search;
+  desktopSearch.setAttribute("aria-label", dict.search);
+  mobileSearch.placeholder = dict.search;
+  mobileSearch.setAttribute("aria-label", dict.search);
   document.getElementById("weatherHeading").textContent = dict.weatherLabel;
   document.getElementById("familyHeading").textContent = dict.familyLabel;
   document.getElementById("dnaHeading").textContent = dict.dnaLabel;
@@ -292,7 +316,9 @@ function renderStatic() {
   document.getElementById("resetBtn").textContent = dict.clearFilters;
 
   document.querySelectorAll(".lang-seg button").forEach((b) => {
-    b.classList.toggle("active", b.dataset.lang === state.lang);
+    const active = b.dataset.lang === state.lang;
+    b.classList.toggle("active", active);
+    b.setAttribute("aria-pressed", String(active));
   });
 
   const sortSel = document.getElementById("sortSelect");
@@ -516,7 +542,10 @@ function syncSearchInputs(val) {
   if (mobile.value !== val) mobile.value = val;
 }
 
+let sidebarTriggerEl = null;
+
 function openSidebarDrawer() {
+  sidebarTriggerEl = document.activeElement;
   document.getElementById("sidebar").classList.add("open");
   document.getElementById("sidebarScrim").hidden = false;
   document.body.style.overflow = "hidden";
@@ -529,6 +558,10 @@ function closeSidebarDrawer() {
   sb.classList.remove("open");
   document.getElementById("sidebarScrim").hidden = true;
   if (!overlays.isAnyOpen()) document.body.style.overflow = "";
+  if (sidebarTriggerEl && typeof sidebarTriggerEl.focus === "function") {
+    sidebarTriggerEl.focus();
+  }
+  sidebarTriggerEl = null;
 }
 
 function resetFilters() {
@@ -546,11 +579,11 @@ function bind() {
   document.getElementById("brandHome").addEventListener("click", (e) => {
     e.preventDefault();
     resetFilters();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: scrollBehavior() });
   });
 
   document.getElementById("navCatalogBtn").addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: scrollBehavior() });
   });
 
   document.getElementById("navHowToLink").addEventListener("click", (e) => {
@@ -681,16 +714,20 @@ function bind() {
       syncUrl(true);
       renderSidebar();
       renderGrid();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollBehavior() });
       return;
     }
     const open = e.target.closest("[data-open]");
     if (open) overlays.openPhoto(open.dataset.open, { isDirect: false });
   });
 
-  // Full popstate sync: restores BOTH modal AND all filters so URL and UI always match!
+  // Full popstate sync: restores language, modal, AND all filters so URL and UI always match!
   window.addEventListener("popstate", () => {
     const next = readFiltersFromUrl();
+    if (next.lang && next.lang !== state.lang) {
+      state.lang = next.lang;
+      saveLang(state.lang);
+    }
     state.weather = next.weather;
     state.accord = next.accord;
     state.dnaHouse = next.dnaHouse;
@@ -700,28 +737,41 @@ function bind() {
     renderStatic();
     renderSidebar();
     renderGrid();
+    renderBagButton();
 
     if (next.scent && state.items.some((i) => i.id === next.scent)) {
       state.activeScentId = next.scent;
+      syncDocumentTitle();
       overlays.openPhoto(next.scent, { fromPopstate: true });
     } else if (state.activeScentId) {
       state.activeScentId = "";
       state.modalPushedHistory = false;
+      syncDocumentTitle();
       overlays.closePhoto({ fromPopstate: true });
+    } else {
+      syncDocumentTitle();
+      overlays.refresh();
     }
   });
 
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && document.getElementById("sidebar").classList.contains("open")) {
-      closeSidebarDrawer();
-      return;
+    const sb = document.getElementById("sidebar");
+    if (sb.classList.contains("open")) {
+      if (e.key === "Escape") {
+        closeSidebarDrawer();
+        return;
+      }
+      if (e.key === "Tab") {
+        overlays.trapFocus(sb, e);
+        return;
+      }
     }
     if (
       e.key === "/" &&
       document.activeElement?.tagName !== "INPUT" &&
       document.activeElement?.tagName !== "TEXTAREA" &&
       !overlays.isAnyOpen() &&
-      !document.getElementById("sidebar").classList.contains("open")
+      !sb.classList.contains("open")
     ) {
       e.preventDefault();
       document.getElementById("searchInput").focus();
@@ -736,14 +786,19 @@ async function loadCatalog() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.items = data.items || [];
+    if (state.items.length > 0 && state.bag.length > 0) {
+      const validIds = new Set(state.items.map((i) => i.id));
+      const pruned = state.bag.filter((b) => validIds.has(b.id) && b.qty > 0 && (b.variant === "2ml" || b.variant === "5ml"));
+      if (pruned.length !== state.bag.length) {
+        state.bag = pruned;
+        saveBag(state.bag);
+      }
+    }
   } catch {
     state.loadError = true;
   }
 
   syncSearchInputs(state.query);
-  if (new URLSearchParams(window.location.search).has("tab")) {
-    syncUrl(false);
-  }
   renderStatic();
   renderSidebar();
   renderGrid();
@@ -751,6 +806,7 @@ async function loadCatalog() {
 
   if (initialUrl.scent && state.items.some((i) => i.id === initialUrl.scent)) {
     state.activeScentId = initialUrl.scent;
+    syncDocumentTitle();
     overlays.openPhoto(initialUrl.scent, { isDirect: true });
   }
 }

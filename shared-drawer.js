@@ -26,7 +26,7 @@ export function mountSharedOverlays(getState, onChange) {
         </button>
         <div class="ov-photo-grid">
           <div class="ov-photo-media">
-            <img id="ovPhotoImg" src="" alt="" />
+            <img id="ovPhotoImg" src="" alt="" width="720" height="720" decoding="async" />
           </div>
           <div class="ov-photo-info">
             <div class="ov-header-block">
@@ -126,6 +126,22 @@ export function mountSharedOverlays(getState, onChange) {
     );
   }
 
+  function trapFocus(container, e) {
+    const focusables = [...container.querySelectorAll(
+      'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
+    )].filter((el) => el.offsetParent !== null);
+    if (focusables.length === 0) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+
   function renderPhoto(id, opts = {}) {
     const st = getState();
     const item = st.items.find((i) => i.id === id);
@@ -135,11 +151,10 @@ export function mountSharedOverlays(getState, onChange) {
     activePhotoId = id;
 
     const d = I18N[st.lang] || I18N.en;
-    const prefix = st.assetPrefix ?? "";
 
     document.getElementById("ovPhotoClose").setAttribute("aria-label", d.ariaClose);
     const imgEl = document.getElementById("ovPhotoImg");
-    imgEl.src = prefix + (item.bottle_image || item.image);
+    imgEl.src = item.bottle_image || item.image;
     imgEl.alt = formatTitle(item);
 
     document.getElementById("ovPhotoBrand").textContent = item.brand;
@@ -322,10 +337,10 @@ export function mountSharedOverlays(getState, onChange) {
   function renderBag() {
     const st = getState();
     const d = I18N[st.lang] || I18N.en;
-    const prefix = st.assetPrefix ?? "";
     const summary = computeDecantBag(st.bag, st.items);
 
     document.getElementById("ovBagClose").setAttribute("aria-label", d.ariaClose);
+    document.getElementById("ovOrderTextarea").setAttribute("aria-label", d.ariaOrderText);
     document.getElementById("ovBagTitle").textContent = d.cart;
     document.getElementById("ovBagHowTo").textContent = d.navHowTo;
     document.getElementById("ovBagSub").textContent =
@@ -352,7 +367,7 @@ export function mountSharedOverlays(getState, onChange) {
                  const p2 = it.prices?.["2ml"] ?? 1;
                  return `
                    <div class="ov-line">
-                     <img class="ov-line-img" src="${esc(prefix + (it.bottle_image || it.image))}" alt="${esc(formatTitle(it))}" />
+                     <img class="ov-line-img" src="${esc(it.bottle_image || it.image)}" alt="${esc(formatTitle(it))}" width="44" height="44" loading="lazy" decoding="async" />
                      <div class="ov-line-main">
                        <p class="ov-line-name">${esc(formatTitle(it))}</p>
                        <p class="ov-line-meta mono">${esc(formatEuro(p2, st.lang))}</p>
@@ -375,7 +390,7 @@ export function mountSharedOverlays(getState, onChange) {
         .map(
           (line) => `
       <div class="ov-line">
-        <img class="ov-line-img" src="${esc(prefix + (line.item.bottle_image || line.item.image))}" alt="${esc(formatTitle(line.item))}" />
+        <img class="ov-line-img" src="${esc(line.item.bottle_image || line.item.image)}" alt="${esc(formatTitle(line.item))}" width="44" height="44" loading="lazy" decoding="async" />
         <div class="ov-line-main">
           <p class="ov-line-name">${esc(formatTitle(line.item))}</p>
           <p class="ov-line-meta mono">${esc(d.ml(line.ml))} · ${esc(formatEuro(line.lineTotal, st.lang))}</p>
@@ -479,12 +494,16 @@ export function mountSharedOverlays(getState, onChange) {
       try {
         await navigator.share({ title: item ? formatTitle(item) : d.clubName, url: shareUrl });
         return;
-      } catch {
-        // ignore cancel
+      } catch (err) {
+        if (err?.name === "AbortError") return;
       }
     }
     const ok = await copyToClipboard(shareUrl);
     if (ok) toast(d.linkCopiedToast);
+  });
+
+  document.getElementById("ovOrderTextarea").addEventListener("focus", (e) => {
+    e.target.select();
   });
 
   document.getElementById("ovBagClose").addEventListener("click", closeBag);
@@ -570,9 +589,16 @@ export function mountSharedOverlays(getState, onChange) {
   });
 
   window.addEventListener("keydown", (e) => {
+    const photoBack = document.getElementById("photoModalBackdrop");
+    const bagBack = document.getElementById("bagDrawerBackdrop");
     if (e.key === "Escape") {
-      if (!document.getElementById("photoModalBackdrop").hidden) closePhoto();
-      else if (!document.getElementById("bagDrawerBackdrop").hidden) closeBag();
+      if (!photoBack.hidden) closePhoto();
+      else if (!bagBack.hidden) closeBag();
+      return;
+    }
+    if (e.key === "Tab") {
+      if (!photoBack.hidden) trapFocus(photoBack.querySelector(".ov-photo-dialog"), e);
+      else if (!bagBack.hidden) trapFocus(bagBack.querySelector(".ov-drawer"), e);
     }
   });
 
@@ -581,6 +607,7 @@ export function mountSharedOverlays(getState, onChange) {
     closePhoto,
     openBag,
     isAnyOpen,
+    trapFocus,
     toast,
     refresh() {
       if (activePhotoId) renderPhoto(activePhotoId);

@@ -472,9 +472,7 @@ export function filterAndSortDecants(items, options = {}) {
     accord = "all",
     weather = "all",
     dnaHouse = "all",
-    kind = "all",
     sort = "popular",
-    sortDir = "asc",
     lang = "en",
   } = options;
 
@@ -496,8 +494,6 @@ export function filterAndSortDecants(items, options = {}) {
       if (weather === "cool" && bucket === "warm") continue;
     }
     if (dnaHouse && dnaHouse !== "all" && house !== dnaHouse) continue;
-    if (kind === "clones" && !inspired) continue;
-    if (kind === "originals" && Boolean(inspired)) continue;
 
     let maxTier = 0;
     if (isStrictNoteOrAccord) {
@@ -519,24 +515,23 @@ export function filterAndSortDecants(items, options = {}) {
     scored.push({ item, tier: maxTier });
   }
 
-  const dir = sortDir === "desc" ? -1 : 1;
   const compareItems = (a, b) => {
     if (sort === "popular") {
       const va = a.fragrantica_rating?.votes ?? 0;
       const vb = b.fragrantica_rating?.votes ?? 0;
-      if (vb !== va) return (vb - va) * dir;
+      if (vb !== va) return vb - va;
       const sa = a.fragrantica_rating?.score ?? 0;
       const sb = b.fragrantica_rating?.score ?? 0;
-      if (sb !== sa) return (sb - sa) * dir;
+      if (sb !== sa) return sb - sa;
       return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" });
     }
     if (sort === "rating") {
       const sa = a.fragrantica_rating?.score ?? 0;
       const sb = b.fragrantica_rating?.score ?? 0;
-      if (sb !== sa) return (sb - sa) * dir;
+      if (sb !== sa) return sb - sa;
       const va = a.fragrantica_rating?.votes ?? 0;
       const vb = b.fragrantica_rating?.votes ?? 0;
-      if (vb !== va) return (vb - va) * dir;
+      if (vb !== va) return vb - va;
       return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" });
     }
     if (sort === "dna") {
@@ -544,32 +539,20 @@ export function filterAndSortDecants(items, options = {}) {
       const ib = getLocalizedField(b.inspired_by, lang);
       if (Boolean(ia) !== Boolean(ib)) return ia ? -1 : 1;
       const cmp = ia.localeCompare(ib, "en", { sensitivity: "base" });
-      if (cmp !== 0) return cmp * dir;
+      if (cmp !== 0) return cmp;
       return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" });
     }
     if (sort === "brand") {
       const cmp = (a.brand || "").localeCompare(b.brand || "", "en", { sensitivity: "base" });
-      if (cmp !== 0) return cmp * dir;
+      if (cmp !== 0) return cmp;
       return (a.name || "").localeCompare(b.name || "", "en", { sensitivity: "base" });
     }
     if (sort === "name") {
       const cmp = (a.name || "").localeCompare(b.name || "", "en", { sensitivity: "base" });
-      if (cmp !== 0) return cmp * dir;
-      return (a.brand || "").localeCompare(b.brand || "", "en", { sensitivity: "base" }) * dir;
+      if (cmp !== 0) return cmp;
+      return (a.brand || "").localeCompare(b.brand || "", "en", { sensitivity: "base" });
     }
-    if (sort === "weather") {
-      const rank = { warm: 0, all: 1, cool: 2, unknown: 3 };
-      const diff = (rank[getWeatherBucket(a.seasons)] ?? 1) - (rank[getWeatherBucket(b.seasons)] ?? 1);
-      if (diff !== 0) return diff * dir;
-      return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" });
-    }
-    if (sort === "price") {
-      const diff = (a.prices?.["2ml"] ?? 1) - (b.prices?.["2ml"] ?? 1);
-      if (diff !== 0) return diff * dir;
-      return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" });
-    }
-    const cmp = (b.date || "").localeCompare(a.date || "") || (b.post_order || 0) - (a.post_order || 0);
-    return sortDir === "desc" ? -cmp : cmp;
+    return (b.date || "").localeCompare(a.date || "") || (b.post_order || 0) - (a.post_order || 0);
   };
 
   scored.sort((a, b) => {
