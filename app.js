@@ -5,6 +5,7 @@ import {
   extractOriginalHouse,
   filterAndSortDecants,
   formatEuro,
+  getChannelDirectUrl,
   getChannelUrl,
   getLocalizedField,
   resolveInspiredAction,
@@ -282,6 +283,9 @@ function renderStatic() {
   const chLink = document.getElementById("channelLink");
   chLink.href = getChannelUrl(state.lang);
   chLink.textContent = `@${handle} ↗`;
+  const contactBtn = document.getElementById("contactBtn");
+  contactBtn.href = getChannelDirectUrl(state.lang);
+  contactBtn.textContent = dict.contact;
 
   document.getElementById("searchInput").placeholder = dict.search;
   document.getElementById("mobileSearchInput").placeholder = dict.search;

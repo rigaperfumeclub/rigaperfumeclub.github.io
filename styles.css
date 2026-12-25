@@ -161,6 +161,24 @@ select:focus-visible {
   border-color: var(--border);
 }
 
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--card);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 140ms var(--ease);
+}
+
+.contact-btn:hover { border-color: var(--ink); }
+
 .cart-btn {
   display: inline-flex;
   align-items: center;
@@ -818,11 +836,11 @@ select:focus-visible {
     padding: 0 12px;
     min-height: auto;
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr auto auto;
     grid-template-rows: 52px 52px;
     grid-template-areas:
-      "brand lang"
-      "nav cart";
+      "brand lang lang"
+      "nav contact cart";
     gap: 0 8px;
   }
   .wordmark {
@@ -860,6 +878,11 @@ select:focus-visible {
   .nav-tab.active::after {
     left: 10px;
     right: 10px;
+  }
+  .contact-btn {
+    grid-area: contact;
+    align-self: center;
+    height: 44px;
   }
   .cart-btn {
     grid-area: cart;
