@@ -194,6 +194,12 @@ export function getTopPopularItems(items = [], count = 3) {
     .slice(0, count);
 }
 
+/** Popular scents for the cart, without those already in it. */
+export function getCartSuggestions(items, bag, count = 3) {
+  const taken = new Set(bag.map((b) => b.id));
+  return getTopPopularItems(items.filter((it) => !taken.has(it.id)), count);
+}
+
 export function getChannelUrl(lang = "en") {
   const handle = CHANNEL_HANDLES[lang] || CHANNEL_HANDLES.en;
   return `https://t.me/${handle}`;

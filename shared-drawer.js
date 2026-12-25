@@ -5,10 +5,10 @@ import {
   formatInspiredText,
   formatSeasons,
   formatTitle,
+  getCartSuggestions,
   getChannelDirectUrl,
   getChannelUrl,
   getLocalizedField,
-  getTopPopularItems,
   getWhatsAppOrderUrl,
   resolveInspiredAction,
 } from "./catalog-utils.js";
@@ -68,7 +68,10 @@ export function mountSharedOverlays(getState, onChange) {
         <div class="ov-drawer-head">
           <div>
             <h2 class="ov-drawer-title" id="ovBagTitle"></h2>
-            <p class="ov-drawer-sub num" id="ovBagSub"></p>
+            <p class="ov-drawer-sub num">
+              <span id="ovBagSub"></span>
+              <button type="button" class="ov-clear" id="ovClearBtn"></button>
+            </p>
           </div>
           <a href="#howToOrder" class="ov-drawer-howto" id="ovBagHowTo"></a>
           <button type="button" class="ov-close" id="ovBagClose" aria-label="Close">
@@ -90,10 +93,6 @@ export function mountSharedOverlays(getState, onChange) {
           </div>
           <button type="button" class="ov-primary" id="ovSendTgBtn"></button>
           <a class="ov-secondary ov-wa-btn" id="ovSendWaBtn" href="#" target="_blank" rel="noopener noreferrer"></a>
-          <div class="ov-foot-row">
-            <button type="button" class="ov-secondary" id="ovCopyBtn"></button>
-            <button type="button" class="ov-ghost" id="ovClearBtn"></button>
-          </div>
         </div>
       </aside>
     </div>
@@ -375,6 +374,9 @@ export function mountSharedOverlays(getState, onChange) {
     const linesEl = document.getElementById("ovBagLines");
     const footEl = document.getElementById("ovBagFoot");
     document.getElementById("ovFallbackBox").hidden = true;
+    const clearBtn = document.getElementById("ovClearBtn");
+    clearBtn.textContent = d.clearList;
+    clearBtn.hidden = summary.lines.length === 0;
 
     const undoHtml = clearedBagBackup
       ? `<div class="ov-undo-bar" id="ovUndoBar">
@@ -383,27 +385,27 @@ export function mountSharedOverlays(getState, onChange) {
          </div>`
       : "";
 
+    const picks = getCartSuggestions(st.items, st.bag, 3);
+    const picksHtml = picks.length
+      ? `<div class="ov-empty-picks">
+           <p class="ov-block-label">${esc(summary.lines.length ? d.cartMorePopular : d.cartEmptyPopular)}</p>
+           ${picks
+             .map((it) => {
+               const p2 = it.prices?.["2ml"] ?? 1;
+               return `
+                 <div class="ov-line">
+                   <img class="ov-line-img" src="${esc(it.bottle_image || it.image)}" alt="${esc(formatTitle(it))}" width="44" height="44" loading="lazy" decoding="async" />
+                   <div class="ov-line-main">
+                     <p class="ov-line-name">${esc(formatTitle(it))}</p>
+                     <p class="ov-line-meta num">${esc(formatEuro(p2))}</p>
+                   </div>
+                   <button type="button" class="ov-quick-add num" data-ov-empty-add="${esc(it.id)}">+ ${esc(d.ml(2))}</button>
+                 </div>`;
+             })
+             .join("")}
+         </div>`
+      : "";
     if (summary.lines.length === 0) {
-      const top3 = getTopPopularItems(st.items, 3);
-      const picksHtml = top3.length
-        ? `<div class="ov-empty-picks">
-             <p class="ov-block-label">${esc(d.cartEmptyPopular)}</p>
-             ${top3
-               .map((it) => {
-                 const p2 = it.prices?.["2ml"] ?? 1;
-                 return `
-                   <div class="ov-line">
-                     <img class="ov-line-img" src="${esc(it.bottle_image || it.image)}" alt="${esc(formatTitle(it))}" width="44" height="44" loading="lazy" decoding="async" />
-                     <div class="ov-line-main">
-                       <p class="ov-line-name">${esc(formatTitle(it))}</p>
-                       <p class="ov-line-meta num">${esc(formatEuro(p2))}</p>
-                     </div>
-                     <button type="button" class="ov-quick-add num" data-ov-empty-add="${esc(it.id)}">+ ${esc(d.ml(2))}</button>
-                   </div>`;
-               })
-               .join("")}
-           </div>`
-        : "";
       linesEl.innerHTML = `${undoHtml}<p class="ov-empty">${esc(d.cartEmpty)}</p>${picksHtml}`;
       footEl.hidden = true;
       return;
@@ -428,7 +430,8 @@ export function mountSharedOverlays(getState, onChange) {
         </div>
       </div>`,
         )
-        .join("");
+        .join("") +
+      picksHtml;
 
     document.getElementById("ovPickup").textContent = d.pickup;
     document.getElementById("ovTotalLabel").textContent = `${d.totalLabel} (${d.ml(summary.totalMl)})`;
@@ -438,8 +441,6 @@ export function mountSharedOverlays(getState, onChange) {
     const waBtn = document.getElementById("ovSendWaBtn");
     waBtn.textContent = d.sendWhatsApp;
     waBtn.href = getWhatsAppOrderUrl(buildDecantOrderMessage(st.bag, st.items, st.lang));
-    document.getElementById("ovCopyBtn").textContent = d.copyOnly;
-    document.getElementById("ovClearBtn").textContent = d.clearList;
   }
 
   function showOrderFallback(text, copiedOk) {
@@ -595,14 +596,6 @@ export function mountSharedOverlays(getState, onChange) {
     } else {
       showOrderFallback(text, false);
     }
-  });
-
-  document.getElementById("ovCopyBtn").addEventListener("click", async () => {
-    const st = getState();
-    const text = buildDecantOrderMessage(st.bag, st.items, st.lang);
-    if (!text) return;
-    const ok = await copyToClipboard(text);
-    showOrderFallback(text, ok);
   });
 
   document.getElementById("ovClearBtn").addEventListener("click", () => {
