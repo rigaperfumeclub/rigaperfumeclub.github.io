@@ -17,9 +17,7 @@ import {
   detectLang,
   esc,
   loadBag,
-  loadDelivery,
   saveBag,
-  saveDelivery,
   saveLang,
 } from "./i18n.js";
 import { mountSharedOverlays } from "./shared-drawer.js";
@@ -50,7 +48,6 @@ const state = {
   dnaHouse: initialUrl.dnaHouse,
   brand: initialUrl.brand,
   sort: initialUrl.sort,
-  delivery: loadDelivery(),
   bag: loadBag(),
   loadError: false,
   activeScentId: "",
@@ -87,10 +84,6 @@ const overlays = mountSharedOverlays(
   (action) => {
     if (action.type === "qty") {
       adjustBagQty(action.id, action.variant, action.delta, Boolean(action.fromModal));
-      return;
-    } else if (action.type === "delivery") {
-      state.delivery = action.delivery;
-      saveDelivery(state.delivery);
       return;
     } else if (action.type === "clearBag") {
       state.bag = [];

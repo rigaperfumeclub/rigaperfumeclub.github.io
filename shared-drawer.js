@@ -72,15 +72,7 @@ export function mountSharedOverlays(getState, onChange) {
         </div>
         <div class="ov-drawer-body" id="ovBagLines"></div>
         <div class="ov-drawer-foot" id="ovBagFoot">
-          <div class="ov-handoff">
-            <span class="ov-label" id="ovHandoffLabel"></span>
-            <div class="ov-seg" role="group">
-              <button type="button" class="ov-seg-btn" data-delivery="pickup" id="ovPickupBtn"></button>
-              <button type="button" class="ov-seg-btn" data-delivery="parcel" id="ovParcelBtn"></button>
-            </div>
-          </div>
-          <p class="ov-parcel-note" id="ovParcelNote" hidden></p>
-          <p class="ov-parcel-tip" id="ovParcelTip" hidden></p>
+          <p class="ov-pickup" id="ovPickup"></p>
           <div class="ov-total-row">
             <span id="ovTotalLabel"></span>
             <strong class="mono" id="ovTotalVal"></strong>
@@ -397,20 +389,7 @@ export function mountSharedOverlays(getState, onChange) {
         )
         .join("");
 
-    document.getElementById("ovHandoffLabel").textContent = d.handoff;
-    document.getElementById("ovPickupBtn").textContent = d.pickup;
-    document.getElementById("ovParcelBtn").textContent = d.parcel;
-    document.getElementById("ovPickupBtn").classList.toggle("active", st.delivery === "pickup");
-    document.getElementById("ovParcelBtn").classList.toggle("active", st.delivery === "parcel");
-
-    const parcelNote = document.getElementById("ovParcelNote");
-    parcelNote.textContent = d.parcelNote;
-    parcelNote.hidden = st.delivery !== "parcel";
-
-    const parcelTip = document.getElementById("ovParcelTip");
-    parcelTip.textContent = d.parcelSmallTip;
-    parcelTip.hidden = !(st.delivery === "parcel" && summary.totalEur > 0 && summary.totalEur < 5);
-
+    document.getElementById("ovPickup").textContent = d.pickup;
     document.getElementById("ovTotalLabel").textContent = `${d.totalLabel} (${d.ml(summary.totalMl)})`;
     document.getElementById("ovTotalVal").textContent = formatEuro(summary.totalEur, st.lang);
     document.getElementById("ovAvailNote").textContent = d.availabilityNote;
@@ -544,19 +523,10 @@ export function mountSharedOverlays(getState, onChange) {
     renderBag();
   });
 
-  document.getElementById("ovPickupBtn").addEventListener("click", () => {
-    onChange({ type: "delivery", delivery: "pickup" });
-    renderBag();
-  });
-  document.getElementById("ovParcelBtn").addEventListener("click", () => {
-    onChange({ type: "delivery", delivery: "parcel" });
-    renderBag();
-  });
-
   // Truly synchronous copy + immediate window.open for iPhone Safari; navigator.clipboard as fallback only!
   document.getElementById("ovSendTgBtn").addEventListener("click", () => {
     const st = getState();
-    const text = buildDecantOrderMessage(st.bag, st.items, st.lang, st.delivery);
+    const text = buildDecantOrderMessage(st.bag, st.items, st.lang);
     if (!text) return;
     const directUrl = getChannelDirectUrl(st.lang);
 
@@ -580,7 +550,7 @@ export function mountSharedOverlays(getState, onChange) {
 
   document.getElementById("ovCopyBtn").addEventListener("click", async () => {
     const st = getState();
-    const text = buildDecantOrderMessage(st.bag, st.items, st.lang, st.delivery);
+    const text = buildDecantOrderMessage(st.bag, st.items, st.lang);
     if (!text) return;
     const ok = await copyToClipboard(text);
     showOrderFallback(text, ok);

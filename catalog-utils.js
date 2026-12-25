@@ -648,7 +648,6 @@ const ORDER_COPY = {
     total: (ml, eur) => `Total: ${ml} ml · ${eur}`,
     deliveryLabel: "Handoff",
     pickup: "Riga pickup",
-    parcel: "Omniva / DPD parcel (delivery paid separately)",
   },
   lv: {
     greeting: "Sveiki, mans Riga Perfume Club dekantu pasūtījums:",
@@ -656,19 +655,17 @@ const ORDER_COPY = {
     total: (ml, eur) => `Kopā: ${ml} ml · ${eur}`,
     deliveryLabel: "Saņemšana",
     pickup: "Tikšanās Rīgā",
-    parcel: "Omniva / DPD pakomāts (piegāde atsevišķi)",
   },
   ru: {
     greeting: "Привет, мой заказ отливантов из Riga Perfume Club:",
     mlUnit: "мл",
     total: (ml, eur) => `Итого: ${ml} мл · ${eur}`,
     deliveryLabel: "Получение",
-    pickup: "Самовывоз в Риге",
-    parcel: "Omniva / DPD пакомат (доставка оплачивается отдельно)",
+    pickup: "Встреча в Риге",
   },
 };
 
-export function buildDecantOrderMessage(bag, items, lang = "en", delivery = "pickup") {
+export function buildDecantOrderMessage(bag, items, lang = "en") {
   const copy = ORDER_COPY[lang] || ORDER_COPY.en;
   const summary = computeDecantBag(bag, items);
   if (summary.lines.length === 0) return "";
@@ -682,6 +679,6 @@ export function buildDecantOrderMessage(bag, items, lang = "en", delivery = "pic
   }
   parts.push("");
   parts.push(copy.total(summary.totalMl, formatEuro(summary.totalEur, lang)));
-  parts.push(`${copy.deliveryLabel}: ${delivery === "parcel" ? copy.parcel : copy.pickup}`);
+  parts.push(`${copy.deliveryLabel}: ${copy.pickup}`);
   return parts.join("\n").trim();
 }

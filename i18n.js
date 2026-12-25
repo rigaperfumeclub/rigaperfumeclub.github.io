@@ -24,9 +24,8 @@ export const I18N = {
       "In the cart, tap “Order on Telegram”. Your list is copied for you: just paste it into the chat and send.",
       "I'll reply the same day, and we'll agree on where you can pick it up.",
     ],
-    howToDelivery: "Riga pickup: Purvciems or centre (exact spot in chat). Omniva / DPD: from ~€2.50.",
+    howToDelivery: "We meet in Riga: Purvciems or the centre, exact spot agreed in chat.",
     cartEmptyPopular: "Popular to start with",
-    parcelSmallTip: "Delivery starts at ~€2.50 — better value with a few scents together",
     search: "Scent, brand or original",
     filters: "Filters",
     showResults: (n) => `Show ${n} ${n === 1 ? "scent" : "scents"}`,
@@ -58,10 +57,7 @@ export const I18N = {
     inspiredPrefix: "Similar to",
     cart: "Cart",
     cartEmpty: "Your cart is empty. Pick 2 ml or 5 ml on any fragrance in the catalog",
-    handoff: "Handoff",
-    pickup: "Riga pickup",
-    parcel: "Omniva / DPD",
-    parcelNote: "Delivery is not included — paid separately, from ~€2.50, exact cost confirmed in chat",
+    pickup: "Pickup in Riga: Purvciems or centre",
     availabilityNote: "Availability confirmed in chat",
     totalLabel: "Total",
     sendTelegram: "Order on Telegram",
@@ -119,9 +115,8 @@ export const I18N = {
       "Grozā nospiediet «Pasūtīt Telegram». Saraksts nokopēsies pats, atliek to ielīmēt čatā un nosūtīt.",
       "Atbildēšu tajā pašā dienā, un vienosimies, kur jums ērti saņemt pasūtījumu.",
     ],
-    howToDelivery: "Tikšanās Rīgā: Purvciems vai centrs (precīzu vietu sarunāsim čatā). Omniva / DPD: no ~2,50 €.",
+    howToDelivery: "Tiekamies Rīgā: Purvciemā vai centrā, precīzu vietu sarunāsim čatā.",
     cartEmptyPopular: "Populārākie sākumam",
-    parcelSmallTip: "Piegāde no ~2,50 €, izdevīgāk paņemt vairākus aromātus uzreiz",
     search: "Aromāts, zīmols vai oriģināls",
     filters: "Filtri",
     showResults: (n) => `Parādīt ${pluralLv(n, "aromātu", "aromātus")}`,
@@ -153,10 +148,7 @@ export const I18N = {
     inspiredPrefix: "Līdzīgs",
     cart: "Grozs",
     cartEmpty: "Grozs ir tukšs. Izvēlies 2 ml vai 5 ml pie jebkura aromāta katalogā",
-    handoff: "Saņemšana",
-    pickup: "Tikšanās Rīgā",
-    parcel: "Omniva / DPD",
-    parcelNote: "Piegāde nav iekļauta summā — apmaksa atsevišķi, no ~2,50 €, precīzu summu apstiprināsim čatā",
+    pickup: "Tikšanās Rīgā: Purvciems vai centrs",
     availabilityNote: "Pieejamību apstiprināsim čatā",
     totalLabel: "Kopā",
     sendTelegram: "Pasūtīt Telegram",
@@ -214,9 +206,8 @@ export const I18N = {
       "Нажмите в корзине «Заказать в Telegram». Список скопируется сам, останется вставить его в чат и отправить.",
       "Отвечу в тот же день, и договоримся, где вам удобно забрать заказ.",
     ],
-    howToDelivery: "Встреча в Риге: Пурвциемс или центр (точное место в чате). Omniva / DPD: от ~2,50 €.",
+    howToDelivery: "Встречаемся в Риге: Пурвциемс или центр, точное место выберем в чате.",
     cartEmptyPopular: "Популярные для старта",
-    parcelSmallTip: "Доставка от ~2,50 €, выгоднее взять несколько ароматов сразу",
     search: "Аромат, бренд или оригинал",
     filters: "Фильтры",
     showResults: (n) => `Показать ${pluralRu(n, "аромат", "аромата", "ароматов")}`,
@@ -248,10 +239,7 @@ export const I18N = {
     inspiredPrefix: "Похож на",
     cart: "Корзина",
     cartEmpty: "Корзина пуста. Добавьте 2 мл или 5 мл у любого аромата в каталоге",
-    handoff: "Получение",
-    pickup: "Самовывоз в Риге",
-    parcel: "Omniva / DPD",
-    parcelNote: "Доставка не входит в сумму — оплачивается отдельно, от ~2,50 €, точную сумму подтвердим в чате",
+    pickup: "Встреча в Риге: Пурвциемс или центр",
     availabilityNote: "Наличие подтвердим в чате",
     totalLabel: "Итого",
     sendTelegram: "Заказать в Telegram",
@@ -338,23 +326,6 @@ export function loadBag() {
 export function saveBag(bag) {
   try {
     localStorage.setItem("rpc_decant_bag_v2", JSON.stringify(bag));
-  } catch {
-    // ignore
-  }
-}
-
-export function loadDelivery() {
-  try {
-    const v = localStorage.getItem("rpc_delivery_v2");
-    return v === "parcel" ? "parcel" : "pickup";
-  } catch {
-    return "pickup";
-  }
-}
-
-export function saveDelivery(val) {
-  try {
-    localStorage.setItem("rpc_delivery_v2", val === "parcel" ? "parcel" : "pickup");
   } catch {
     // ignore
   }
