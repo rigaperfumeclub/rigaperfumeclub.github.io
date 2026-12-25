@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:24:12.037818+00:00",
+  "updated_at": "2026-12-25T14:25:12.471539+00:00",
   "channels": {
     "ru": "rigaperfumeclubru",
     "en": "rigaperfumeclubeng",
@@ -10,18 +10,16 @@
     "5ml": 2.0
   },
   "stats": {
-    "total": 100,
+    "total": 99,
     "brands": 22,
-    "needs_metadata": [
-      "swiss-arabian-zahra-smar-u-e-a"
-    ],
+    "needs_metadata": [],
     "channel_counts": {
       "ru": 99,
       "en": 99,
       "lv": 99
     },
-    "new_images_downloaded": 1,
-    "elapsed_sec": 4.67
+    "new_images_downloaded": 0,
+    "elapsed_sec": 3.04
   },
   "items": [
     {
@@ -7598,7 +7596,7 @@
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/16",
         "ru": "https://t.me/rigaperfumeclubru/31",
-        "lv": ""
+        "lv": "https://t.me/rigaperfumeclublv/16"
       },
       "accords": [
         "fruity",
@@ -7669,72 +7667,6 @@
           "pct": 60
         }
       ]
-    },
-    {
-      "id": "swiss-arabian-zahra-smar-u-e-a",
-      "brand": "Swiss Arabian",
-      "name": "Zahra (smaržu eļļa)",
-      "date": "2026-03-31T20:36:36+00:00",
-      "post_order": 16,
-      "image": "images/swiss-arabian-zahra-smar-u-e-a.jpg",
-      "prices": {
-        "2ml": 1.0,
-        "5ml": 2.0
-      },
-      "is_custom_price": false,
-      "inspired_by": {
-        "en": "",
-        "ru": "",
-        "lv": ""
-      },
-      "telegram_urls": {
-        "en": "",
-        "ru": "",
-        "lv": "https://t.me/rigaperfumeclublv/16"
-      },
-      "accords": [
-        "floral",
-        "fruity",
-        "sweet"
-      ],
-      "seasons": [
-        "spring",
-        "summer"
-      ],
-      "time_of_day": "day",
-      "pyramid": {
-        "top": [
-          "Marigold",
-          "Fruity Notes",
-          "Green Notes"
-        ],
-        "heart": [
-          "Rose",
-          "Jasmine",
-          "Mimosa",
-          "Saffron"
-        ],
-        "base": [
-          "Sandalwood",
-          "Vanilla",
-          "Musk",
-          "Vetiver"
-        ]
-      },
-      "notes": [
-        "Marigold",
-        "Fruity Notes",
-        "Green Notes",
-        "Rose",
-        "Jasmine",
-        "Mimosa",
-        "Saffron",
-        "Sandalwood",
-        "Vanilla",
-        "Musk",
-        "Vetiver"
-      ],
-      "bottle_image": ""
     },
     {
       "id": "lattafa-vintage-radio",
