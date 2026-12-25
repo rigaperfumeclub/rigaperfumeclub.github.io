@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:12:00.909846+00:00",
+  "updated_at": "2026-12-25T14:24:12.037818+00:00",
   "channels": {
     "ru": "rigaperfumeclubru",
     "en": "rigaperfumeclubeng",
@@ -10,14 +10,18 @@
     "5ml": 2.0
   },
   "stats": {
-    "total": 99,
+    "total": 100,
     "brands": 22,
-    "needs_metadata": [],
+    "needs_metadata": [
+      "swiss-arabian-zahra-smar-u-e-a"
+    ],
     "channel_counts": {
       "ru": 99,
       "en": 99,
       "lv": 99
-    }
+    },
+    "new_images_downloaded": 1,
+    "elapsed_sec": 4.67
   },
   "items": [
     {
@@ -202,9 +206,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley",
-        "ru": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley",
-        "lv": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley"
+        "en": "Viktor&Rolf Spicebomb Metallic Musk + Parfums de Marly Castley",
+        "ru": "Viktor&Rolf Spicebomb Metallic Musk + Parfums de Marly Castley",
+        "lv": "Viktor&Rolf Spicebomb Metallic Musk + Parfums de Marly Castley"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/125",
@@ -291,9 +295,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "PDM Layton",
-        "ru": "PDM Layton",
-        "lv": "PDM Layton"
+        "en": "Parfums de Marly Layton",
+        "ru": "Parfums de Marly Layton",
+        "lv": "Parfums de Marly Layton"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/124",
@@ -2508,9 +2512,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Angel's Share On The Rocks By Kilian",
-        "ru": "Angel's Share On The Rocks By Kilian",
-        "lv": "Angel's Share On The Rocks By Kilian"
+        "en": "Angels' Share On The Rocks By Kilian",
+        "ru": "Angels' Share On The Rocks By Kilian",
+        "lv": "Angels' Share On The Rocks By Kilian"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/88",
@@ -2773,7 +2777,7 @@
       "is_custom_price": false,
       "inspired_by": {
         "en": "Parfums de Marly Sedley",
-        "ru": "Parfums de Marly Sedley",
+        "ru": "Parfums De Parfums de Marly Sedley",
         "lv": "Parfums de Marly Sedley"
       },
       "telegram_urls": {
@@ -3770,9 +3774,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Parfums De Marly Greenley",
-        "ru": "Parfums De Marly Greenley",
-        "lv": "Parfums De Marly Greenley"
+        "en": "Parfums de Marly Greenley",
+        "ru": "Parfums de Marly Greenley",
+        "lv": "Parfums de Marly Greenley"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/74",
@@ -4133,9 +4137,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Chanel Bleu de Chanel Eau de Parfum",
+        "en": "Chanel Bleu de Chanel EDP",
         "ru": "Chanel Bleu de Chanel EDP",
-        "lv": "Chanel Bleu de Chanel Eau de Parfum"
+        "lv": "Chanel Bleu de Chanel EDP"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/57",
@@ -4229,9 +4233,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Goldfield & Banks Australia Pacific Rock Moss",
-        "ru": "Goldfield & Banks Australia Pacific Rock Moss",
-        "lv": "Goldfield & Banks Australia Pacific Rock Moss"
+        "en": "Goldfield & Banks Pacific Rock Moss",
+        "ru": "Goldfield & Banks Pacific Rock Moss",
+        "lv": "Goldfield & Banks Pacific Rock Moss"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/56",
@@ -4757,7 +4761,7 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Mont Blanc Black Meisterstuck",
+        "en": "Montblanc Black Meisterstuck",
         "ru": "Montblanc Black Meisterstuck",
         "lv": "Montblanc Black Meisterstuck"
       },
@@ -5641,7 +5645,7 @@
     {
       "id": "lattafa-artisan-ethnique",
       "brand": "Lattafa",
-      "name": "Artisan Ethnique ®",
+      "name": "Artisan Ethnique",
       "date": "2026-04-02T13:02:07+00:00",
       "post_order": 64,
       "image": "images/lattafa-artisan-ethnique.jpg",
@@ -5651,9 +5655,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "BORNTOSTANDOUT® Sugar Addict",
-        "ru": "BORNTOSTANDOUT® Sugar Addict",
-        "lv": "BORNTOSTANDOUT® Sugar Addict"
+        "en": "BORNTOSTANDOUT Sugar Addict",
+        "ru": "BORNTOSTANDOUT Sugar Addict",
+        "lv": "BORNTOSTANDOUT Sugar Addict"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/39",
@@ -5932,9 +5936,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "Kayali Fragrances Yum Pistachio Gelato | 33",
-        "ru": "Kayali Fragrances Yum Pistachio Gelato | 33",
-        "lv": "Kayali Fragrances Yum Pistachio Gelato | 33"
+        "en": "Kayali Yum Pistachio Gelato 33",
+        "ru": "Kayali Yum Pistachio Gelato 33",
+        "lv": "Kayali Yum Pistachio Gelato 33"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/36",
@@ -7324,9 +7328,9 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "combination of Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat",
-        "ru": "комбинация Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat",
-        "lv": "kombinācija Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat"
+        "en": "Rosendo Mateu Nº 5 + YSL Babycat",
+        "ru": "Rosendo Mateu Nº 5 + YSL Babycat",
+        "lv": "Rosendo Mateu Nº 5 + YSL Babycat"
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/20",
@@ -7587,14 +7591,14 @@
       },
       "is_custom_price": false,
       "inspired_by": {
-        "en": "perfume oil",
-        "ru": "парфюмерное масло",
-        "lv": "smaržu eļļa"
+        "en": "",
+        "ru": "",
+        "lv": ""
       },
       "telegram_urls": {
         "en": "https://t.me/rigaperfumeclubeng/16",
         "ru": "https://t.me/rigaperfumeclubru/31",
-        "lv": "https://t.me/rigaperfumeclublv/16"
+        "lv": ""
       },
       "accords": [
         "fruity",
@@ -7665,6 +7669,72 @@
           "pct": 60
         }
       ]
+    },
+    {
+      "id": "swiss-arabian-zahra-smar-u-e-a",
+      "brand": "Swiss Arabian",
+      "name": "Zahra (smaržu eļļa)",
+      "date": "2026-03-31T20:36:36+00:00",
+      "post_order": 16,
+      "image": "images/swiss-arabian-zahra-smar-u-e-a.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "",
+        "ru": "",
+        "lv": "https://t.me/rigaperfumeclublv/16"
+      },
+      "accords": [
+        "floral",
+        "fruity",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Marigold",
+          "Fruity Notes",
+          "Green Notes"
+        ],
+        "heart": [
+          "Rose",
+          "Jasmine",
+          "Mimosa",
+          "Saffron"
+        ],
+        "base": [
+          "Sandalwood",
+          "Vanilla",
+          "Musk",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Marigold",
+        "Fruity Notes",
+        "Green Notes",
+        "Rose",
+        "Jasmine",
+        "Mimosa",
+        "Saffron",
+        "Sandalwood",
+        "Vanilla",
+        "Musk",
+        "Vetiver"
+      ],
+      "bottle_image": ""
     },
     {
       "id": "lattafa-vintage-radio",
