@@ -1,0 +1,8843 @@
+{
+  "updated_at": "2026-12-25T12:12:00.909846+00:00",
+  "channels": {
+    "ru": "rigaperfumeclubru",
+    "en": "rigaperfumeclubeng",
+    "lv": "rigaperfumeclublv"
+  },
+  "default_prices": {
+    "2ml": 1.0,
+    "5ml": 2.0
+  },
+  "stats": {
+    "total": 99,
+    "brands": 22,
+    "needs_metadata": [],
+    "channel_counts": {
+      "ru": 99,
+      "en": 99,
+      "lv": 99
+    }
+  },
+  "items": [
+    {
+      "id": "french-avenue-pinnace-oryn",
+      "brand": "French Avenue",
+      "name": "Pinnace Oryn",
+      "date": "2026-08-28T19:48:39+00:00",
+      "post_order": 142,
+      "image": "images/french-avenue-pinnace-oryn.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Louis Vuitton Afternoon Swim",
+        "ru": "Louis Vuitton Afternoon Swim",
+        "lv": "Louis Vuitton Afternoon Swim"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/127",
+        "ru": "https://t.me/rigaperfumeclubru/142",
+        "lv": "https://t.me/rigaperfumeclublv/113"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mandarin",
+          "Sicilian Orange",
+          "Bergamot"
+        ],
+        "heart": [
+          "Ginger"
+        ],
+        "base": [
+          "Ambergris"
+        ]
+      },
+      "notes": [
+        "Mandarin",
+        "Sicilian Orange",
+        "Bergamot",
+        "Ginger",
+        "Ambergris"
+      ],
+      "bottle_image": "bottles/french-avenue-pinnace-oryn.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 287
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 64
+        },
+        {
+          "key": "amber",
+          "pct": 52
+        },
+        {
+          "key": "sweet",
+          "pct": 49
+        },
+        {
+          "key": "fresh",
+          "pct": 49
+        }
+      ]
+    },
+    {
+      "id": "swiss-arabian-patchouli-01",
+      "brand": "Swiss Arabian",
+      "name": "Patchouli 01",
+      "date": "2026-08-26T11:02:20+00:00",
+      "post_order": 141,
+      "image": "images/swiss-arabian-patchouli-01.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Prada Paradigme",
+        "ru": "Prada Paradigme",
+        "lv": "Prada Paradigme"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/126",
+        "ru": "https://t.me/rigaperfumeclubru/141",
+        "lv": "https://t.me/rigaperfumeclublv/112"
+      },
+      "accords": [
+        "fresh",
+        "woody",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Pink Pepper",
+          "Patchouli",
+          "Cardamom"
+        ],
+        "heart": [
+          "Patchouli",
+          "Lavender",
+          "Cacao"
+        ],
+        "base": [
+          "Amber",
+          "Sandalwood",
+          "Vanilla",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Pink Pepper",
+        "Patchouli",
+        "Cardamom",
+        "Lavender",
+        "Cacao",
+        "Amber",
+        "Sandalwood",
+        "Vanilla",
+        "Musk"
+      ],
+      "bottle_image": "bottles/swiss-arabian-patchouli-01.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 202
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 87
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 82
+        },
+        {
+          "key": "amber",
+          "pct": 80
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "lattafa-mishlah",
+      "brand": "Lattafa",
+      "name": "Mishlah",
+      "date": "2026-08-26T11:00:43+00:00",
+      "post_order": 140,
+      "image": "images/lattafa-mishlah.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley",
+        "ru": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley",
+        "lv": "Viktor&Rolf Spicebomb Metallic Musk + PDM Castley"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/125",
+        "ru": "https://t.me/rigaperfumeclubru/140",
+        "lv": "https://t.me/rigaperfumeclublv/111"
+      },
+      "accords": [
+        "spicy",
+        "floral",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Black Pepper",
+          "Bergamot",
+          "Elemi"
+        ],
+        "heart": [
+          "Metallic Musk",
+          "Lavender",
+          "Spices"
+        ],
+        "base": [
+          "Benzoin",
+          "Amberwood",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Black Pepper",
+        "Bergamot",
+        "Elemi",
+        "Metallic Musk",
+        "Lavender",
+        "Spices",
+        "Benzoin",
+        "Amberwood",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-mishlah.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 187
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "amber",
+          "pct": 88
+        },
+        {
+          "key": "powdery",
+          "pct": 74
+        },
+        {
+          "key": "aromatic",
+          "pct": 70
+        },
+        {
+          "key": "lavender",
+          "pct": 69
+        }
+      ]
+    },
+    {
+      "id": "the-woods-collection-dusk",
+      "brand": "The Woods Collection",
+      "name": "Dusk",
+      "date": "2026-08-26T10:59:17+00:00",
+      "post_order": 139,
+      "image": "images/the-woods-collection-dusk.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "PDM Layton",
+        "ru": "PDM Layton",
+        "lv": "PDM Layton"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/124",
+        "ru": "https://t.me/rigaperfumeclubru/139",
+        "lv": "https://t.me/rigaperfumeclublv/110"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Apple",
+          "Lavender",
+          "Mandarin"
+        ],
+        "heart": [
+          "Violet",
+          "Geranium",
+          "Jasmine"
+        ],
+        "base": [
+          "Vanilla",
+          "Cardamom",
+          "Sandalwood",
+          "Pepper",
+          "Guaiac Wood",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Apple",
+        "Lavender",
+        "Mandarin",
+        "Violet",
+        "Geranium",
+        "Jasmine",
+        "Vanilla",
+        "Cardamom",
+        "Sandalwood",
+        "Pepper",
+        "Guaiac Wood",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/the-woods-collection-dusk.webp",
+      "fragrantica_rating": {
+        "score": 4.6,
+        "votes": 877
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 82
+        },
+        {
+          "key": "aromatic",
+          "pct": 80
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 79
+        },
+        {
+          "key": "woody",
+          "pct": 77
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-dark-aoud",
+      "brand": "Maison Alhambra",
+      "name": "Dark Aoud",
+      "date": "2026-07-14T19:09:35+00:00",
+      "post_order": 138,
+      "image": "images/maison-alhambra-dark-aoud.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Tom Ford Oud Wood",
+        "ru": "Tom Ford Oud Wood",
+        "lv": "Tom Ford Oud Wood"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/123",
+        "ru": "https://t.me/rigaperfumeclubru/138",
+        "lv": "https://t.me/rigaperfumeclublv/109"
+      },
+      "accords": [
+        "spicy",
+        "woody",
+        "fresh",
+        "smoky"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Rosewood",
+          "Cardamom",
+          "Sichuan Pepper"
+        ],
+        "heart": [
+          "Oud",
+          "Sandalwood",
+          "Vetiver"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Vanilla",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Rosewood",
+        "Cardamom",
+        "Sichuan Pepper",
+        "Oud",
+        "Sandalwood",
+        "Vetiver",
+        "Tonka Bean",
+        "Vanilla",
+        "Amber"
+      ],
+      "bottle_image": "bottles/maison-alhambra-dark-aoud.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 239
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 99
+        },
+        {
+          "key": "aromatic",
+          "pct": 80
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 78
+        },
+        {
+          "key": "oud",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "armaf-odyssey-spectra",
+      "brand": "Armaf",
+      "name": "Odyssey Spectra",
+      "date": "2026-07-14T19:08:17+00:00",
+      "post_order": 137,
+      "image": "images/armaf-odyssey-spectra.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Jean Paul Gaultier Ultra Male",
+        "ru": "Jean Paul Gaultier Ultra Male",
+        "lv": "Jean Paul Gaultier Ultra Male"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/122",
+        "ru": "https://t.me/rigaperfumeclubru/137",
+        "lv": "https://t.me/rigaperfumeclublv/108"
+      },
+      "accords": [
+        "sweet",
+        "spicy",
+        "floral"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cinnamon",
+          "Apple",
+          "Bergamot"
+        ],
+        "heart": [
+          "Lavender",
+          "Cinnamon",
+          "Orange Blossom",
+          "Lily-of-the-Valley"
+        ],
+        "base": [
+          "Tobacco",
+          "Tonka Bean",
+          "Vanilla",
+          "Amber",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Cinnamon",
+        "Apple",
+        "Bergamot",
+        "Lavender",
+        "Orange Blossom",
+        "Lily-of-the-Valley",
+        "Tobacco",
+        "Tonka Bean",
+        "Vanilla",
+        "Amber",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/armaf-odyssey-spectra.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 436
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 84
+        },
+        {
+          "key": "amber",
+          "pct": 81
+        },
+        {
+          "key": "cinnamon",
+          "pct": 80
+        },
+        {
+          "key": "lavender",
+          "pct": 80
+        }
+      ]
+    },
+    {
+      "id": "armaf-odyssey-candee",
+      "brand": "Armaf",
+      "name": "Odyssey Candee",
+      "date": "2026-07-14T19:06:45+00:00",
+      "post_order": 136,
+      "image": "images/armaf-odyssey-candee.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/121",
+        "ru": "https://t.me/rigaperfumeclubru/136",
+        "lv": "https://t.me/rigaperfumeclublv/107"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Strawberry",
+          "Raspberry",
+          "Geranium",
+          "Bergamot",
+          "Peach"
+        ],
+        "heart": [
+          "Caramel",
+          "Passionfruit",
+          "Jasmine"
+        ],
+        "base": [
+          "Musk",
+          "Patchouli",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Strawberry",
+        "Raspberry",
+        "Geranium",
+        "Bergamot",
+        "Peach",
+        "Caramel",
+        "Passionfruit",
+        "Jasmine",
+        "Musk",
+        "Patchouli",
+        "Amber"
+      ],
+      "bottle_image": "bottles/armaf-odyssey-candee.webp",
+      "fragrantica_rating": {
+        "score": 3.5,
+        "votes": 321
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 90
+        },
+        {
+          "key": "patchouli",
+          "pct": 67
+        },
+        {
+          "key": "caramel",
+          "pct": 59
+        },
+        {
+          "key": "woody",
+          "pct": 57
+        }
+      ]
+    },
+    {
+      "id": "armaf-odyssey-limoni-fresh",
+      "brand": "Armaf",
+      "name": "Odyssey Limoni Fresh",
+      "date": "2026-07-14T19:05:09+00:00",
+      "post_order": 135,
+      "image": "images/armaf-odyssey-limoni-fresh.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/120",
+        "ru": "https://t.me/rigaperfumeclubru/135",
+        "lv": "https://t.me/rigaperfumeclublv/106"
+      },
+      "accords": [
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Lemon",
+          "Sweet Orange",
+          "Bergamot",
+          "Mandarin"
+        ],
+        "heart": [
+          "Ginger",
+          "Orange Blossom",
+          "Marine Notes"
+        ],
+        "base": [
+          "Tea",
+          "Amber",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Lemon",
+        "Sweet Orange",
+        "Bergamot",
+        "Mandarin",
+        "Ginger",
+        "Orange Blossom",
+        "Marine Notes",
+        "Tea",
+        "Amber",
+        "Musk"
+      ],
+      "bottle_image": "bottles/armaf-odyssey-limoni-fresh.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 1514
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 55
+        },
+        {
+          "key": "aromatic",
+          "pct": 53
+        },
+        {
+          "key": "fresh",
+          "pct": 52
+        },
+        {
+          "key": "green",
+          "pct": 51
+        }
+      ]
+    },
+    {
+      "id": "armaf-odyssey-dubai-chocolat",
+      "brand": "Armaf",
+      "name": "Odyssey Dubai Chocolat",
+      "date": "2026-07-14T19:03:53+00:00",
+      "post_order": 134,
+      "image": "images/armaf-odyssey-dubai-chocolat.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/119",
+        "ru": "https://t.me/rigaperfumeclubru/134",
+        "lv": "https://t.me/rigaperfumeclublv/105"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Coffee",
+          "Pistachio",
+          "Hazelnut",
+          "Praline"
+        ],
+        "heart": [
+          "Dark Chocolate",
+          "Vanilla",
+          "Cardamom"
+        ],
+        "base": [
+          "Caramel",
+          "Amberwood",
+          "Tonka Bean"
+        ]
+      },
+      "notes": [
+        "Coffee",
+        "Pistachio",
+        "Hazelnut",
+        "Praline",
+        "Dark Chocolate",
+        "Vanilla",
+        "Cardamom",
+        "Caramel",
+        "Amberwood",
+        "Tonka Bean"
+      ],
+      "bottle_image": "bottles/armaf-odyssey-dubai-chocolat.webp",
+      "fragrantica_rating": {
+        "score": 3.5,
+        "votes": 769
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 96
+        },
+        {
+          "key": "nutty",
+          "pct": 80
+        },
+        {
+          "key": "woody",
+          "pct": 80
+        },
+        {
+          "key": "coffee",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "lattafa-hala",
+      "brand": "Lattafa",
+      "name": "Hala",
+      "date": "2026-07-14T08:44:47+00:00",
+      "post_order": 133,
+      "image": "images/lattafa-hala.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/118",
+        "ru": "https://t.me/rigaperfumeclubru/133",
+        "lv": "https://t.me/rigaperfumeclublv/104"
+      },
+      "accords": [
+        "spicy",
+        "woody",
+        "smoky"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Nutmeg",
+          "Pepper"
+        ],
+        "heart": [
+          "Cedar",
+          "Amber"
+        ],
+        "base": [
+          "Incense",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Nutmeg",
+        "Pepper",
+        "Cedar",
+        "Amber",
+        "Incense",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/lattafa-hala.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 320
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 81
+        },
+        {
+          "key": "woody",
+          "pct": 78
+        },
+        {
+          "key": "smoky",
+          "pct": 69
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-vibrant-vetiver-delight",
+      "brand": "Paris Corner",
+      "name": "Vibrant Vetiver Delight",
+      "date": "2026-07-14T08:23:26+00:00",
+      "post_order": 132,
+      "image": "images/paris-corner-vibrant-vetiver-delight.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Byredo Bal d'Afrique",
+        "ru": "Byredo Bal d'Afrique",
+        "lv": "Byredo Bal d'Afrique"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/117",
+        "ru": "https://t.me/rigaperfumeclubru/132",
+        "lv": "https://t.me/rigaperfumeclublv/103"
+      },
+      "accords": [
+        "fresh",
+        "woody",
+        "floral",
+        "fruity"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Amalfi Lemon",
+          "Black Currant",
+          "Marigold"
+        ],
+        "heart": [
+          "Violet",
+          "Jasmine",
+          "Cyclamen"
+        ],
+        "base": [
+          "Vetiver",
+          "Amber",
+          "Musk",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Amalfi Lemon",
+        "Black Currant",
+        "Marigold",
+        "Violet",
+        "Jasmine",
+        "Cyclamen",
+        "Vetiver",
+        "Amber",
+        "Musk",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/paris-corner-vibrant-vetiver-delight.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 461
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 77
+        },
+        {
+          "key": "aromatic",
+          "pct": 76
+        },
+        {
+          "key": "white_floral",
+          "pct": 63
+        },
+        {
+          "key": "fruity",
+          "pct": 62
+        }
+      ]
+    },
+    {
+      "id": "al-wataniah-kayaan-classic",
+      "brand": "Al Wataniah",
+      "name": "Kayaan Classic",
+      "date": "2026-07-13T19:18:20+00:00",
+      "post_order": 131,
+      "image": "images/al-wataniah-kayaan-classic.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Dior Homme Intense 2011",
+        "ru": "Dior Homme Intense 2011",
+        "lv": "Dior Homme Intense 2011"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/116",
+        "ru": "https://t.me/rigaperfumeclubru/131",
+        "lv": "https://t.me/rigaperfumeclublv/102"
+      },
+      "accords": [
+        "floral",
+        "woody",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Orange"
+        ],
+        "heart": [
+          "Tuscan Iris",
+          "Rose"
+        ],
+        "base": [
+          "Leather",
+          "Ambrette",
+          "Sandalwood",
+          "Vanilla",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Orange",
+        "Tuscan Iris",
+        "Rose",
+        "Leather",
+        "Ambrette",
+        "Sandalwood",
+        "Vanilla",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/al-wataniah-kayaan-classic.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 1600
+      },
+      "main_accords": [
+        {
+          "key": "powdery",
+          "pct": 100
+        },
+        {
+          "key": "iris",
+          "pct": 92
+        },
+        {
+          "key": "woody",
+          "pct": 77
+        },
+        {
+          "key": "vanilla",
+          "pct": 71
+        },
+        {
+          "key": "violet",
+          "pct": 67
+        }
+      ]
+    },
+    {
+      "id": "lattafa-niche-emarati-toleen",
+      "brand": "Lattafa",
+      "name": "Niche Emarati Toleen",
+      "date": "2026-07-13T19:13:39+00:00",
+      "post_order": 130,
+      "image": "images/lattafa-niche-emarati-toleen.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/115",
+        "ru": "https://t.me/rigaperfumeclubru/130",
+        "lv": "https://t.me/rigaperfumeclublv/101"
+      },
+      "accords": [
+        "spicy",
+        "floral",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Pear",
+          "Ginger",
+          "Rose"
+        ],
+        "heart": [
+          "Orange Blossom",
+          "Ambroxan"
+        ],
+        "base": [
+          "Amber",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Pear",
+        "Ginger",
+        "Rose",
+        "Orange Blossom",
+        "Ambroxan",
+        "Amber",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-niche-emarati-toleen.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 84
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "rose",
+          "pct": 72
+        },
+        {
+          "key": "musky",
+          "pct": 64
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 60
+        },
+        {
+          "key": "fresh",
+          "pct": 56
+        }
+      ]
+    },
+    {
+      "id": "lattafa-niche-emarati-al-dana",
+      "brand": "Lattafa",
+      "name": "Niche Emarati Al Dana",
+      "date": "2026-07-13T19:07:43+00:00",
+      "post_order": 129,
+      "image": "images/lattafa-niche-emarati-al-dana.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Nishane Hacivat",
+        "ru": "Nishane Hacivat",
+        "lv": "Nishane Hacivat"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/114",
+        "ru": "https://t.me/rigaperfumeclubru/129",
+        "lv": "https://t.me/rigaperfumeclublv/100"
+      },
+      "accords": [
+        "fresh",
+        "woody",
+        "spicy",
+        "sweet",
+        "fruity"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Pineapple",
+          "Bergamot",
+          "Lime",
+          "Lemon",
+          "Pepper"
+        ],
+        "heart": [
+          "Jasmine",
+          "Lily-of-the-Valley",
+          "Olibanum"
+        ],
+        "base": [
+          "Oakmoss",
+          "Patchouli",
+          "Cedar",
+          "Musk",
+          "Woody Notes"
+        ]
+      },
+      "notes": [
+        "Pineapple",
+        "Bergamot",
+        "Lime",
+        "Lemon",
+        "Pepper",
+        "Jasmine",
+        "Lily-of-the-Valley",
+        "Olibanum",
+        "Oakmoss",
+        "Patchouli",
+        "Cedar",
+        "Musk",
+        "Woody Notes"
+      ],
+      "bottle_image": "bottles/lattafa-niche-emarati-al-dana.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 252
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 81
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 72
+        },
+        {
+          "key": "sweet",
+          "pct": 67
+        },
+        {
+          "key": "fruity",
+          "pct": 63
+        }
+      ]
+    },
+    {
+      "id": "lattafa-zikra",
+      "brand": "Lattafa",
+      "name": "Zikra",
+      "date": "2026-07-13T19:01:29+00:00",
+      "post_order": 128,
+      "image": "images/lattafa-zikra.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Angels' Share By Kilian",
+        "ru": "Angels' Share By Kilian",
+        "lv": "Angels' Share By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/113",
+        "ru": "https://t.me/rigaperfumeclubru/128",
+        "lv": "https://t.me/rigaperfumeclublv/99"
+      },
+      "accords": [
+        "spicy",
+        "woody",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cognac",
+          "Cinnamon"
+        ],
+        "heart": [
+          "Tonka Bean",
+          "Oak",
+          "Praline"
+        ],
+        "base": [
+          "Vanilla",
+          "Sandalwood",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Cognac",
+        "Cinnamon",
+        "Tonka Bean",
+        "Oak",
+        "Praline",
+        "Vanilla",
+        "Sandalwood",
+        "Amber"
+      ],
+      "bottle_image": "bottles/lattafa-zikra.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 137
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 96
+        },
+        {
+          "key": "sweet",
+          "pct": 92
+        },
+        {
+          "key": "vanilla",
+          "pct": 78
+        },
+        {
+          "key": "cinnamon",
+          "pct": 77
+        }
+      ]
+    },
+    {
+      "id": "lattafa-niche-emarati-antique",
+      "brand": "Lattafa",
+      "name": "Niche Emarati Antique",
+      "date": "2026-07-13T19:00:09+00:00",
+      "post_order": 127,
+      "image": "images/lattafa-niche-emarati-antique.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "BDK Gris Charnel",
+        "ru": "BDK Gris Charnel",
+        "lv": "BDK Gris Charnel"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/112",
+        "ru": "https://t.me/rigaperfumeclubru/127",
+        "lv": "https://t.me/rigaperfumeclublv/98"
+      },
+      "accords": [
+        "woody",
+        "floral",
+        "spicy",
+        "sweet",
+        "fruity"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Cardamom",
+          "Fig",
+          "Black Tea",
+          "Coconut",
+          "Milk"
+        ],
+        "heart": [
+          "Iris",
+          "Jasmine",
+          "Vetiver"
+        ],
+        "base": [
+          "Amber",
+          "Sandalwood",
+          "Caramel",
+          "Tonka Bean",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Cardamom",
+        "Fig",
+        "Black Tea",
+        "Coconut",
+        "Milk",
+        "Iris",
+        "Jasmine",
+        "Vetiver",
+        "Amber",
+        "Sandalwood",
+        "Caramel",
+        "Tonka Bean",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-niche-emarati-antique.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 351
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "powdery",
+          "pct": 86
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 83
+        },
+        {
+          "key": "sweet",
+          "pct": 81
+        },
+        {
+          "key": "fruity",
+          "pct": 73
+        }
+      ]
+    },
+    {
+      "id": "hugo-boss-bottled-absolu",
+      "brand": "Hugo Boss",
+      "name": "Bottled Absolu",
+      "date": "2026-07-01T13:59:17+00:00",
+      "post_order": 126,
+      "image": "images/hugo-boss-bottled-absolu.jpg",
+      "prices": {
+        "2ml": 2.0,
+        "5ml": 5.0
+      },
+      "is_custom_price": true,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/111",
+        "ru": "https://t.me/rigaperfumeclubru/126",
+        "lv": "https://t.me/rigaperfumeclublv/97"
+      },
+      "accords": [
+        "spicy",
+        "woody",
+        "smoky"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Leather",
+          "Incense"
+        ],
+        "heart": [
+          "Patchouli",
+          "Myrrh"
+        ],
+        "base": [
+          "Cedar",
+          "Davana"
+        ]
+      },
+      "notes": [
+        "Leather",
+        "Incense",
+        "Patchouli",
+        "Myrrh",
+        "Cedar",
+        "Davana"
+      ],
+      "bottle_image": "bottles/hugo-boss-bottled-absolu.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 5742
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 84
+        },
+        {
+          "key": "balsamic",
+          "pct": 84
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 83
+        },
+        {
+          "key": "smoky",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "rabanne-ultrared-man",
+      "brand": "Rabanne",
+      "name": "Ultrared Man",
+      "date": "2026-07-01T13:53:35+00:00",
+      "post_order": 125,
+      "image": "images/rabanne-ultrared-man.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/110",
+        "ru": "https://t.me/rigaperfumeclubru/125",
+        "lv": "https://t.me/rigaperfumeclublv/96"
+      },
+      "accords": [
+        "sweet",
+        "fresh",
+        "woody",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Blood Orange"
+        ],
+        "heart": [
+          "Praline",
+          "Tonka Bean"
+        ],
+        "base": [
+          "Vanilla",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Blood Orange",
+        "Praline",
+        "Tonka Bean",
+        "Vanilla",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/rabanne-ultrared-man.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 1594
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 88
+        },
+        {
+          "key": "citrus",
+          "pct": 85
+        },
+        {
+          "key": "patchouli",
+          "pct": 65
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 58
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-coconut-lagoon",
+      "brand": "Paris Corner",
+      "name": "Coconut Lagoon",
+      "date": "2026-07-01T13:52:34+00:00",
+      "post_order": 124,
+      "image": "images/paris-corner-coconut-lagoon.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/109",
+        "ru": "https://t.me/rigaperfumeclubru/124",
+        "lv": "https://t.me/rigaperfumeclublv/95"
+      },
+      "accords": [
+        "fresh",
+        "fruity",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Lemon",
+          "Mandarin",
+          "Apple"
+        ],
+        "heart": [
+          "Watermelon",
+          "Caramel"
+        ],
+        "base": [
+          "Coconut",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Lemon",
+        "Mandarin",
+        "Apple",
+        "Watermelon",
+        "Caramel",
+        "Coconut",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/paris-corner-coconut-lagoon.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 668
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "coconut",
+          "pct": 77
+        },
+        {
+          "key": "vanilla",
+          "pct": 71
+        },
+        {
+          "key": "sweet",
+          "pct": 69
+        },
+        {
+          "key": "ozonic",
+          "pct": 64
+        }
+      ]
+    },
+    {
+      "id": "lattafa-jasoor",
+      "brand": "Lattafa",
+      "name": "Jasoor",
+      "date": "2026-07-01T13:48:01+00:00",
+      "post_order": 123,
+      "image": "images/lattafa-jasoor.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Valentino Uomo Born In Roma Coral Fantasy",
+        "ru": "Valentino Uomo Born In Roma Coral Fantasy",
+        "lv": "Valentino Uomo Born In Roma Coral Fantasy"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/108",
+        "ru": "https://t.me/rigaperfumeclubru/123",
+        "lv": "https://t.me/rigaperfumeclublv/94"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "fruity",
+        "smoky"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Cardamom",
+          "Apple",
+          "Bergamot"
+        ],
+        "heart": [
+          "Lavender",
+          "Geranium",
+          "Tobacco"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Leather",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Cardamom",
+        "Apple",
+        "Bergamot",
+        "Lavender",
+        "Geranium",
+        "Tobacco",
+        "Tonka Bean",
+        "Leather",
+        "Patchouli",
+        "Vetiver"
+      ],
+      "bottle_image": "bottles/lattafa-jasoor.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 1348
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 84
+        },
+        {
+          "key": "fruity",
+          "pct": 80
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 79
+        },
+        {
+          "key": "tobacco",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-atlantis",
+      "brand": "French Avenue",
+      "name": "Atlantis Extrait",
+      "date": "2026-07-01T13:36:49+00:00",
+      "post_order": 122,
+      "image": "images/french-avenue-atlantis.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Room 1015 Wavechild",
+        "ru": "Room 1015 Wavechild",
+        "lv": "Room 1015 Wavechild"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/106",
+        "ru": "https://t.me/rigaperfumeclubru/122",
+        "lv": "https://t.me/rigaperfumeclublv/93"
+      },
+      "accords": [
+        "fresh",
+        "fruity",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mandarin",
+          "Orange",
+          "Lemon"
+        ],
+        "heart": [
+          "Watermelon",
+          "Coconut"
+        ],
+        "base": [
+          "Cacao",
+          "Amberwood",
+          "Ambergris"
+        ]
+      },
+      "notes": [
+        "Mandarin",
+        "Orange",
+        "Lemon",
+        "Watermelon",
+        "Coconut",
+        "Cacao",
+        "Amberwood",
+        "Ambergris"
+      ],
+      "bottle_image": "bottles/french-avenue-atlantis.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 1061
+      },
+      "main_accords": [
+        {
+          "key": "ozonic",
+          "pct": 100
+        },
+        {
+          "key": "aquatic",
+          "pct": 94
+        },
+        {
+          "key": "citrus",
+          "pct": 91
+        },
+        {
+          "key": "coconut",
+          "pct": 79
+        },
+        {
+          "key": "amber",
+          "pct": 69
+        }
+      ]
+    },
+    {
+      "id": "lattafa-mashrabya",
+      "brand": "Lattafa",
+      "name": "Mashrabya",
+      "date": "2026-06-29T18:47:59+00:00",
+      "post_order": 121,
+      "image": "images/lattafa-mashrabya.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Smoking Hot By Kilian",
+        "ru": "Smoking Hot By Kilian",
+        "lv": "Smoking Hot By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/105",
+        "ru": "https://t.me/rigaperfumeclubru/121",
+        "lv": "https://t.me/rigaperfumeclublv/92"
+      },
+      "accords": [
+        "sweet",
+        "smoky",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Apple Shisha",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Cinnamon",
+          "Dates",
+          "Tobacco"
+        ],
+        "base": [
+          "Caramel",
+          "Vanilla",
+          "Oud",
+          "Smoke"
+        ]
+      },
+      "notes": [
+        "Apple Shisha",
+        "Pink Pepper",
+        "Cinnamon",
+        "Dates",
+        "Tobacco",
+        "Caramel",
+        "Vanilla",
+        "Oud",
+        "Smoke"
+      ],
+      "bottle_image": "bottles/lattafa-mashrabya.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 1664
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "tobacco",
+          "pct": 78
+        },
+        {
+          "key": "cinnamon",
+          "pct": 67
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 66
+        },
+        {
+          "key": "caramel",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "jean-paul-gaultier-ultra-male",
+      "brand": "Jean Paul Gaultier",
+      "name": "Ultra Male",
+      "date": "2026-06-29T18:41:44+00:00",
+      "post_order": 119,
+      "image": "images/jean-paul-gaultier-ultra-male.jpg",
+      "prices": {
+        "2ml": 2.0,
+        "5ml": 5.0
+      },
+      "is_custom_price": true,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/103",
+        "ru": "https://t.me/rigaperfumeclubru/119",
+        "lv": "https://t.me/rigaperfumeclublv/90"
+      },
+      "accords": [
+        "sweet",
+        "fruity",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Pear",
+          "Lavender",
+          "Mint",
+          "Bergamot",
+          "Lemon"
+        ],
+        "heart": [
+          "Cinnamon",
+          "Clary Sage",
+          "Caraway"
+        ],
+        "base": [
+          "Black Vanilla",
+          "Amber",
+          "Patchouli",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Pear",
+        "Lavender",
+        "Mint",
+        "Bergamot",
+        "Lemon",
+        "Cinnamon",
+        "Clary Sage",
+        "Caraway",
+        "Black Vanilla",
+        "Amber",
+        "Patchouli",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/jean-paul-gaultier-ultra-male.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 16854
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 84
+        },
+        {
+          "key": "aromatic",
+          "pct": 83
+        },
+        {
+          "key": "sweet",
+          "pct": 82
+        },
+        {
+          "key": "cinnamon",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "4711-jasmine-eau-de-cologne",
+      "brand": "4711",
+      "name": "Jasmine Eau de Cologne",
+      "date": "2026-04-22T08:39:12+00:00",
+      "post_order": 116,
+      "image": "images/4711-jasmine-eau-de-cologne.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/100",
+        "ru": "https://t.me/rigaperfumeclubru/116",
+        "lv": "https://t.me/rigaperfumeclublv/87"
+      },
+      "accords": [
+        "floral",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Tea"
+        ],
+        "heart": [
+          "Jasmine",
+          "Neroli"
+        ],
+        "base": [
+          "Cedar",
+          "Tonka Bean",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Tea",
+        "Jasmine",
+        "Neroli",
+        "Cedar",
+        "Tonka Bean",
+        "Musk"
+      ],
+      "bottle_image": "bottles/4711-jasmine-eau-de-cologne.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 234
+      },
+      "main_accords": [
+        {
+          "key": "white_floral",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 86
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 63
+        },
+        {
+          "key": "green",
+          "pct": 61
+        },
+        {
+          "key": "fresh",
+          "pct": 61
+        }
+      ]
+    },
+    {
+      "id": "lattafa-her-confession",
+      "brand": "Lattafa",
+      "name": "Her Confession",
+      "date": "2026-04-22T08:37:53+00:00",
+      "post_order": 115,
+      "image": "images/lattafa-her-confession.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Les Liquides Imaginaires Blanche Bête",
+        "ru": "Les Liquides Imaginaires Blanche Bête",
+        "lv": "Les Liquides Imaginaires Blanche Bête"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/97",
+        "ru": "https://t.me/rigaperfumeclubru/115",
+        "lv": "https://t.me/rigaperfumeclublv/86"
+      },
+      "accords": [
+        "sweet",
+        "floral",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Mystikal",
+          "Cinnamon"
+        ],
+        "heart": [
+          "Jasmine",
+          "Tuberose",
+          "Incense",
+          "Mahonial"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Musk",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Mystikal",
+        "Cinnamon",
+        "Jasmine",
+        "Tuberose",
+        "Incense",
+        "Mahonial",
+        "Tonka Bean",
+        "Musk",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/lattafa-her-confession.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 2746
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "white_floral",
+          "pct": 99
+        },
+        {
+          "key": "tuberose",
+          "pct": 80
+        },
+        {
+          "key": "amber",
+          "pct": 74
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 71
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-tiramisu-speculoos",
+      "brand": "Paris Corner",
+      "name": "Tiramisu Speculoos",
+      "date": "2026-04-22T08:35:13+00:00",
+      "post_order": 114,
+      "image": "images/paris-corner-tiramisu-speculoos.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/98",
+        "ru": "https://t.me/rigaperfumeclubru/114",
+        "lv": "https://t.me/rigaperfumeclublv/85"
+      },
+      "accords": [
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Coffee",
+          "Cinnamon"
+        ],
+        "heart": [
+          "Vanilla",
+          "Cacao",
+          "Biscuit"
+        ],
+        "base": [
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Coffee",
+        "Cinnamon",
+        "Vanilla",
+        "Cacao",
+        "Biscuit",
+        "Musk"
+      ],
+      "bottle_image": "bottles/paris-corner-tiramisu-speculoos.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 406
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "cinnamon",
+          "pct": 84
+        },
+        {
+          "key": "vanilla",
+          "pct": 79
+        },
+        {
+          "key": "cacao",
+          "pct": 64
+        },
+        {
+          "key": "coffee",
+          "pct": 59
+        }
+      ]
+    },
+    {
+      "id": "lattafa-dalal",
+      "brand": "Lattafa",
+      "name": "Dalal",
+      "date": "2026-04-22T08:33:17+00:00",
+      "post_order": 113,
+      "image": "images/lattafa-dalal.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Rabanne Million Gold For Her",
+        "ru": "Rabanne Million Gold For Her",
+        "lv": "Rabanne Million Gold For Her"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/99",
+        "ru": "https://t.me/rigaperfumeclubru/113",
+        "lv": "https://t.me/rigaperfumeclublv/84"
+      },
+      "accords": [
+        "fresh",
+        "floral",
+        "fruity",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mandarin",
+          "Apple",
+          "Cinnamon"
+        ],
+        "heart": [
+          "Ylang-Ylang",
+          "Jasmine",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Vanilla",
+          "Musk",
+          "Oakmoss"
+        ]
+      },
+      "notes": [
+        "Mandarin",
+        "Apple",
+        "Cinnamon",
+        "Ylang-Ylang",
+        "Jasmine",
+        "Orange Blossom",
+        "Vanilla",
+        "Musk",
+        "Oakmoss"
+      ],
+      "bottle_image": "bottles/lattafa-dalal.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 195
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "white_floral",
+          "pct": 87
+        },
+        {
+          "key": "fruity",
+          "pct": 83
+        },
+        {
+          "key": "sweet",
+          "pct": 82
+        },
+        {
+          "key": "yellow_floral",
+          "pct": 82
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-love-spark",
+      "brand": "Maison Alhambra",
+      "name": "Love Spark",
+      "date": "2026-04-22T08:30:40+00:00",
+      "post_order": 112,
+      "image": "images/maison-alhambra-love-spark.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Tom Ford Electric Cherry",
+        "ru": "Tom Ford Electric Cherry",
+        "lv": "Tom Ford Electric Cherry"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/96",
+        "ru": "https://t.me/rigaperfumeclubru/112",
+        "lv": "https://t.me/rigaperfumeclublv/83"
+      },
+      "accords": [
+        "floral",
+        "fruity",
+        "sweet",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Morello Cherry",
+          "Ginger"
+        ],
+        "heart": [
+          "Jasmine Sambac"
+        ],
+        "base": [
+          "Ambrettolide",
+          "Pink Pepper",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Morello Cherry",
+        "Ginger",
+        "Jasmine Sambac",
+        "Ambrettolide",
+        "Pink Pepper",
+        "Musk"
+      ],
+      "bottle_image": "bottles/maison-alhambra-love-spark.webp",
+      "fragrantica_rating": {
+        "score": 3.9,
+        "votes": 58
+      },
+      "main_accords": [
+        {
+          "key": "musky",
+          "pct": 100
+        },
+        {
+          "key": "cherry",
+          "pct": 79
+        },
+        {
+          "key": "sweet",
+          "pct": 71
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 63
+        },
+        {
+          "key": "soft_spicy",
+          "pct": 62
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-obsidian",
+      "brand": "French Avenue",
+      "name": "Obsidian",
+      "date": "2026-04-21T18:50:58+00:00",
+      "post_order": 111,
+      "image": "images/french-avenue-obsidian.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Angel's Share On The Rocks By Kilian",
+        "ru": "Angel's Share On The Rocks By Kilian",
+        "lv": "Angel's Share On The Rocks By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/88",
+        "ru": "https://t.me/rigaperfumeclubru/111",
+        "lv": "https://t.me/rigaperfumeclublv/82"
+      },
+      "accords": [
+        "spicy",
+        "fresh",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Grapefruit",
+          "Bitter Orange"
+        ],
+        "heart": [
+          "Cognac",
+          "Cinnamon",
+          "Myrrh",
+          "Tonka Bean"
+        ],
+        "base": [
+          "Oak",
+          "Vanilla",
+          "Sandalwood",
+          "Praline"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Grapefruit",
+        "Bitter Orange",
+        "Cognac",
+        "Cinnamon",
+        "Myrrh",
+        "Tonka Bean",
+        "Oak",
+        "Vanilla",
+        "Sandalwood",
+        "Praline"
+      ],
+      "bottle_image": "bottles/french-avenue-obsidian.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 324
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 96
+        },
+        {
+          "key": "vanilla",
+          "pct": 79
+        },
+        {
+          "key": "aldehydic",
+          "pct": 70
+        },
+        {
+          "key": "aromatic",
+          "pct": 64
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-mawj-moscow-mule",
+      "brand": "Paris Corner",
+      "name": "Mawj Moscow Mule",
+      "date": "2026-04-21T18:50:50+00:00",
+      "post_order": 110,
+      "image": "images/paris-corner-mawj-moscow-mule.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Blue Moon Ginger Dash By Kilian",
+        "ru": "Blue Moon Ginger Dash By Kilian",
+        "lv": "Blue Moon Ginger Dash By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/87",
+        "ru": "https://t.me/rigaperfumeclubru/110",
+        "lv": "https://t.me/rigaperfumeclublv/81"
+      },
+      "accords": [
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Lemon",
+          "Ginger",
+          "Bergamot"
+        ],
+        "heart": [
+          "Cypress",
+          "Mint"
+        ],
+        "base": [
+          "Moss",
+          "Woody Notes"
+        ]
+      },
+      "notes": [
+        "Lemon",
+        "Ginger",
+        "Bergamot",
+        "Cypress",
+        "Mint",
+        "Moss",
+        "Woody Notes"
+      ],
+      "bottle_image": "bottles/paris-corner-mawj-moscow-mule.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 488
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 99
+        },
+        {
+          "key": "aromatic",
+          "pct": 86
+        },
+        {
+          "key": "green",
+          "pct": 72
+        },
+        {
+          "key": "fresh",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-jean-lowe-immortal",
+      "brand": "Maison Alhambra",
+      "name": "Jean Lowe Immortal",
+      "date": "2026-04-21T18:50:41+00:00",
+      "post_order": 109,
+      "image": "images/maison-alhambra-jean-lowe-immortal.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Louis Vuitton L’Immensité",
+        "ru": "Louis Vuitton L’Immensité",
+        "lv": "Louis Vuitton L’Immensité"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/86",
+        "ru": "https://t.me/rigaperfumeclubru/109",
+        "lv": "https://t.me/rigaperfumeclublv/80"
+      },
+      "accords": [
+        "spicy",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Grapefruit",
+          "Ginger",
+          "Bergamot"
+        ],
+        "heart": [
+          "Water Notes",
+          "Rosemary",
+          "Sage",
+          "Geranium"
+        ],
+        "base": [
+          "Ambroxan",
+          "Amber",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Grapefruit",
+        "Ginger",
+        "Bergamot",
+        "Water Notes",
+        "Rosemary",
+        "Sage",
+        "Geranium",
+        "Ambroxan",
+        "Amber",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/maison-alhambra-jean-lowe-immortal.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 2801
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 89
+        },
+        {
+          "key": "aromatic",
+          "pct": 79
+        },
+        {
+          "key": "amber",
+          "pct": 77
+        },
+        {
+          "key": "fresh",
+          "pct": 62
+        }
+      ]
+    },
+    {
+      "id": "lattafa-maahir-legacy",
+      "brand": "Lattafa",
+      "name": "Maahir Legacy",
+      "date": "2026-04-21T18:50:33+00:00",
+      "post_order": 108,
+      "image": "images/lattafa-maahir-legacy.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums de Marly Sedley",
+        "ru": "Parfums de Marly Sedley",
+        "lv": "Parfums de Marly Sedley"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/85",
+        "ru": "https://t.me/rigaperfumeclubru/108",
+        "lv": "https://t.me/rigaperfumeclublv/79"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Lime",
+          "Mint",
+          "Grapefruit",
+          "Lavender",
+          "Pineapple"
+        ],
+        "heart": [
+          "Juniper Berry",
+          "Rosemary",
+          "Olibanum",
+          "Geranium",
+          "Black Pepper"
+        ],
+        "base": [
+          "Vetiver",
+          "Cashmeran",
+          "Oakmoss",
+          "Ambroxan",
+          "Tonka Bean"
+        ]
+      },
+      "notes": [
+        "Lime",
+        "Mint",
+        "Grapefruit",
+        "Lavender",
+        "Pineapple",
+        "Juniper Berry",
+        "Rosemary",
+        "Olibanum",
+        "Geranium",
+        "Black Pepper",
+        "Vetiver",
+        "Cashmeran",
+        "Oakmoss",
+        "Ambroxan",
+        "Tonka Bean"
+      ],
+      "bottle_image": "bottles/lattafa-maahir-legacy.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 3583
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 96
+        },
+        {
+          "key": "green",
+          "pct": 76
+        },
+        {
+          "key": "woody",
+          "pct": 63
+        }
+      ]
+    },
+    {
+      "id": "lalique-white",
+      "brand": "Lalique",
+      "name": "White",
+      "date": "2026-04-21T18:50:22+00:00",
+      "post_order": 107,
+      "image": "images/lalique-white.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/84",
+        "ru": "https://t.me/rigaperfumeclubru/107",
+        "lv": "https://t.me/rigaperfumeclublv/78"
+      },
+      "accords": [
+        "spicy",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Lemon Leaf",
+          "Bergamot",
+          "Tamarind",
+          "Elemi"
+        ],
+        "heart": [
+          "White Pepper",
+          "Nutmeg",
+          "Cardamom",
+          "Violet"
+        ],
+        "base": [
+          "Cedar",
+          "White Amber",
+          "Musk",
+          "Oakmoss"
+        ]
+      },
+      "notes": [
+        "Lemon Leaf",
+        "Bergamot",
+        "Tamarind",
+        "Elemi",
+        "White Pepper",
+        "Nutmeg",
+        "Cardamom",
+        "Violet",
+        "Cedar",
+        "White Amber",
+        "Musk",
+        "Oakmoss"
+      ],
+      "bottle_image": "bottles/lalique-white.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 3372
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 77
+        },
+        {
+          "key": "aromatic",
+          "pct": 76
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 70
+        },
+        {
+          "key": "woody",
+          "pct": 67
+        }
+      ]
+    },
+    {
+      "id": "nikos-sculpture-homme",
+      "brand": "Nikos",
+      "name": "Sculpture Homme",
+      "date": "2026-04-21T18:50:12+00:00",
+      "post_order": 106,
+      "image": "images/nikos-sculpture-homme.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/83",
+        "ru": "https://t.me/rigaperfumeclubru/106",
+        "lv": "https://t.me/rigaperfumeclublv/77"
+      },
+      "accords": [
+        "fresh",
+        "floral",
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Orange Blossom",
+          "Lemon",
+          "Bergamot",
+          "Mandarin"
+        ],
+        "heart": [
+          "Jasmine",
+          "Lily-of-the-Valley",
+          "Rose",
+          "Geranium"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Benzoin",
+          "Amber",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Orange Blossom",
+        "Lemon",
+        "Bergamot",
+        "Mandarin",
+        "Jasmine",
+        "Lily-of-the-Valley",
+        "Rose",
+        "Geranium",
+        "Tonka Bean",
+        "Benzoin",
+        "Amber",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/nikos-sculpture-homme.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 4040
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "white_floral",
+          "pct": 90
+        },
+        {
+          "key": "amber",
+          "pct": 75
+        },
+        {
+          "key": "aromatic",
+          "pct": 64
+        },
+        {
+          "key": "vanilla",
+          "pct": 59
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-mango-jugoso",
+      "brand": "Paris Corner",
+      "name": "Mango Jugoso",
+      "date": "2026-04-21T18:50:02+00:00",
+      "post_order": 105,
+      "image": "images/paris-corner-mango-jugoso.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/82",
+        "ru": "https://t.me/rigaperfumeclubru/105",
+        "lv": "https://t.me/rigaperfumeclublv/76"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mango",
+          "Blackberry",
+          "Grapefruit"
+        ],
+        "heart": [
+          "Melon",
+          "Coconut",
+          "Jasmine",
+          "Orris"
+        ],
+        "base": [
+          "Vanilla",
+          "Musk",
+          "Violet"
+        ]
+      },
+      "notes": [
+        "Mango",
+        "Blackberry",
+        "Grapefruit",
+        "Melon",
+        "Coconut",
+        "Jasmine",
+        "Orris",
+        "Vanilla",
+        "Musk",
+        "Violet"
+      ],
+      "bottle_image": "bottles/paris-corner-mango-jugoso.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 288
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 91
+        },
+        {
+          "key": "tropical",
+          "pct": 80
+        },
+        {
+          "key": "citrus",
+          "pct": 76
+        },
+        {
+          "key": "fresh",
+          "pct": 51
+        }
+      ]
+    },
+    {
+      "id": "lattafa-dynasty",
+      "brand": "Lattafa",
+      "name": "Dynasty",
+      "date": "2026-04-21T18:49:52+00:00",
+      "post_order": 104,
+      "image": "images/lattafa-dynasty.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/81",
+        "ru": "https://t.me/rigaperfumeclubru/104",
+        "lv": "https://t.me/rigaperfumeclublv/75"
+      },
+      "accords": [
+        "spicy",
+        "smoky",
+        "woody",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Ginger",
+          "Nutmeg",
+          "Clary Sage",
+          "Raspberry"
+        ],
+        "heart": [
+          "Rooibos Tea",
+          "Suede"
+        ],
+        "base": [
+          "Cedar",
+          "Cashmere Wood",
+          "Amberwood"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Ginger",
+        "Nutmeg",
+        "Clary Sage",
+        "Raspberry",
+        "Rooibos Tea",
+        "Suede",
+        "Cedar",
+        "Cashmere Wood",
+        "Amberwood"
+      ],
+      "bottle_image": "bottles/lattafa-dynasty.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 1095
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "smoky",
+          "pct": 91
+        },
+        {
+          "key": "woody",
+          "pct": 91
+        },
+        {
+          "key": "citrus",
+          "pct": 87
+        },
+        {
+          "key": "herbal",
+          "pct": 74
+        }
+      ]
+    },
+    {
+      "id": "lalique-encre-noire",
+      "brand": "Lalique",
+      "name": "Encre Noire",
+      "date": "2026-04-21T18:49:43+00:00",
+      "post_order": 103,
+      "image": "images/lalique-encre-noire.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/80",
+        "ru": "https://t.me/rigaperfumeclubru/103",
+        "lv": "https://t.me/rigaperfumeclublv/74"
+      },
+      "accords": [
+        "woody",
+        "fresh",
+        "floral",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cypress"
+        ],
+        "heart": [
+          "Bourbon Vetiver",
+          "Haitian Vetiver"
+        ],
+        "base": [
+          "Cashmere Wood",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Cypress",
+        "Bourbon Vetiver",
+        "Haitian Vetiver",
+        "Cashmere Wood",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lalique-encre-noire.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 24148
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "aromatic",
+          "pct": 83
+        },
+        {
+          "key": "earthy",
+          "pct": 61
+        },
+        {
+          "key": "musky",
+          "pct": 58
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 51
+        }
+      ]
+    },
+    {
+      "id": "lattafa-ameer-al-oudh-intense-oud",
+      "brand": "Lattafa",
+      "name": "Ameer Al Oudh Intense Oud",
+      "date": "2026-04-21T18:49:33+00:00",
+      "post_order": 102,
+      "image": "images/lattafa-ameer-al-oudh-intense-oud.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Maison Margiela By The Fireplace",
+        "ru": "Maison Margiela By The Fireplace",
+        "lv": "Maison Margiela By The Fireplace"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/79",
+        "ru": "https://t.me/rigaperfumeclubru/102",
+        "lv": "https://t.me/rigaperfumeclublv/73"
+      },
+      "accords": [
+        "woody",
+        "sweet",
+        "smoky",
+        "floral"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Woody Notes",
+          "Oud"
+        ],
+        "heart": [
+          "Sugar",
+          "Vanilla"
+        ],
+        "base": [
+          "Oud",
+          "Sandalwood",
+          "Herbal Notes"
+        ]
+      },
+      "notes": [
+        "Woody Notes",
+        "Oud",
+        "Sugar",
+        "Vanilla",
+        "Sandalwood",
+        "Herbal Notes"
+      ],
+      "bottle_image": "bottles/lattafa-ameer-al-oudh-intense-oud.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 5703
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 92
+        },
+        {
+          "key": "sweet",
+          "pct": 82
+        },
+        {
+          "key": "oud",
+          "pct": 76
+        },
+        {
+          "key": "powdery",
+          "pct": 62
+        }
+      ]
+    },
+    {
+      "id": "khadlaj-shiyaaka-silver",
+      "brand": "Khadlaj",
+      "name": "Shiyaaka Silver",
+      "date": "2026-04-21T18:49:22+00:00",
+      "post_order": 101,
+      "image": "images/khadlaj-shiyaaka-silver.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Amouage Reflection Man",
+        "ru": "Amouage Reflection Man",
+        "lv": "Amouage Reflection Man"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/78",
+        "ru": "https://t.me/rigaperfumeclubru/101",
+        "lv": "https://t.me/rigaperfumeclublv/72"
+      },
+      "accords": [
+        "woody",
+        "fresh",
+        "spicy",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Rosemary",
+          "Petitgrain",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Neroli",
+          "Orris Root",
+          "Jasmine",
+          "Ylang-Ylang"
+        ],
+        "base": [
+          "Sandalwood",
+          "Cedar",
+          "Vetiver",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Rosemary",
+        "Petitgrain",
+        "Pink Pepper",
+        "Neroli",
+        "Orris Root",
+        "Jasmine",
+        "Ylang-Ylang",
+        "Sandalwood",
+        "Cedar",
+        "Vetiver",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/khadlaj-shiyaaka-silver.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 1207
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "aromatic",
+          "pct": 94
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 91
+        },
+        {
+          "key": "white_floral",
+          "pct": 84
+        },
+        {
+          "key": "iris",
+          "pct": 68
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-tabac-smoky",
+      "brand": "Maison Alhambra",
+      "name": "Tabac/Smoky",
+      "date": "2026-04-21T18:49:12+00:00",
+      "post_order": 100,
+      "image": "images/maison-alhambra-tabac-smoky.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Dior Tobacolor",
+        "ru": "Dior Tobacolor",
+        "lv": "Dior Tobacolor"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/77",
+        "ru": "https://t.me/rigaperfumeclubru/100",
+        "lv": "https://t.me/rigaperfumeclublv/71"
+      },
+      "accords": [
+        "sweet",
+        "fruity",
+        "smoky",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Tobacco",
+          "Honey",
+          "Citrus"
+        ],
+        "heart": [
+          "Plum",
+          "Peach",
+          "Smoke"
+        ],
+        "base": [
+          "Amber",
+          "Oriental Spices",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Tobacco",
+        "Honey",
+        "Citrus",
+        "Plum",
+        "Peach",
+        "Smoke",
+        "Amber",
+        "Oriental Spices",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/maison-alhambra-tabac-smoky.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 500
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "honey",
+          "pct": 83
+        },
+        {
+          "key": "fruity",
+          "pct": 83
+        },
+        {
+          "key": "tobacco",
+          "pct": 81
+        },
+        {
+          "key": "amber",
+          "pct": 78
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-fusion-intense",
+      "brand": "Maison Alhambra",
+      "name": "Fusion Intense",
+      "date": "2026-04-21T18:49:02+00:00",
+      "post_order": 99,
+      "image": "images/maison-alhambra-fusion-intense.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Tom Ford Fucking Fabulous",
+        "ru": "Tom Ford Fucking Fabulous",
+        "lv": "Tom Ford Fucking Fabulous"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/76",
+        "ru": "https://t.me/rigaperfumeclubru/99",
+        "lv": "https://t.me/rigaperfumeclublv/70"
+      },
+      "accords": [
+        "woody",
+        "fresh",
+        "smoky",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Clary Sage",
+          "Lavender"
+        ],
+        "heart": [
+          "Bitter Almond",
+          "Leather",
+          "Vanilla",
+          "Orris"
+        ],
+        "base": [
+          "Leather",
+          "Tonka Bean",
+          "Cashmeran",
+          "White Woods",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Clary Sage",
+        "Lavender",
+        "Bitter Almond",
+        "Leather",
+        "Vanilla",
+        "Orris",
+        "Tonka Bean",
+        "Cashmeran",
+        "White Woods",
+        "Amber"
+      ],
+      "bottle_image": "bottles/maison-alhambra-fusion-intense.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 247
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "aromatic",
+          "pct": 94
+        },
+        {
+          "key": "leather",
+          "pct": 90
+        },
+        {
+          "key": "almond",
+          "pct": 87
+        },
+        {
+          "key": "vanilla",
+          "pct": 82
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-rifaaqat",
+      "brand": "Paris Corner",
+      "name": "Rifaaqat",
+      "date": "2026-04-21T18:48:53+00:00",
+      "post_order": 98,
+      "image": "images/paris-corner-rifaaqat.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Yves Saint Laurent Babycat",
+        "ru": "Yves Saint Laurent Babycat",
+        "lv": "Yves Saint Laurent Babycat"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/75",
+        "ru": "https://t.me/rigaperfumeclubru/98",
+        "lv": "https://t.me/rigaperfumeclublv/69"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "fresh"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Elemi",
+          "Pink Pepper",
+          "Black Pepper"
+        ],
+        "heart": [
+          "Saffron",
+          "Olibanum"
+        ],
+        "base": [
+          "Bourbon Vanilla",
+          "Suede",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Elemi",
+        "Pink Pepper",
+        "Black Pepper",
+        "Saffron",
+        "Olibanum",
+        "Bourbon Vanilla",
+        "Suede",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/paris-corner-rifaaqat.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 3061
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 98
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 83
+        },
+        {
+          "key": "amber",
+          "pct": 78
+        },
+        {
+          "key": "aromatic",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-aether",
+      "brand": "French Avenue",
+      "name": "Aether",
+      "date": "2026-04-21T18:48:42+00:00",
+      "post_order": 97,
+      "image": "images/french-avenue-aether.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums De Marly Greenley",
+        "ru": "Parfums De Marly Greenley",
+        "lv": "Parfums De Marly Greenley"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/74",
+        "ru": "https://t.me/rigaperfumeclubru/97",
+        "lv": "https://t.me/rigaperfumeclublv/68"
+      },
+      "accords": [
+        "woody",
+        "fresh",
+        "fruity",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Green Apple",
+          "Bergamot",
+          "Mandarin"
+        ],
+        "heart": [
+          "Cedar",
+          "Petitgrain",
+          "Cashmeran",
+          "Violet"
+        ],
+        "base": [
+          "Oakmoss",
+          "Musk",
+          "Amberwood"
+        ]
+      },
+      "notes": [
+        "Green Apple",
+        "Bergamot",
+        "Mandarin",
+        "Cedar",
+        "Petitgrain",
+        "Cashmeran",
+        "Violet",
+        "Oakmoss",
+        "Musk",
+        "Amberwood"
+      ],
+      "bottle_image": "bottles/french-avenue-aether.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 2212
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 94
+        },
+        {
+          "key": "fruity",
+          "pct": 80
+        },
+        {
+          "key": "musky",
+          "pct": 72
+        },
+        {
+          "key": "powdery",
+          "pct": 72
+        }
+      ]
+    },
+    {
+      "id": "fragrance-world-olfactory-music-fest",
+      "brand": "Fragrance World",
+      "name": "Olfactory Music Fest",
+      "date": "2026-04-21T18:48:26+00:00",
+      "post_order": 96,
+      "image": "images/fragrance-world-olfactory-music-fest.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Maison Margiela Jazz Club",
+        "ru": "Maison Margiela Jazz Club",
+        "lv": "Maison Margiela Jazz Club"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/73",
+        "ru": "https://t.me/rigaperfumeclubru/96",
+        "lv": "https://t.me/rigaperfumeclublv/67"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Pink Pepper",
+          "Neroli",
+          "Lemon"
+        ],
+        "heart": [
+          "Rum",
+          "Clary Sage",
+          "Java Vetiver"
+        ],
+        "base": [
+          "Tobacco Leaf",
+          "Vanilla Bean",
+          "Styrax"
+        ]
+      },
+      "notes": [
+        "Pink Pepper",
+        "Neroli",
+        "Lemon",
+        "Rum",
+        "Clary Sage",
+        "Java Vetiver",
+        "Tobacco Leaf",
+        "Vanilla Bean",
+        "Styrax"
+      ],
+      "bottle_image": "bottles/fragrance-world-olfactory-music-fest.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 191
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "soft_spicy",
+          "pct": 95
+        },
+        {
+          "key": "woody",
+          "pct": 91
+        },
+        {
+          "key": "rum",
+          "pct": 89
+        },
+        {
+          "key": "citrus",
+          "pct": 78
+        }
+      ]
+    },
+    {
+      "id": "swiss-arabian-cardamom-and-apple",
+      "brand": "Swiss Arabian",
+      "name": "Cardamom and Apple",
+      "date": "2026-04-21T18:48:08+00:00",
+      "post_order": 95,
+      "image": "images/swiss-arabian-cardamom-and-apple.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/72",
+        "ru": "https://t.me/rigaperfumeclubru/95",
+        "lv": "https://t.me/rigaperfumeclublv/66"
+      },
+      "accords": [
+        "spicy",
+        "fresh",
+        "fruity"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Green Apple",
+          "Cardamom",
+          "Bergamot"
+        ],
+        "heart": [
+          "Cinnamon",
+          "Lavender",
+          "Nutmeg"
+        ],
+        "base": [
+          "Cedar",
+          "Amber",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Green Apple",
+        "Cardamom",
+        "Bergamot",
+        "Cinnamon",
+        "Lavender",
+        "Nutmeg",
+        "Cedar",
+        "Amber",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/swiss-arabian-cardamom-and-apple.webp",
+      "fragrantica_rating": {
+        "score": 4.6,
+        "votes": 60
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 93
+        },
+        {
+          "key": "aromatic",
+          "pct": 82
+        },
+        {
+          "key": "fruity",
+          "pct": 81
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 68
+        }
+      ]
+    },
+    {
+      "id": "lattafa-al-nashama-caprice",
+      "brand": "Lattafa",
+      "name": "Al Nashama Caprice",
+      "date": "2026-04-12T17:58:05+00:00",
+      "post_order": 94,
+      "image": "images/lattafa-al-nashama-caprice.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Yves Saint Laurent La Nuit de L'Homme Bleu Électrique",
+        "ru": "Yves Saint Laurent La Nuit de L'Homme Bleu Électrique",
+        "lv": "Yves Saint Laurent La Nuit de L'Homme Bleu Électrique"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/60",
+        "ru": "https://t.me/rigaperfumeclubru/94",
+        "lv": "https://t.me/rigaperfumeclublv/60"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "floral",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cardamom",
+          "Ginger",
+          "Bergamot",
+          "Lemon"
+        ],
+        "heart": [
+          "Lavender",
+          "Geranium",
+          "Mint"
+        ],
+        "base": [
+          "Amber",
+          "Cedar",
+          "Vetiver",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Cardamom",
+        "Ginger",
+        "Bergamot",
+        "Lemon",
+        "Lavender",
+        "Geranium",
+        "Mint",
+        "Amber",
+        "Cedar",
+        "Vetiver",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-al-nashama-caprice.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 2208
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 87
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 84
+        },
+        {
+          "key": "lavender",
+          "pct": 70
+        },
+        {
+          "key": "woody",
+          "pct": 69
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-zenith-deep",
+      "brand": "French Avenue",
+      "name": "Zenith Deep",
+      "date": "2026-04-02T13:23:06+00:00",
+      "post_order": 89,
+      "image": "images/french-avenue-zenith-deep.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Chanel Bleu de Chanel Eau de Parfum",
+        "ru": "Chanel Bleu de Chanel EDP",
+        "lv": "Chanel Bleu de Chanel Eau de Parfum"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/57",
+        "ru": "https://t.me/rigaperfumeclubru/89",
+        "lv": "https://t.me/rigaperfumeclublv/57"
+      },
+      "accords": [
+        "spicy",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Grapefruit",
+          "Lemon",
+          "Mint",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Ginger",
+          "Nutmeg",
+          "Jasmine"
+        ],
+        "base": [
+          "Incense",
+          "Sandalwood",
+          "Cedar",
+          "Patchouli",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Grapefruit",
+        "Lemon",
+        "Mint",
+        "Pink Pepper",
+        "Ginger",
+        "Nutmeg",
+        "Jasmine",
+        "Incense",
+        "Sandalwood",
+        "Cedar",
+        "Patchouli",
+        "Amber"
+      ],
+      "bottle_image": "bottles/french-avenue-zenith-deep.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 71
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 89
+        },
+        {
+          "key": "amber",
+          "pct": 76
+        },
+        {
+          "key": "aromatic",
+          "pct": 68
+        },
+        {
+          "key": "woody",
+          "pct": 67
+        }
+      ]
+    },
+    {
+      "id": "nusuk-sama",
+      "brand": "Nusuk",
+      "name": "Sama",
+      "date": "2026-04-02T13:20:43+00:00",
+      "post_order": 88,
+      "image": "images/nusuk-sama.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Goldfield & Banks Australia Pacific Rock Moss",
+        "ru": "Goldfield & Banks Australia Pacific Rock Moss",
+        "lv": "Goldfield & Banks Australia Pacific Rock Moss"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/56",
+        "ru": "https://t.me/rigaperfumeclubru/88",
+        "lv": "https://t.me/rigaperfumeclublv/56"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Italian Lemon",
+          "Bergamot"
+        ],
+        "heart": [
+          "Sea Moss",
+          "Sage",
+          "Geranium"
+        ],
+        "base": [
+          "Cedar",
+          "Musk",
+          "Amberwood"
+        ]
+      },
+      "notes": [
+        "Italian Lemon",
+        "Bergamot",
+        "Sea Moss",
+        "Sage",
+        "Geranium",
+        "Cedar",
+        "Musk",
+        "Amberwood"
+      ],
+      "bottle_image": "bottles/nusuk-sama.webp",
+      "fragrantica_rating": {
+        "score": 4.7,
+        "votes": 161
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "aromatic",
+          "pct": 86
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 64
+        },
+        {
+          "key": "herbal",
+          "pct": 63
+        },
+        {
+          "key": "musky",
+          "pct": 61
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-vulcan-feu",
+      "brand": "French Avenue",
+      "name": "Vulcan Feu",
+      "date": "2026-04-02T13:17:06+00:00",
+      "post_order": 87,
+      "image": "images/french-avenue-vulcan-feu.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Stéphane Humbert Lucas 777 God of Fire",
+        "ru": "Stéphane Humbert Lucas 777 God of Fire",
+        "lv": "Stéphane Humbert Lucas 777 God of Fire"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/55",
+        "ru": "https://t.me/rigaperfumeclubru/87",
+        "lv": "https://t.me/rigaperfumeclublv/55"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Mango",
+          "Lemon",
+          "Ginger",
+          "Rhubarb"
+        ],
+        "heart": [
+          "Pink Pepper",
+          "Jasmine",
+          "Violet",
+          "Praline"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Cedar",
+          "Ambergris",
+          "Moss"
+        ]
+      },
+      "notes": [
+        "Mango",
+        "Lemon",
+        "Ginger",
+        "Rhubarb",
+        "Pink Pepper",
+        "Jasmine",
+        "Violet",
+        "Praline",
+        "Tonka Bean",
+        "Cedar",
+        "Ambergris",
+        "Moss"
+      ],
+      "bottle_image": "bottles/french-avenue-vulcan-feu.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 3938
+      },
+      "main_accords": [
+        {
+          "key": "tropical",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 99
+        },
+        {
+          "key": "sweet",
+          "pct": 95
+        },
+        {
+          "key": "citrus",
+          "pct": 79
+        },
+        {
+          "key": "woody",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "lattafa-brioche-vanille",
+      "brand": "Lattafa",
+      "name": "Brioche Vanille",
+      "date": "2026-04-02T13:14:11+00:00",
+      "post_order": 83,
+      "image": "images/lattafa-brioche-vanille.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/54",
+        "ru": "https://t.me/rigaperfumeclubru/83",
+        "lv": "https://t.me/rigaperfumeclublv/54"
+      },
+      "accords": [
+        "sweet",
+        "woody",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Brioche",
+          "Freesia",
+          "Bergamot"
+        ],
+        "heart": [
+          "Balsam Fir",
+          "Heliotrope"
+        ],
+        "base": [
+          "Vanilla",
+          "Praline",
+          "Benzoin"
+        ]
+      },
+      "notes": [
+        "Brioche",
+        "Freesia",
+        "Bergamot",
+        "Balsam Fir",
+        "Heliotrope",
+        "Vanilla",
+        "Praline",
+        "Benzoin"
+      ],
+      "bottle_image": "bottles/lattafa-brioche-vanille.webp",
+      "fragrantica_rating": {
+        "score": 3.4,
+        "votes": 549
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 96
+        },
+        {
+          "key": "woody",
+          "pct": 79
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 79
+        },
+        {
+          "key": "amber",
+          "pct": 77
+        }
+      ]
+    },
+    {
+      "id": "rasasi-la-yuqawam-homme",
+      "brand": "Rasasi",
+      "name": "La Yuqawam Homme",
+      "date": "2026-04-02T13:13:44+00:00",
+      "post_order": 81,
+      "image": "images/rasasi-la-yuqawam-homme.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Tom Ford Tuscan Leather",
+        "ru": "Tom Ford Tuscan Leather",
+        "lv": "Tom Ford Tuscan Leather"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/53",
+        "ru": "https://t.me/rigaperfumeclubru/81",
+        "lv": "https://t.me/rigaperfumeclublv/53"
+      },
+      "accords": [
+        "smoky",
+        "fruity",
+        "sweet",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Raspberry",
+          "Saffron",
+          "Thyme"
+        ],
+        "heart": [
+          "Olibanum",
+          "Jasmine",
+          "Artemisia"
+        ],
+        "base": [
+          "Leather",
+          "Suede",
+          "Woody Notes",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Raspberry",
+        "Saffron",
+        "Thyme",
+        "Olibanum",
+        "Jasmine",
+        "Artemisia",
+        "Leather",
+        "Suede",
+        "Woody Notes",
+        "Amber"
+      ],
+      "bottle_image": "bottles/rasasi-la-yuqawam-homme.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 3820
+      },
+      "main_accords": [
+        {
+          "key": "leather",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 74
+        },
+        {
+          "key": "sweet",
+          "pct": 64
+        },
+        {
+          "key": "animalic",
+          "pct": 60
+        },
+        {
+          "key": "amber",
+          "pct": 57
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-papillon-des-vents",
+      "brand": "Paris Corner",
+      "name": "Papillon des Vents",
+      "date": "2026-04-02T13:13:21+00:00",
+      "post_order": 80,
+      "image": "images/paris-corner-papillon-des-vents.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Gucci Flora Gorgeous Orchid",
+        "ru": "Gucci Flora Gorgeous Orchid",
+        "lv": "Gucci Flora Gorgeous Orchid"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/52",
+        "ru": "https://t.me/rigaperfumeclubru/80",
+        "lv": "https://t.me/rigaperfumeclublv/52"
+      },
+      "accords": [
+        "floral",
+        "spicy",
+        "fresh",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Vanilla"
+        ],
+        "heart": [
+          "Vanilla Orchid"
+        ],
+        "base": [
+          "Ozonic Notes"
+        ]
+      },
+      "notes": [
+        "Vanilla",
+        "Vanilla Orchid",
+        "Ozonic Notes"
+      ],
+      "bottle_image": "bottles/paris-corner-papillon-des-vents.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 33
+      },
+      "main_accords": [
+        {
+          "key": "floral",
+          "pct": 100
+        },
+        {
+          "key": "amber",
+          "pct": 83
+        },
+        {
+          "key": "citrus",
+          "pct": 83
+        },
+        {
+          "key": "vanilla",
+          "pct": 82
+        },
+        {
+          "key": "fresh",
+          "pct": 81
+        }
+      ]
+    },
+    {
+      "id": "maison-alhambra-luxe-emerald",
+      "brand": "Maison Alhambra",
+      "name": "Luxe Emerald",
+      "date": "2026-04-02T13:13:00+00:00",
+      "post_order": 79,
+      "image": "images/maison-alhambra-luxe-emerald.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Bond No 9 Greenwich Village",
+        "ru": "Bond No 9 Greenwich Village",
+        "lv": "Bond No 9 Greenwich Village"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/51",
+        "ru": "https://t.me/rigaperfumeclubru/79",
+        "lv": "https://t.me/rigaperfumeclublv/51"
+      },
+      "accords": [
+        "floral",
+        "fresh",
+        "fruity"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Cassis",
+          "Lychee",
+          "Mandarin"
+        ],
+        "heart": [
+          "Peony",
+          "Water Lily",
+          "Jasmine"
+        ],
+        "base": [
+          "Ambroxan",
+          "Praline",
+          "Vanilla",
+          "Oakmoss",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Cassis",
+        "Lychee",
+        "Mandarin",
+        "Peony",
+        "Water Lily",
+        "Jasmine",
+        "Ambroxan",
+        "Praline",
+        "Vanilla",
+        "Oakmoss",
+        "Musk"
+      ],
+      "bottle_image": "bottles/maison-alhambra-luxe-emerald.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 30
+      },
+      "main_accords": [
+        {
+          "key": "floral",
+          "pct": 100
+        },
+        {
+          "key": "fresh",
+          "pct": 80
+        },
+        {
+          "key": "citrus",
+          "pct": 68
+        },
+        {
+          "key": "rose",
+          "pct": 61
+        },
+        {
+          "key": "fruity",
+          "pct": 54
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-zenith-noire",
+      "brand": "French Avenue",
+      "name": "Zenith Noire",
+      "date": "2026-04-02T13:09:22+00:00",
+      "post_order": 76,
+      "image": "images/french-avenue-zenith-noire.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Mont Blanc Black Meisterstuck",
+        "ru": "Montblanc Black Meisterstuck",
+        "lv": "Montblanc Black Meisterstuck"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/50",
+        "ru": "https://t.me/rigaperfumeclubru/76",
+        "lv": "https://t.me/rigaperfumeclublv/50"
+      },
+      "accords": [
+        "spicy",
+        "smoky",
+        "woody",
+        "fresh"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Incense",
+          "Ginger",
+          "Black Pepper"
+        ],
+        "heart": [
+          "Amber",
+          "Nutmeg",
+          "Patchouli"
+        ],
+        "base": [
+          "Vetiver",
+          "Sandalwood",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Incense",
+        "Ginger",
+        "Black Pepper",
+        "Amber",
+        "Nutmeg",
+        "Patchouli",
+        "Vetiver",
+        "Sandalwood",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/french-avenue-zenith-noire.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 41
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "smoky",
+          "pct": 75
+        },
+        {
+          "key": "woody",
+          "pct": 71
+        },
+        {
+          "key": "aromatic",
+          "pct": 67
+        },
+        {
+          "key": "earthy",
+          "pct": 63
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-zenith-blue",
+      "brand": "French Avenue",
+      "name": "Zenith Blue",
+      "date": "2026-04-02T13:08:48+00:00",
+      "post_order": 75,
+      "image": "images/french-avenue-zenith-blue.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Dior Sauvage",
+        "ru": "Dior Sauvage до реформуляции",
+        "lv": "Dior Sauvage pirms reformulēšanas"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/49",
+        "ru": "https://t.me/rigaperfumeclubru/75",
+        "lv": "https://t.me/rigaperfumeclublv/49"
+      },
+      "accords": [
+        "spicy",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Pepper"
+        ],
+        "heart": [
+          "Lavender",
+          "Sichuan Pepper",
+          "Pink Pepper",
+          "Elemi",
+          "Geranium"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedar",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Pepper",
+        "Lavender",
+        "Sichuan Pepper",
+        "Pink Pepper",
+        "Elemi",
+        "Geranium",
+        "Ambroxan",
+        "Cedar",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/french-avenue-zenith-blue.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 135
+      },
+      "main_accords": [
+        {
+          "key": "fresh_spicy",
+          "pct": 100
+        },
+        {
+          "key": "aromatic",
+          "pct": 86
+        },
+        {
+          "key": "citrus",
+          "pct": 76
+        },
+        {
+          "key": "amber",
+          "pct": 63
+        },
+        {
+          "key": "woody",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "id": "zimaya-sharaf-divine",
+      "brand": "Zimaya",
+      "name": "Sharaf Divine",
+      "date": "2026-04-02T13:08:05+00:00",
+      "post_order": 74,
+      "image": "images/zimaya-sharaf-divine.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Angels' Share Paradis By Kilian",
+        "ru": "Angels' Share Paradis By Kilian",
+        "lv": "Angels' Share Paradis By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/48",
+        "ru": "https://t.me/rigaperfumeclubru/74",
+        "lv": "https://t.me/rigaperfumeclublv/48"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Raspberry",
+          "Cognac",
+          "Bergamot"
+        ],
+        "heart": [
+          "Cinnamon",
+          "Rose",
+          "Tonka Bean"
+        ],
+        "base": [
+          "Oak",
+          "Praline",
+          "Sandalwood",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Raspberry",
+        "Cognac",
+        "Bergamot",
+        "Cinnamon",
+        "Rose",
+        "Tonka Bean",
+        "Oak",
+        "Praline",
+        "Sandalwood",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/zimaya-sharaf-divine.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 212
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 91
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 82
+        },
+        {
+          "key": "woody",
+          "pct": 72
+        },
+        {
+          "key": "vanilla",
+          "pct": 71
+        }
+      ]
+    },
+    {
+      "id": "ahmed-al-maghribi-kaaf",
+      "brand": "Ahmed Al Maghribi",
+      "name": "Kaaf",
+      "date": "2026-04-02T13:07:41+00:00",
+      "post_order": 73,
+      "image": "images/ahmed-al-maghribi-kaaf.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums de Marly Percival + watermelon candy",
+        "ru": "Parfums de Marly Percival + арбуз",
+        "lv": "Parfums de Marly Percival + arbūzs"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/47",
+        "ru": "https://t.me/rigaperfumeclubru/73",
+        "lv": "https://t.me/rigaperfumeclublv/47"
+      },
+      "accords": [
+        "floral",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Watermelon",
+          "Red Fruits",
+          "Sicilian Orange",
+          "Lavender"
+        ],
+        "heart": [
+          "Lotus",
+          "Jasmine",
+          "Lily-of-the-Valley",
+          "Sea Accord"
+        ],
+        "base": [
+          "Sandalwood",
+          "Ambroxan",
+          "White Musk"
+        ]
+      },
+      "notes": [
+        "Watermelon",
+        "Red Fruits",
+        "Sicilian Orange",
+        "Lavender",
+        "Lotus",
+        "Jasmine",
+        "Lily-of-the-Valley",
+        "Sea Accord",
+        "Sandalwood",
+        "Ambroxan",
+        "White Musk"
+      ],
+      "bottle_image": "bottles/ahmed-al-maghribi-kaaf.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 1085
+      },
+      "main_accords": [
+        {
+          "key": "lavender",
+          "pct": 100
+        },
+        {
+          "key": "musky",
+          "pct": 99
+        },
+        {
+          "key": "ozonic",
+          "pct": 84
+        },
+        {
+          "key": "aquatic",
+          "pct": 82
+        },
+        {
+          "key": "powdery",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "lattafa-asad-bourbon",
+      "brand": "Lattafa",
+      "name": "Asad Bourbon",
+      "date": "2026-04-02T13:07:06+00:00",
+      "post_order": 72,
+      "image": "images/lattafa-asad-bourbon.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Azzaro The Most Wanted",
+        "ru": "Azzaro The Most Wanted",
+        "lv": "Azzaro The Most Wanted"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/46",
+        "ru": "https://t.me/rigaperfumeclubru/72",
+        "lv": "https://t.me/rigaperfumeclublv/46"
+      },
+      "accords": [
+        "sweet",
+        "floral",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Pink Pepper",
+          "Lavender",
+          "Mirabelle Plum"
+        ],
+        "heart": [
+          "Cacao",
+          "Davana",
+          "Nutmeg"
+        ],
+        "base": [
+          "Bourbon Vanilla",
+          "Amber",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Pink Pepper",
+        "Lavender",
+        "Mirabelle Plum",
+        "Cacao",
+        "Davana",
+        "Nutmeg",
+        "Bourbon Vanilla",
+        "Amber",
+        "Vetiver"
+      ],
+      "bottle_image": "bottles/lattafa-asad-bourbon.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 4453
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "cacao",
+          "pct": 91
+        },
+        {
+          "key": "sweet",
+          "pct": 81
+        },
+        {
+          "key": "lavender",
+          "pct": 79
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "lattafa-breeze",
+      "brand": "Lattafa",
+      "name": "Breeze",
+      "date": "2026-04-02T13:06:05+00:00",
+      "post_order": 70,
+      "image": "images/lattafa-breeze.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Maison Francis Kurkdjian 724",
+        "ru": "Maison Francis Kurkdjian 724",
+        "lv": "Maison Francis Kurkdjian 724"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/44",
+        "ru": "https://t.me/rigaperfumeclubru/70",
+        "lv": "https://t.me/rigaperfumeclublv/44"
+      },
+      "accords": [
+        "floral",
+        "woody",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Incense",
+          "Cardamom"
+        ],
+        "heart": [
+          "Cyclamen",
+          "Lily-of-the-Valley"
+        ],
+        "base": [
+          "Sandalwood",
+          "Cedar",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Incense",
+        "Cardamom",
+        "Cyclamen",
+        "Lily-of-the-Valley",
+        "Sandalwood",
+        "Cedar",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-breeze.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 468
+      },
+      "main_accords": [
+        {
+          "key": "white_floral",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 96
+        },
+        {
+          "key": "citrus",
+          "pct": 92
+        },
+        {
+          "key": "floral",
+          "pct": 89
+        },
+        {
+          "key": "powdery",
+          "pct": 87
+        }
+      ]
+    },
+    {
+      "id": "paris-corner-mawj-appletini",
+      "brand": "Paris Corner",
+      "name": "Mawj Appletini",
+      "date": "2026-04-02T13:05:38+00:00",
+      "post_order": 69,
+      "image": "images/paris-corner-mawj-appletini.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Apple Brandy on the Rocks By Kilian",
+        "ru": "Apple Brandy on the Rocks By Kilian",
+        "lv": "Apple Brandy on the Rocks By Kilian"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/43",
+        "ru": "https://t.me/rigaperfumeclubru/69",
+        "lv": "https://t.me/rigaperfumeclublv/43"
+      },
+      "accords": [
+        "fruity",
+        "woody",
+        "spicy",
+        "fresh"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cardamom",
+          "Bergamot"
+        ],
+        "heart": [
+          "Apple",
+          "Rum",
+          "Brandy",
+          "Pineapple",
+          "Vanilla",
+          "Moss"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Cardamom",
+        "Bergamot",
+        "Apple",
+        "Rum",
+        "Brandy",
+        "Pineapple",
+        "Vanilla",
+        "Moss",
+        "Ambroxan",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/paris-corner-mawj-appletini.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 468
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 88
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 82
+        },
+        {
+          "key": "fresh",
+          "pct": 74
+        },
+        {
+          "key": "green",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "lattafa-kashan",
+      "brand": "Lattafa",
+      "name": "Kashan",
+      "date": "2026-04-02T13:05:16+00:00",
+      "post_order": 68,
+      "image": "images/lattafa-kashan.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/42",
+        "ru": "https://t.me/rigaperfumeclubru/68",
+        "lv": "https://t.me/rigaperfumeclublv/42"
+      },
+      "accords": [
+        "woody",
+        "floral",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Pepper",
+          "Orange",
+          "Clary Sage"
+        ],
+        "heart": [
+          "Cashmeran",
+          "Ambroxan",
+          "Raspberry"
+        ],
+        "base": [
+          "Sandalwood",
+          "Vetiver",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Pepper",
+        "Orange",
+        "Clary Sage",
+        "Cashmeran",
+        "Ambroxan",
+        "Raspberry",
+        "Sandalwood",
+        "Vetiver",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-kashan.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 289
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "musky",
+          "pct": 94
+        },
+        {
+          "key": "powdery",
+          "pct": 82
+        },
+        {
+          "key": "aromatic",
+          "pct": 77
+        },
+        {
+          "key": "amber",
+          "pct": 73
+        }
+      ]
+    },
+    {
+      "id": "lattafa-natural-oud",
+      "brand": "Lattafa",
+      "name": "Natural Oud",
+      "date": "2026-04-02T13:04:35+00:00",
+      "post_order": 67,
+      "image": "images/lattafa-natural-oud.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/41",
+        "ru": "https://t.me/rigaperfumeclubru/67",
+        "lv": "https://t.me/rigaperfumeclublv/41"
+      },
+      "accords": [
+        "smoky",
+        "spicy",
+        "fruity"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Oud",
+          "Saffron",
+          "Nutmeg"
+        ],
+        "heart": [
+          "Rose",
+          "Jasmine",
+          "Amber"
+        ],
+        "base": [
+          "Oud",
+          "Sandalwood",
+          "Patchouli",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Oud",
+        "Saffron",
+        "Nutmeg",
+        "Rose",
+        "Jasmine",
+        "Amber",
+        "Sandalwood",
+        "Patchouli",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-natural-oud.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 147
+      },
+      "main_accords": [
+        {
+          "key": "oud",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 80
+        },
+        {
+          "key": "amber",
+          "pct": 73
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 73
+        },
+        {
+          "key": "fruity",
+          "pct": 68
+        }
+      ]
+    },
+    {
+      "id": "lattafa-art-of-wood",
+      "brand": "Lattafa",
+      "name": "Art Of Wood",
+      "date": "2026-04-02T13:02:32+00:00",
+      "post_order": 66,
+      "image": "images/lattafa-art-of-wood.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums de Marly Perseus",
+        "ru": "Parfums de Marly Perseus",
+        "lv": "Parfums de Marly Perseus"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/40",
+        "ru": "https://t.me/rigaperfumeclubru/66",
+        "lv": "https://t.me/rigaperfumeclublv/40"
+      },
+      "accords": [
+        "fresh",
+        "woody",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Grapefruit",
+          "Bergamot",
+          "Pink Pepper"
+        ],
+        "heart": [
+          "Patchouli",
+          "Rose",
+          "Cedar"
+        ],
+        "base": [
+          "Vetiver",
+          "Vanilla",
+          "Oakmoss"
+        ]
+      },
+      "notes": [
+        "Grapefruit",
+        "Bergamot",
+        "Pink Pepper",
+        "Patchouli",
+        "Rose",
+        "Cedar",
+        "Vetiver",
+        "Vanilla",
+        "Oakmoss"
+      ],
+      "bottle_image": "bottles/lattafa-art-of-wood.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 312
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "woody",
+          "pct": 93
+        },
+        {
+          "key": "aromatic",
+          "pct": 73
+        },
+        {
+          "key": "earthy",
+          "pct": 69
+        },
+        {
+          "key": "vanilla",
+          "pct": 67
+        }
+      ]
+    },
+    {
+      "id": "lattafa-artisan-ethnique",
+      "brand": "Lattafa",
+      "name": "Artisan Ethnique ®",
+      "date": "2026-04-02T13:02:07+00:00",
+      "post_order": 64,
+      "image": "images/lattafa-artisan-ethnique.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "BORNTOSTANDOUT® Sugar Addict",
+        "ru": "BORNTOSTANDOUT® Sugar Addict",
+        "lv": "BORNTOSTANDOUT® Sugar Addict"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/39",
+        "ru": "https://t.me/rigaperfumeclubru/64",
+        "lv": "https://t.me/rigaperfumeclublv/39"
+      },
+      "accords": [
+        "sweet",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cinnamon",
+          "Sugar",
+          "Rum"
+        ],
+        "heart": [
+          "Cacao",
+          "Coffee",
+          "Caramel",
+          "Oakmoss"
+        ],
+        "base": [
+          "Tonka Bean",
+          "Cashmere Wood",
+          "Labdanum",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Cinnamon",
+        "Sugar",
+        "Rum",
+        "Cacao",
+        "Coffee",
+        "Caramel",
+        "Oakmoss",
+        "Tonka Bean",
+        "Cashmere Wood",
+        "Labdanum",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/lattafa-artisan-ethnique.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 912
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 98
+        },
+        {
+          "key": "vanilla",
+          "pct": 93
+        },
+        {
+          "key": "cinnamon",
+          "pct": 76
+        },
+        {
+          "key": "woody",
+          "pct": 71
+        }
+      ]
+    },
+    {
+      "id": "lattafa-his-confession",
+      "brand": "Lattafa",
+      "name": "His Confession",
+      "date": "2026-04-02T13:01:41+00:00",
+      "post_order": 63,
+      "image": "images/lattafa-his-confession.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Givenchy Gentleman Eau de Parfum",
+        "ru": "Givenchy Gentleman Eau de Parfum",
+        "lv": "Givenchy Gentleman Eau de Parfum"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/38",
+        "ru": "https://t.me/rigaperfumeclubru/63",
+        "lv": "https://t.me/rigaperfumeclublv/38"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "floral"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cinnamon",
+          "Lavender",
+          "Mandarin"
+        ],
+        "heart": [
+          "Iris",
+          "Benzoin",
+          "Cypress",
+          "Mahonial"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Amber",
+          "Cedar",
+          "Incense",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Cinnamon",
+        "Lavender",
+        "Mandarin",
+        "Iris",
+        "Benzoin",
+        "Cypress",
+        "Mahonial",
+        "Vanilla",
+        "Tonka Bean",
+        "Amber",
+        "Cedar",
+        "Incense",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-his-confession.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 2149
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 97
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 79
+        },
+        {
+          "key": "powdery",
+          "pct": 76
+        },
+        {
+          "key": "iris",
+          "pct": 74
+        }
+      ]
+    },
+    {
+      "id": "lattafa-art-of-arabia-iii",
+      "brand": "Lattafa",
+      "name": "Art of Arabia III",
+      "date": "2026-04-02T13:00:53+00:00",
+      "post_order": 62,
+      "image": "images/lattafa-art-of-arabia-iii.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Clive Christian Blonde Amber",
+        "ru": "Clive Christian Blonde Amber",
+        "lv": "Clive Christian Blonde Amber"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/37",
+        "ru": "https://t.me/rigaperfumeclubru/62",
+        "lv": "https://t.me/rigaperfumeclublv/37"
+      },
+      "accords": [
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Olibanum",
+          "Davana",
+          "Bergamot"
+        ],
+        "heart": [
+          "Tuberose",
+          "Dates",
+          "Tobacco",
+          "Sandalwood"
+        ],
+        "base": [
+          "Myrrh",
+          "Tonka Bean",
+          "Patchouli",
+          "Labdanum",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Olibanum",
+        "Davana",
+        "Bergamot",
+        "Tuberose",
+        "Dates",
+        "Tobacco",
+        "Sandalwood",
+        "Myrrh",
+        "Tonka Bean",
+        "Patchouli",
+        "Labdanum",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/lattafa-art-of-arabia-iii.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 656
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 95
+        },
+        {
+          "key": "vanilla",
+          "pct": 73
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 68
+        },
+        {
+          "key": "balsamic",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "lattafa-affection",
+      "brand": "Lattafa",
+      "name": "Affection",
+      "date": "2026-04-01T19:57:11+00:00",
+      "post_order": 61,
+      "image": "images/lattafa-affection.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Kayali Fragrances Yum Pistachio Gelato | 33",
+        "ru": "Kayali Fragrances Yum Pistachio Gelato | 33",
+        "lv": "Kayali Fragrances Yum Pistachio Gelato | 33"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/36",
+        "ru": "https://t.me/rigaperfumeclubru/61",
+        "lv": "https://t.me/rigaperfumeclublv/36"
+      },
+      "accords": [
+        "sweet",
+        "woody",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Pistachio",
+          "Hazelnut",
+          "Black Currant"
+        ],
+        "heart": [
+          "Lactones",
+          "Jasmine",
+          "Raspberry",
+          "Lily-of-the-Valley"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Lactones"
+        ]
+      },
+      "notes": [
+        "Pistachio",
+        "Hazelnut",
+        "Black Currant",
+        "Lactones",
+        "Jasmine",
+        "Raspberry",
+        "Lily-of-the-Valley",
+        "Vanilla",
+        "Tonka Bean"
+      ],
+      "bottle_image": "bottles/lattafa-affection.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 1040
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "nutty",
+          "pct": 86
+        },
+        {
+          "key": "woody",
+          "pct": 82
+        },
+        {
+          "key": "sweet",
+          "pct": 67
+        },
+        {
+          "key": "white_floral",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "lattafa-la-african-drummer",
+      "brand": "Lattafa",
+      "name": "La African Drummer",
+      "date": "2026-04-01T19:56:40+00:00",
+      "post_order": 60,
+      "image": "images/lattafa-la-african-drummer.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/35",
+        "ru": "https://t.me/rigaperfumeclubru/60",
+        "lv": "https://t.me/rigaperfumeclublv/35"
+      },
+      "accords": [
+        "floral",
+        "sweet",
+        "fruity"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Coconut",
+          "Bergamot"
+        ],
+        "heart": [
+          "Ylang-Ylang",
+          "Jasmine",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Vanilla",
+          "Ambroxan",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Coconut",
+        "Bergamot",
+        "Ylang-Ylang",
+        "Jasmine",
+        "Orange Blossom",
+        "Vanilla",
+        "Ambroxan",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-la-african-drummer.webp",
+      "fragrantica_rating": {
+        "score": 3.7,
+        "votes": 353
+      },
+      "main_accords": [
+        {
+          "key": "musky",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 95
+        },
+        {
+          "key": "white_floral",
+          "pct": 94
+        },
+        {
+          "key": "yellow_floral",
+          "pct": 91
+        },
+        {
+          "key": "coconut",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "lattafa-la-collection-d-antiquit-s-1505",
+      "brand": "Lattafa",
+      "name": "La Collection d’antiquités 1505",
+      "date": "2026-04-01T19:55:51+00:00",
+      "post_order": 59,
+      "image": "images/lattafa-la-collection-d-antiquit-s-1505.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Tom Ford Cherry Smoke",
+        "ru": "Tom Ford Cherry Smoke",
+        "lv": "Tom Ford Cherry Smoke"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/34",
+        "ru": "https://t.me/rigaperfumeclubru/59",
+        "lv": "https://t.me/rigaperfumeclublv/34"
+      },
+      "accords": [
+        "woody",
+        "fruity",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Black Cherry",
+          "Saffron"
+        ],
+        "heart": [
+          "Incense",
+          "Osmanthus",
+          "Amyris"
+        ],
+        "base": [
+          "Guaiac Wood",
+          "Balsam",
+          "Cypriol",
+          "Styrax"
+        ]
+      },
+      "notes": [
+        "Black Cherry",
+        "Saffron",
+        "Incense",
+        "Osmanthus",
+        "Amyris",
+        "Guaiac Wood",
+        "Balsam",
+        "Cypriol",
+        "Styrax"
+      ],
+      "bottle_image": "bottles/lattafa-la-collection-d-antiquit-s-1505.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 581
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "cherry",
+          "pct": 99
+        },
+        {
+          "key": "amber",
+          "pct": 91
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 72
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 57
+        }
+      ]
+    },
+    {
+      "id": "lattafa-la-collection-d-antiquit-s-1910",
+      "brand": "Lattafa",
+      "name": "La Collection D’antiquités 1910",
+      "date": "2026-04-01T19:55:27+00:00",
+      "post_order": 58,
+      "image": "images/lattafa-la-collection-d-antiquit-s-1910.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Rabanne 1 Million Elixir",
+        "ru": "Rabanne 1 Million Elixir",
+        "lv": "Rabanne 1 Million Elixir"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/33",
+        "ru": "https://t.me/rigaperfumeclubru/58",
+        "lv": "https://t.me/rigaperfumeclublv/33"
+      },
+      "accords": [
+        "sweet",
+        "fruity",
+        "fresh",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Apple",
+          "Davana",
+          "Rose"
+        ],
+        "heart": [
+          "Osmanthus",
+          "Cedar"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Apple",
+        "Davana",
+        "Rose",
+        "Osmanthus",
+        "Cedar",
+        "Vanilla",
+        "Tonka Bean",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-la-collection-d-antiquit-s-1910.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 231
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 89
+        },
+        {
+          "key": "green",
+          "pct": 73
+        },
+        {
+          "key": "woody",
+          "pct": 71
+        },
+        {
+          "key": "sweet",
+          "pct": 68
+        }
+      ]
+    },
+    {
+      "id": "lattafa-masa",
+      "brand": "Lattafa",
+      "name": "Masa",
+      "date": "2026-04-01T19:55:04+00:00",
+      "post_order": 57,
+      "image": "images/lattafa-masa.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Marc-Antoine Barrois Ganymede",
+        "ru": "Marc-Antoine Barrois Ganymede",
+        "lv": "Marc-Antoine Barrois Ganymede"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/32",
+        "ru": "https://t.me/rigaperfumeclubru/57",
+        "lv": "https://t.me/rigaperfumeclublv/32"
+      },
+      "accords": [
+        "fresh",
+        "fruity",
+        "smoky",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Saffron",
+          "Mango",
+          "Pink Pepper",
+          "Lemon"
+        ],
+        "heart": [
+          "Osmanthus",
+          "Violet Leaf",
+          "Orange Blossom",
+          "Ginger"
+        ],
+        "base": [
+          "Mineral Notes",
+          "Suede",
+          "Amber",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Saffron",
+        "Mango",
+        "Pink Pepper",
+        "Lemon",
+        "Osmanthus",
+        "Violet Leaf",
+        "Orange Blossom",
+        "Ginger",
+        "Mineral Notes",
+        "Suede",
+        "Amber",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-masa.webp",
+      "fragrantica_rating": {
+        "score": 3.9,
+        "votes": 843
+      },
+      "main_accords": [
+        {
+          "key": "mineral",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 91
+        },
+        {
+          "key": "tropical",
+          "pct": 87
+        },
+        {
+          "key": "leather",
+          "pct": 86
+        },
+        {
+          "key": "sweet",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "lattafa-ajwaa",
+      "brand": "Lattafa",
+      "name": "Ajwaa",
+      "date": "2026-04-01T19:54:16+00:00",
+      "post_order": 56,
+      "image": "images/lattafa-ajwaa.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Penhaligon's Legacy of Petra",
+        "ru": "Penhaligon's Legacy of Petra",
+        "lv": "Penhaligon's Legacy of Petra"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/31",
+        "ru": "https://t.me/rigaperfumeclubru/56",
+        "lv": "https://t.me/rigaperfumeclublv/31"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "fresh"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Dates",
+          "Elemi",
+          "Lemon",
+          "Bergamot"
+        ],
+        "heart": [
+          "Licorice",
+          "Myrrh"
+        ],
+        "base": [
+          "Benzoin",
+          "Incense"
+        ]
+      },
+      "notes": [
+        "Dates",
+        "Elemi",
+        "Lemon",
+        "Bergamot",
+        "Licorice",
+        "Myrrh",
+        "Benzoin",
+        "Incense"
+      ],
+      "bottle_image": "bottles/lattafa-ajwaa.webp",
+      "fragrantica_rating": {
+        "score": 3.9,
+        "votes": 336
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 94
+        },
+        {
+          "key": "balsamic",
+          "pct": 80
+        },
+        {
+          "key": "soft_spicy",
+          "pct": 71
+        },
+        {
+          "key": "aromatic",
+          "pct": 68
+        }
+      ]
+    },
+    {
+      "id": "afnan-turathi-brown",
+      "brand": "Afnan",
+      "name": "Turathi Brown",
+      "date": "2026-04-01T19:53:50+00:00",
+      "post_order": 55,
+      "image": "images/afnan-turathi-brown.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Yves Saint Laurent Tuxedo",
+        "ru": "Yves Saint Laurent Tuxedo",
+        "lv": "Yves Saint Laurent Tuxedo"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/30",
+        "ru": "https://t.me/rigaperfumeclubru/55",
+        "lv": "https://t.me/rigaperfumeclublv/30"
+      },
+      "accords": [
+        "woody",
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Amber",
+          "Patchouli",
+          "Ozone",
+          "Woody Notes"
+        ],
+        "heart": [
+          "Warm Spices",
+          "Vanilla"
+        ],
+        "base": [
+          "Balsamic Notes",
+          "Rose",
+          "Aquatic Notes"
+        ]
+      },
+      "notes": [
+        "Amber",
+        "Patchouli",
+        "Ozone",
+        "Woody Notes",
+        "Warm Spices",
+        "Vanilla",
+        "Balsamic Notes",
+        "Rose",
+        "Aquatic Notes"
+      ],
+      "bottle_image": "bottles/afnan-turathi-brown.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 798
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 97
+        },
+        {
+          "key": "amber",
+          "pct": 91
+        },
+        {
+          "key": "vanilla",
+          "pct": 86
+        },
+        {
+          "key": "patchouli",
+          "pct": 82
+        }
+      ]
+    },
+    {
+      "id": "pepe-jeans-for-him-cocktail",
+      "brand": "Pepe Jeans",
+      "name": "For Him Cocktail",
+      "date": "2026-04-01T19:53:18+00:00",
+      "post_order": 53,
+      "image": "images/pepe-jeans-for-him-cocktail.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/29",
+        "ru": "https://t.me/rigaperfumeclubru/53",
+        "lv": "https://t.me/rigaperfumeclublv/29"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Yuzu",
+          "Grapefruit",
+          "Violet Leaf"
+        ],
+        "heart": [
+          "Ginger",
+          "Cardamom",
+          "Cedar"
+        ],
+        "base": [
+          "Dry Woods",
+          "Ambroxan"
+        ]
+      },
+      "notes": [
+        "Yuzu",
+        "Grapefruit",
+        "Violet Leaf",
+        "Ginger",
+        "Cardamom",
+        "Cedar",
+        "Dry Woods",
+        "Ambroxan"
+      ],
+      "bottle_image": "bottles/pepe-jeans-for-him-cocktail.webp",
+      "fragrantica_rating": {
+        "score": 3.9,
+        "votes": 227
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 76
+        },
+        {
+          "key": "woody",
+          "pct": 60
+        },
+        {
+          "key": "aromatic",
+          "pct": 56
+        },
+        {
+          "key": "green",
+          "pct": 55
+        }
+      ]
+    },
+    {
+      "id": "armaf-odyssey-aqua-edition",
+      "brand": "Armaf",
+      "name": "Odyssey Aqua Edition",
+      "date": "2026-04-01T19:52:50+00:00",
+      "post_order": 47,
+      "image": "images/armaf-odyssey-aqua-edition.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Rabanne Invictus Platinum",
+        "ru": "Rabanne Invictus Platinum",
+        "lv": "Rabanne Invictus Platinum"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/28",
+        "ru": "https://t.me/rigaperfumeclubru/47",
+        "lv": "https://t.me/rigaperfumeclublv/28"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Orange",
+          "Grapefruit",
+          "Artemisia"
+        ],
+        "heart": [
+          "Mint",
+          "Lavender"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cypress",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Orange",
+        "Grapefruit",
+        "Artemisia",
+        "Mint",
+        "Lavender",
+        "Ambroxan",
+        "Cypress",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/armaf-odyssey-aqua-edition.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 1206
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 91
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 90
+        },
+        {
+          "key": "green",
+          "pct": 77
+        },
+        {
+          "key": "woody",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "lattafa-al-qiam-gold",
+      "brand": "Lattafa",
+      "name": "Al Qiam Gold",
+      "date": "2026-03-31T20:43:05+00:00",
+      "post_order": 46,
+      "image": "images/lattafa-al-qiam-gold.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Louis Vuitton Ombre Nomade",
+        "ru": "Louis Vuitton Ombre Nomade",
+        "lv": "Louis Vuitton Ombre Nomade"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/27",
+        "ru": "https://t.me/rigaperfumeclubru/46",
+        "lv": "https://t.me/rigaperfumeclublv/27"
+      },
+      "accords": [
+        "smoky",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Saffron",
+          "Raspberry"
+        ],
+        "heart": [
+          "Leather",
+          "Patchouli"
+        ],
+        "base": [
+          "Oud",
+          "Amber",
+          "Guaiac Wood",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Saffron",
+        "Raspberry",
+        "Leather",
+        "Patchouli",
+        "Oud",
+        "Amber",
+        "Guaiac Wood",
+        "Vetiver"
+      ],
+      "bottle_image": "bottles/lattafa-al-qiam-gold.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 434
+      },
+      "main_accords": [
+        {
+          "key": "leather",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 86
+        },
+        {
+          "key": "oud",
+          "pct": 82
+        },
+        {
+          "key": "amber",
+          "pct": 81
+        },
+        {
+          "key": "woody",
+          "pct": 77
+        }
+      ]
+    },
+    {
+      "id": "lattafa-shaheen-silver",
+      "brand": "Lattafa",
+      "name": "Shaheen Silver",
+      "date": "2026-03-31T20:40:58+00:00",
+      "post_order": 45,
+      "image": "images/lattafa-shaheen-silver.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Creed Aventus",
+        "ru": "Creed Aventus",
+        "lv": "Creed Aventus"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/26",
+        "ru": "https://t.me/rigaperfumeclubru/45",
+        "lv": "https://t.me/rigaperfumeclublv/26"
+      },
+      "accords": [
+        "woody",
+        "fresh"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Black Currant"
+        ],
+        "heart": [
+          "Patchouli",
+          "Rose"
+        ],
+        "base": [
+          "Oakmoss",
+          "Musk",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Black Currant",
+        "Patchouli",
+        "Rose",
+        "Oakmoss",
+        "Musk",
+        "Amber"
+      ],
+      "bottle_image": "bottles/lattafa-shaheen-silver.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 364
+      },
+      "main_accords": [
+        {
+          "key": "earthy",
+          "pct": 100
+        },
+        {
+          "key": "mossy",
+          "pct": 96
+        },
+        {
+          "key": "woody",
+          "pct": 90
+        },
+        {
+          "key": "citrus",
+          "pct": 81
+        },
+        {
+          "key": "patchouli",
+          "pct": 75
+        }
+      ]
+    },
+    {
+      "id": "lattafa-shaheen-gold",
+      "brand": "Lattafa",
+      "name": "Shaheen Gold",
+      "date": "2026-03-31T20:40:32+00:00",
+      "post_order": 44,
+      "image": "images/lattafa-shaheen-gold.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/25",
+        "ru": "https://t.me/rigaperfumeclubru/44",
+        "lv": "https://t.me/rigaperfumeclublv/25"
+      },
+      "accords": [
+        "sweet",
+        "fruity",
+        "fresh",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Pineapple",
+          "Grapefruit"
+        ],
+        "heart": [
+          "Fig",
+          "Lavender"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka Bean",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Pineapple",
+        "Grapefruit",
+        "Fig",
+        "Lavender",
+        "Vanilla",
+        "Tonka Bean",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-shaheen-gold.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 566
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 98
+        },
+        {
+          "key": "vanilla",
+          "pct": 82
+        },
+        {
+          "key": "citrus",
+          "pct": 67
+        },
+        {
+          "key": "lavender",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "lattafa-ansaam-gold",
+      "brand": "Lattafa",
+      "name": "Ansaam Gold",
+      "date": "2026-03-31T20:40:02+00:00",
+      "post_order": 43,
+      "image": "images/lattafa-ansaam-gold.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums de Marly Oriana",
+        "ru": "Parfums de Marly Oriana",
+        "lv": "Parfums de Marly Oriana"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/24",
+        "ru": "https://t.me/rigaperfumeclubru/43",
+        "lv": "https://t.me/rigaperfumeclublv/24"
+      },
+      "accords": [
+        "sweet",
+        "fruity",
+        "fresh",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Mandarin",
+          "Pear"
+        ],
+        "heart": [
+          "Sweet Notes",
+          "Jasmine",
+          "Rose"
+        ],
+        "base": [
+          "Vanilla",
+          "Raspberry",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Mandarin",
+        "Pear",
+        "Sweet Notes",
+        "Jasmine",
+        "Rose",
+        "Vanilla",
+        "Raspberry",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-ansaam-gold.webp",
+      "fragrantica_rating": {
+        "score": 4.0,
+        "votes": 1729
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 74
+        },
+        {
+          "key": "citrus",
+          "pct": 66
+        },
+        {
+          "key": "musky",
+          "pct": 61
+        },
+        {
+          "key": "vanilla",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "id": "lattafa-tharwah-silver",
+      "brand": "Lattafa",
+      "name": "Tharwah Silver",
+      "date": "2026-03-31T20:39:41+00:00",
+      "post_order": 42,
+      "image": "images/lattafa-tharwah-silver.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Ralph Lauren Ralph's Club Parfum",
+        "ru": "Ralph Lauren Ralph's Club Parfum",
+        "lv": "Ralph Lauren Ralph's Club Parfum"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/23",
+        "ru": "https://t.me/rigaperfumeclubru/42",
+        "lv": "https://t.me/rigaperfumeclublv/23"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mint",
+          "Bergamot"
+        ],
+        "heart": [
+          "Clary Sage",
+          "Lavender"
+        ],
+        "base": [
+          "Cedar",
+          "Vetiver",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Mint",
+        "Bergamot",
+        "Clary Sage",
+        "Lavender",
+        "Cedar",
+        "Vetiver",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-tharwah-silver.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 279
+      },
+      "main_accords": [
+        {
+          "key": "aromatic",
+          "pct": 100
+        },
+        {
+          "key": "green",
+          "pct": 68
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 67
+        },
+        {
+          "key": "woody",
+          "pct": 63
+        },
+        {
+          "key": "lavender",
+          "pct": 61
+        }
+      ]
+    },
+    {
+      "id": "lattafa-tharwah-gold",
+      "brand": "Lattafa",
+      "name": "Tharwah Gold",
+      "date": "2026-03-31T20:39:20+00:00",
+      "post_order": 41,
+      "image": "images/lattafa-tharwah-gold.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Yves Saint Laurent Libre Intense",
+        "ru": "Yves Saint Laurent Libre Intense",
+        "lv": "Yves Saint Laurent Libre Intense"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/22",
+        "ru": "https://t.me/rigaperfumeclubru/41",
+        "lv": "https://t.me/rigaperfumeclublv/22"
+      },
+      "accords": [
+        "floral",
+        "fresh",
+        "sweet",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Lavender",
+          "Bergamot"
+        ],
+        "heart": [
+          "Orange Blossom",
+          "Egyptian Jasmine"
+        ],
+        "base": [
+          "Vanilla",
+          "Amber",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Lavender",
+        "Bergamot",
+        "Orange Blossom",
+        "Egyptian Jasmine",
+        "Vanilla",
+        "Amber",
+        "Vetiver"
+      ],
+      "bottle_image": "bottles/lattafa-tharwah-gold.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 911
+      },
+      "main_accords": [
+        {
+          "key": "white_floral",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 74
+        },
+        {
+          "key": "vanilla",
+          "pct": 70
+        },
+        {
+          "key": "lavender",
+          "pct": 67
+        },
+        {
+          "key": "amber",
+          "pct": 67
+        }
+      ]
+    },
+    {
+      "id": "lattafa-al-qiam-silver",
+      "brand": "Lattafa",
+      "name": "Al Qiam Silver",
+      "date": "2026-03-31T20:38:53+00:00",
+      "post_order": 40,
+      "image": "images/lattafa-al-qiam-silver.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Bvlgari Tygar",
+        "ru": "Bvlgari Tygar",
+        "lv": "Bvlgari Tygar"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/21",
+        "ru": "https://t.me/rigaperfumeclubru/40",
+        "lv": "https://t.me/rigaperfumeclublv/21"
+      },
+      "accords": [
+        "fresh",
+        "floral",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Grapefruit",
+          "Ginger"
+        ],
+        "heart": [
+          "Ambroxan",
+          "Sandalwood"
+        ],
+        "base": [
+          "Vetiver",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Grapefruit",
+        "Ginger",
+        "Ambroxan",
+        "Sandalwood",
+        "Vetiver",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-al-qiam-silver.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 669
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "musky",
+          "pct": 87
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 84
+        },
+        {
+          "key": "amber",
+          "pct": 77
+        },
+        {
+          "key": "woody",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "lattafa-ishq-al-shuyukh-gold",
+      "brand": "Lattafa",
+      "name": "Ishq Al Shuyukh Gold",
+      "date": "2026-03-31T20:38:21+00:00",
+      "post_order": 39,
+      "image": "images/lattafa-ishq-al-shuyukh-gold.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "combination of Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat",
+        "ru": "комбинация Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat",
+        "lv": "kombinācija Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk + Yves Saint Laurent Babycat"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/20",
+        "ru": "https://t.me/rigaperfumeclubru/39",
+        "lv": "https://t.me/rigaperfumeclublv/20"
+      },
+      "accords": [
+        "smoky",
+        "sweet",
+        "floral",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Caramel",
+          "Saffron"
+        ],
+        "heart": [
+          "Suede",
+          "Leather",
+          "Tonka Bean"
+        ],
+        "base": [
+          "Vanilla",
+          "Amber",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Caramel",
+        "Saffron",
+        "Suede",
+        "Leather",
+        "Tonka Bean",
+        "Vanilla",
+        "Amber",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-ishq-al-shuyukh-gold.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 1464
+      },
+      "main_accords": [
+        {
+          "key": "leather",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 82
+        },
+        {
+          "key": "musky",
+          "pct": 67
+        },
+        {
+          "key": "powdery",
+          "pct": 66
+        },
+        {
+          "key": "amber",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "lattafa-ishq-al-shuyukh-silver",
+      "brand": "Lattafa",
+      "name": "Ishq Al Shuyukh Silver",
+      "date": "2026-03-31T20:37:55+00:00",
+      "post_order": 38,
+      "image": "images/lattafa-ishq-al-shuyukh-silver.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Rabanne 1 Million Lucky",
+        "ru": "Rabanne 1 Million Lucky",
+        "lv": "Rabanne 1 Million Lucky"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/19",
+        "ru": "https://t.me/rigaperfumeclubru/38",
+        "lv": "https://t.me/rigaperfumeclublv/19"
+      },
+      "accords": [
+        "sweet",
+        "fresh",
+        "fruity",
+        "woody",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Lemon",
+          "Bergamot"
+        ],
+        "heart": [
+          "Pineapple",
+          "Black Pepper"
+        ],
+        "base": [
+          "Amberwood",
+          "Vanilla",
+          "Cedar",
+          "Patchouli"
+        ]
+      },
+      "notes": [
+        "Lemon",
+        "Bergamot",
+        "Pineapple",
+        "Black Pepper",
+        "Amberwood",
+        "Vanilla",
+        "Cedar",
+        "Patchouli"
+      ],
+      "bottle_image": "bottles/lattafa-ishq-al-shuyukh-silver.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 912
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 99
+        },
+        {
+          "key": "fruity",
+          "pct": 97
+        },
+        {
+          "key": "woody",
+          "pct": 90
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 88
+        }
+      ]
+    },
+    {
+      "id": "lattafa-nebras",
+      "brand": "Lattafa",
+      "name": "Nebras",
+      "date": "2026-03-31T20:37:33+00:00",
+      "post_order": 37,
+      "image": "images/lattafa-nebras.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Billie Eilish Eilish",
+        "ru": "Billie Eilish Eilish",
+        "lv": "Billie Eilish Eilish"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/18",
+        "ru": "https://t.me/rigaperfumeclubru/37",
+        "lv": "https://t.me/rigaperfumeclublv/18"
+      },
+      "accords": [
+        "sweet",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Red Berries",
+          "Mandarin"
+        ],
+        "heart": [
+          "Vanilla",
+          "Cacao",
+          "Rose"
+        ],
+        "base": [
+          "Sugar",
+          "Tonka Bean",
+          "Amber",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Red Berries",
+        "Mandarin",
+        "Vanilla",
+        "Cacao",
+        "Rose",
+        "Sugar",
+        "Tonka Bean",
+        "Amber",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-nebras.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 5348
+      },
+      "main_accords": [
+        {
+          "key": "vanilla",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 96
+        },
+        {
+          "key": "cacao",
+          "pct": 69
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 61
+        },
+        {
+          "key": "amber",
+          "pct": 61
+        }
+      ]
+    },
+    {
+      "id": "swiss-arabian-zahra",
+      "brand": "Swiss Arabian",
+      "name": "Zahra",
+      "date": "2026-03-31T20:36:40+00:00",
+      "post_order": 31,
+      "image": "images/swiss-arabian-zahra.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "perfume oil",
+        "ru": "парфюмерное масло",
+        "lv": "smaržu eļļa"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/16",
+        "ru": "https://t.me/rigaperfumeclubru/31",
+        "lv": "https://t.me/rigaperfumeclublv/16"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "floral"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Marigold",
+          "Fruity Notes",
+          "Green Notes"
+        ],
+        "heart": [
+          "Rose",
+          "Jasmine",
+          "Mimosa",
+          "Saffron"
+        ],
+        "base": [
+          "Sandalwood",
+          "Vanilla",
+          "Musk",
+          "Vetiver"
+        ]
+      },
+      "notes": [
+        "Marigold",
+        "Fruity Notes",
+        "Green Notes",
+        "Rose",
+        "Jasmine",
+        "Mimosa",
+        "Saffron",
+        "Sandalwood",
+        "Vanilla",
+        "Musk",
+        "Vetiver"
+      ],
+      "bottle_image": "bottles/swiss-arabian-zahra.webp",
+      "fragrantica_rating": {
+        "score": 3.9,
+        "votes": 364
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 91
+        },
+        {
+          "key": "powdery",
+          "pct": 71
+        },
+        {
+          "key": "floral",
+          "pct": 61
+        },
+        {
+          "key": "yellow_floral",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "id": "lattafa-vintage-radio",
+      "brand": "Lattafa",
+      "name": "Vintage Radio",
+      "date": "2026-03-31T20:34:36+00:00",
+      "post_order": 19,
+      "image": "images/lattafa-vintage-radio.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Initio Parfums Prives Paragon",
+        "ru": "Initio Parfums Prives Paragon",
+        "lv": "Initio Parfums Prives Paragon"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/15",
+        "ru": "https://t.me/rigaperfumeclubru/19",
+        "lv": "https://t.me/rigaperfumeclublv/15"
+      },
+      "accords": [
+        "woody",
+        "fruity",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Lavender",
+          "Sage",
+          "Bergamot"
+        ],
+        "heart": [
+          "Plum",
+          "Palo Santo",
+          "Black Pepper"
+        ],
+        "base": [
+          "Sandalwood",
+          "Oud",
+          "Amberwood"
+        ]
+      },
+      "notes": [
+        "Lavender",
+        "Sage",
+        "Bergamot",
+        "Plum",
+        "Palo Santo",
+        "Black Pepper",
+        "Sandalwood",
+        "Oud",
+        "Amberwood"
+      ],
+      "bottle_image": "bottles/lattafa-vintage-radio.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 3426
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 90
+        },
+        {
+          "key": "aromatic",
+          "pct": 88
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 72
+        },
+        {
+          "key": "citrus",
+          "pct": 70
+        }
+      ]
+    },
+    {
+      "id": "lattafa-teriaq-intense",
+      "brand": "Lattafa",
+      "name": "Teriaq Intense",
+      "date": "2026-03-31T20:34:09+00:00",
+      "post_order": 17,
+      "image": "images/lattafa-teriaq-intense.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/14",
+        "ru": "https://t.me/rigaperfumeclubru/17",
+        "lv": "https://t.me/rigaperfumeclublv/14"
+      },
+      "accords": [
+        "spicy",
+        "fruity",
+        "fresh"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Saffron",
+          "Bergamot"
+        ],
+        "heart": [
+          "Plum Liquor",
+          "Cinnamon"
+        ],
+        "base": [
+          "Amber",
+          "Tonka Bean",
+          "Benzoin"
+        ]
+      },
+      "notes": [
+        "Saffron",
+        "Bergamot",
+        "Plum Liquor",
+        "Cinnamon",
+        "Amber",
+        "Tonka Bean",
+        "Benzoin"
+      ],
+      "bottle_image": "bottles/lattafa-teriaq-intense.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 3478
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 99
+        },
+        {
+          "key": "fruity",
+          "pct": 77
+        },
+        {
+          "key": "cinnamon",
+          "pct": 73
+        },
+        {
+          "key": "aromatic",
+          "pct": 72
+        }
+      ]
+    },
+    {
+      "id": "lattafa-eternal-oud",
+      "brand": "Lattafa",
+      "name": "Eternal Oud",
+      "date": "2026-03-31T20:33:43+00:00",
+      "post_order": 16,
+      "image": "images/lattafa-eternal-oud.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Maison Francis Kurkdjian Grand Soir",
+        "ru": "Maison Francis Kurkdjian Grand Soir",
+        "lv": "Maison Francis Kurkdjian Grand Soir"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/13",
+        "ru": "https://t.me/rigaperfumeclubru/16",
+        "lv": "https://t.me/rigaperfumeclublv/13"
+      },
+      "accords": [
+        "spicy",
+        "sweet",
+        "floral",
+        "fruity"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Plum",
+          "Grapefruit"
+        ],
+        "heart": [
+          "Heliotrope",
+          "Orchid"
+        ],
+        "base": [
+          "Amber",
+          "Benzoin",
+          "Vanilla",
+          "Tonka Bean",
+          "Oud",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Plum",
+        "Grapefruit",
+        "Heliotrope",
+        "Orchid",
+        "Amber",
+        "Benzoin",
+        "Vanilla",
+        "Tonka Bean",
+        "Oud",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/lattafa-eternal-oud.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 2887
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "vanilla",
+          "pct": 76
+        },
+        {
+          "key": "sweet",
+          "pct": 57
+        },
+        {
+          "key": "powdery",
+          "pct": 54
+        },
+        {
+          "key": "fruity",
+          "pct": 53
+        }
+      ]
+    },
+    {
+      "id": "lattafa-atlas",
+      "brand": "Lattafa",
+      "name": "Atlas",
+      "date": "2026-03-31T20:33:14+00:00",
+      "post_order": 15,
+      "image": "images/lattafa-atlas.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Orto Parisi Megamare",
+        "ru": "Orto Parisi Megamare",
+        "lv": "Orto Parisi Megamare"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/12",
+        "ru": "https://t.me/rigaperfumeclubru/15",
+        "lv": "https://t.me/rigaperfumeclublv/12"
+      },
+      "accords": [
+        "fresh",
+        "spicy",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Salt",
+          "Sea Notes",
+          "Lemon"
+        ],
+        "heart": [
+          "Davana",
+          "Iris"
+        ],
+        "base": [
+          "Ambergris",
+          "Oakmoss",
+          "Sandalwood"
+        ]
+      },
+      "notes": [
+        "Salt",
+        "Sea Notes",
+        "Lemon",
+        "Davana",
+        "Iris",
+        "Ambergris",
+        "Oakmoss",
+        "Sandalwood"
+      ],
+      "bottle_image": "bottles/lattafa-atlas.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 2024
+      },
+      "main_accords": [
+        {
+          "key": "marine",
+          "pct": 100
+        },
+        {
+          "key": "salty",
+          "pct": 93
+        },
+        {
+          "key": "aromatic",
+          "pct": 77
+        },
+        {
+          "key": "amber",
+          "pct": 71
+        },
+        {
+          "key": "mossy",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "id": "lattafa-art-of-universe",
+      "brand": "Lattafa",
+      "name": "Art Of Universe",
+      "date": "2026-03-31T20:32:50+00:00",
+      "post_order": 14,
+      "image": "images/lattafa-art-of-universe.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Ex Nihilo Blue Talisman",
+        "ru": "Ex Nihilo Blue Talisman",
+        "lv": "Ex Nihilo Blue Talisman"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/11",
+        "ru": "https://t.me/rigaperfumeclubru/14",
+        "lv": "https://t.me/rigaperfumeclublv/11"
+      },
+      "accords": [
+        "fresh",
+        "fruity",
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Mandarin",
+          "Bergamot",
+          "Mint",
+          "Ginger"
+        ],
+        "heart": [
+          "Pear",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Musk",
+          "Amber",
+          "Cedar"
+        ]
+      },
+      "notes": [
+        "Mandarin",
+        "Bergamot",
+        "Mint",
+        "Ginger",
+        "Pear",
+        "Orange Blossom",
+        "Musk",
+        "Amber",
+        "Cedar"
+      ],
+      "bottle_image": "bottles/lattafa-art-of-universe.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 1603
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 76
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 75
+        },
+        {
+          "key": "sweet",
+          "pct": 69
+        },
+        {
+          "key": "green",
+          "pct": 65
+        }
+      ]
+    },
+    {
+      "id": "lattafa-bade-e-al-oud-honor-and-glory",
+      "brand": "Lattafa",
+      "name": "Bade'e Al Oud Honor & Glory",
+      "date": "2026-03-29T19:25:31+00:00",
+      "post_order": 13,
+      "image": "images/lattafa-bade-e-al-oud-honor-and-glory.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "",
+        "ru": "",
+        "lv": ""
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/10",
+        "ru": "https://t.me/rigaperfumeclubru/13",
+        "lv": "https://t.me/rigaperfumeclublv/10"
+      },
+      "accords": [
+        "sweet",
+        "spicy",
+        "fruity",
+        "woody"
+      ],
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Pineapple",
+          "Crème Brûlée"
+        ],
+        "heart": [
+          "Cinnamon",
+          "Benzoin",
+          "Turmeric",
+          "Black Pepper"
+        ],
+        "base": [
+          "Vanilla",
+          "Cashmeran",
+          "Sandalwood",
+          "Moss"
+        ]
+      },
+      "notes": [
+        "Pineapple",
+        "Crème Brûlée",
+        "Cinnamon",
+        "Benzoin",
+        "Turmeric",
+        "Black Pepper",
+        "Vanilla",
+        "Cashmeran",
+        "Sandalwood",
+        "Moss"
+      ],
+      "bottle_image": "bottles/lattafa-bade-e-al-oud-honor-and-glory.webp",
+      "fragrantica_rating": {
+        "score": 4.2,
+        "votes": 6824
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 79
+        },
+        {
+          "key": "fruity",
+          "pct": 71
+        },
+        {
+          "key": "vanilla",
+          "pct": 68
+        },
+        {
+          "key": "woody",
+          "pct": 61
+        }
+      ]
+    },
+    {
+      "id": "lattafa-asad",
+      "brand": "Lattafa",
+      "name": "Asad",
+      "date": "2026-03-29T16:49:16+00:00",
+      "post_order": 12,
+      "image": "images/lattafa-asad.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Dior Sauvage Elixir",
+        "ru": "Dior Sauvage Elixir",
+        "lv": "Dior Sauvage Elixir"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/9",
+        "ru": "https://t.me/rigaperfumeclubru/12",
+        "lv": "https://t.me/rigaperfumeclublv/9"
+      },
+      "accords": [
+        "spicy",
+        "woody",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Black Pepper",
+          "Tobacco",
+          "Pineapple"
+        ],
+        "heart": [
+          "Patchouli",
+          "Coffee",
+          "Iris"
+        ],
+        "base": [
+          "Vanilla",
+          "Amber",
+          "Dry Woods",
+          "Benzoin",
+          "Labdanum"
+        ]
+      },
+      "notes": [
+        "Black Pepper",
+        "Tobacco",
+        "Pineapple",
+        "Patchouli",
+        "Coffee",
+        "Iris",
+        "Vanilla",
+        "Amber",
+        "Dry Woods",
+        "Benzoin",
+        "Labdanum"
+      ],
+      "bottle_image": "bottles/lattafa-asad.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 12484
+      },
+      "main_accords": [
+        {
+          "key": "amber",
+          "pct": 100
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 92
+        },
+        {
+          "key": "woody",
+          "pct": 88
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 86
+        },
+        {
+          "key": "vanilla",
+          "pct": 85
+        }
+      ]
+    },
+    {
+      "id": "armaf-club-de-nuit-intense-men-edt",
+      "brand": "Armaf",
+      "name": "Club de Nuit Intense Men EDT",
+      "date": "2026-03-29T16:48:26+00:00",
+      "post_order": 11,
+      "image": "images/armaf-club-de-nuit-intense-men-edt.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Creed Aventus",
+        "ru": "Creed Aventus",
+        "lv": "Creed Aventus"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/8",
+        "ru": "https://t.me/rigaperfumeclubru/11",
+        "lv": "https://t.me/rigaperfumeclublv/8"
+      },
+      "accords": [
+        "fresh",
+        "fruity",
+        "smoky",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Lemon",
+          "Pineapple",
+          "Bergamot",
+          "Black Currant",
+          "Apple"
+        ],
+        "heart": [
+          "Birch",
+          "Jasmine",
+          "Rose"
+        ],
+        "base": [
+          "Musk",
+          "Ambergris",
+          "Patchouli",
+          "Vanilla"
+        ]
+      },
+      "notes": [
+        "Lemon",
+        "Pineapple",
+        "Bergamot",
+        "Black Currant",
+        "Apple",
+        "Birch",
+        "Jasmine",
+        "Rose",
+        "Musk",
+        "Ambergris",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "bottle_image": "bottles/armaf-club-de-nuit-intense-men-edt.webp",
+      "fragrantica_rating": {
+        "score": 4.1,
+        "votes": 25884
+      },
+      "main_accords": [
+        {
+          "key": "citrus",
+          "pct": 100
+        },
+        {
+          "key": "fruity",
+          "pct": 76
+        },
+        {
+          "key": "leather",
+          "pct": 68
+        },
+        {
+          "key": "smoky",
+          "pct": 62
+        },
+        {
+          "key": "woody",
+          "pct": 62
+        }
+      ]
+    },
+    {
+      "id": "rasasi-hawas-tropical",
+      "brand": "Rasasi",
+      "name": "Hawas Tropical",
+      "date": "2026-03-29T16:45:41+00:00",
+      "post_order": 10,
+      "image": "images/rasasi-hawas-tropical.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Jean Paul Gaultier Le Beau Paradise Garden",
+        "ru": "Jean Paul Gaultier Le Beau Paradise Garden",
+        "lv": "Jean Paul Gaultier Le Beau Paradise Garden"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/7",
+        "ru": "https://t.me/rigaperfumeclubru/10",
+        "lv": "https://t.me/rigaperfumeclublv/7"
+      },
+      "accords": [
+        "sweet",
+        "fresh",
+        "fruity",
+        "woody"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "time_of_day": "day",
+      "pyramid": {
+        "top": [
+          "Coconut Water",
+          "Fig Leaf",
+          "Ginger"
+        ],
+        "heart": [
+          "Coconut",
+          "Fig",
+          "Mint"
+        ],
+        "base": [
+          "Sandalwood",
+          "Tonka Bean",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Coconut Water",
+        "Fig Leaf",
+        "Ginger",
+        "Coconut",
+        "Fig",
+        "Mint",
+        "Sandalwood",
+        "Tonka Bean",
+        "Musk"
+      ],
+      "bottle_image": "bottles/rasasi-hawas-tropical.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 920
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "green",
+          "pct": 97
+        },
+        {
+          "key": "coconut",
+          "pct": 96
+        },
+        {
+          "key": "woody",
+          "pct": 88
+        },
+        {
+          "key": "vanilla",
+          "pct": 76
+        }
+      ]
+    },
+    {
+      "id": "rasasi-hawas-black",
+      "brand": "Rasasi",
+      "name": "Hawas Black",
+      "date": "2026-03-29T16:44:45+00:00",
+      "post_order": 9,
+      "image": "images/rasasi-hawas-black.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Nishane Hacivat",
+        "ru": "Nishane Hacivat",
+        "lv": "Nishane Hacivat"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/6",
+        "ru": "https://t.me/rigaperfumeclubru/9",
+        "lv": "https://t.me/rigaperfumeclublv/6"
+      },
+      "accords": [
+        "woody",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Bergamot",
+          "Pineapple",
+          "Grapefruit"
+        ],
+        "heart": [
+          "Patchouli",
+          "Cedar",
+          "Jasmine"
+        ],
+        "base": [
+          "Oakmoss",
+          "Woody Notes",
+          "Amber"
+        ]
+      },
+      "notes": [
+        "Bergamot",
+        "Pineapple",
+        "Grapefruit",
+        "Patchouli",
+        "Cedar",
+        "Jasmine",
+        "Oakmoss",
+        "Woody Notes",
+        "Amber"
+      ],
+      "bottle_image": "bottles/rasasi-hawas-black.webp",
+      "fragrantica_rating": {
+        "score": 4.3,
+        "votes": 2461
+      },
+      "main_accords": [
+        {
+          "key": "woody",
+          "pct": 100
+        },
+        {
+          "key": "citrus",
+          "pct": 87
+        },
+        {
+          "key": "mossy",
+          "pct": 75
+        },
+        {
+          "key": "earthy",
+          "pct": 71
+        },
+        {
+          "key": "fresh_spicy",
+          "pct": 60
+        }
+      ]
+    },
+    {
+      "id": "french-avenue-liquid-brun",
+      "brand": "French Avenue",
+      "name": "Liquid Brun",
+      "date": "2026-03-29T16:43:32+00:00",
+      "post_order": 8,
+      "image": "images/french-avenue-liquid-brun.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Parfums de Marly Althaïr",
+        "ru": "Parfums de Marly Althaïr",
+        "lv": "Parfums de Marly Althaïr"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/5",
+        "ru": "https://t.me/rigaperfumeclubru/8",
+        "lv": "https://t.me/rigaperfumeclublv/5"
+      },
+      "accords": [
+        "sweet",
+        "spicy",
+        "floral"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cinnamon",
+          "Orange Blossom",
+          "Cardamom",
+          "Bergamot"
+        ],
+        "heart": [
+          "Bourbon Vanilla",
+          "Elemi"
+        ],
+        "base": [
+          "Praline",
+          "Ambroxan",
+          "Guaiac Wood",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Cinnamon",
+        "Orange Blossom",
+        "Cardamom",
+        "Bergamot",
+        "Bourbon Vanilla",
+        "Elemi",
+        "Praline",
+        "Ambroxan",
+        "Guaiac Wood",
+        "Musk"
+      ],
+      "bottle_image": "bottles/french-avenue-liquid-brun.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 10144
+      },
+      "main_accords": [
+        {
+          "key": "sweet",
+          "pct": 100
+        },
+        {
+          "key": "warm_spicy",
+          "pct": 99
+        },
+        {
+          "key": "vanilla",
+          "pct": 97
+        },
+        {
+          "key": "cinnamon",
+          "pct": 82
+        },
+        {
+          "key": "white_floral",
+          "pct": 69
+        }
+      ]
+    },
+    {
+      "id": "lattafa-khamrah-qahwa",
+      "brand": "Lattafa",
+      "name": "Khamrah Qahwa",
+      "date": "2026-03-29T16:41:58+00:00",
+      "post_order": 7,
+      "image": "images/lattafa-khamrah-qahwa.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Angels' Share By Kilian + coffee",
+        "ru": "Angels' Share By Kilian + кофе",
+        "lv": "Angels' Share By Kilian + kafija"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/4",
+        "ru": "https://t.me/rigaperfumeclubru/7",
+        "lv": "https://t.me/rigaperfumeclublv/4"
+      },
+      "accords": [
+        "spicy",
+        "sweet"
+      ],
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "night",
+      "pyramid": {
+        "top": [
+          "Cinnamon",
+          "Cardamom",
+          "Ginger"
+        ],
+        "heart": [
+          "Praline",
+          "Candied Fruits",
+          "White Flowers"
+        ],
+        "base": [
+          "Vanilla",
+          "Coffee",
+          "Tonka Bean",
+          "Benzoin",
+          "Musk"
+        ]
+      },
+      "notes": [
+        "Cinnamon",
+        "Cardamom",
+        "Ginger",
+        "Praline",
+        "Candied Fruits",
+        "White Flowers",
+        "Vanilla",
+        "Coffee",
+        "Tonka Bean",
+        "Benzoin",
+        "Musk"
+      ],
+      "bottle_image": "bottles/lattafa-khamrah-qahwa.webp",
+      "fragrantica_rating": {
+        "score": 4.4,
+        "votes": 12978
+      },
+      "main_accords": [
+        {
+          "key": "warm_spicy",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 90
+        },
+        {
+          "key": "vanilla",
+          "pct": 84
+        },
+        {
+          "key": "cinnamon",
+          "pct": 69
+        },
+        {
+          "key": "coffee",
+          "pct": 66
+        }
+      ]
+    },
+    {
+      "id": "afnan-supremacy-collectors-edition",
+      "brand": "Afnan",
+      "name": "Supremacy Collectors Edition",
+      "date": "2026-03-29T16:40:49+00:00",
+      "post_order": 6,
+      "image": "images/afnan-supremacy-collectors-edition.jpg",
+      "prices": {
+        "2ml": 1.0,
+        "5ml": 2.0
+      },
+      "is_custom_price": false,
+      "inspired_by": {
+        "en": "Creed Absolu Aventus",
+        "ru": "Creed Absolu Aventus",
+        "lv": "Creed Absolu Aventus"
+      },
+      "telegram_urls": {
+        "en": "https://t.me/rigaperfumeclubeng/3",
+        "ru": "https://t.me/rigaperfumeclubru/6",
+        "lv": "https://t.me/rigaperfumeclublv/3"
+      },
+      "accords": [
+        "fruity",
+        "sweet",
+        "floral",
+        "fresh",
+        "spicy"
+      ],
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "time_of_day": "both",
+      "pyramid": {
+        "top": [
+          "Pineapple",
+          "Bergamot",
+          "Apple",
+          "White Flowers"
+        ],
+        "heart": [
+          "Orange Blossom",
+          "Birch",
+          "Amber"
+        ],
+        "base": [
+          "Oakmoss",
+          "Musk",
+          "Ambergris"
+        ]
+      },
+      "notes": [
+        "Pineapple",
+        "Bergamot",
+        "Apple",
+        "White Flowers",
+        "Orange Blossom",
+        "Birch",
+        "Amber",
+        "Oakmoss",
+        "Musk",
+        "Ambergris"
+      ],
+      "bottle_image": "bottles/afnan-supremacy-collectors-edition.webp",
+      "fragrantica_rating": {
+        "score": 4.5,
+        "votes": 5707
+      },
+      "main_accords": [
+        {
+          "key": "fruity",
+          "pct": 100
+        },
+        {
+          "key": "sweet",
+          "pct": 92
+        },
+        {
+          "key": "white_floral",
+          "pct": 89
+        },
+        {
+          "key": "citrus",
+          "pct": 86
+        },
+        {
+          "key": "amber",
+          "pct": 77
+        }
+      ]
+    }
+  ]
+}

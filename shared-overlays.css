@@ -1,0 +1,679 @@
+/* Native editorial fragrance profile modal + Cart drawer (zero box-shadows, strict 4px grid) */
+.ov-backdrop,
+.ov-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(18, 16, 14, 0.44);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.ov-drawer-backdrop {
+  justify-content: flex-end;
+  padding: 0;
+}
+
+.ov-backdrop[hidden],
+.ov-drawer-backdrop[hidden],
+.ov-drawer-foot[hidden],
+.ov-toast[hidden],
+.ov-fallback-box[hidden],
+.ov-undo-bar[hidden],
+.ov-parcel-note[hidden] {
+  display: none !important;
+}
+
+.ov-photo-dialog {
+  position: relative;
+  width: min(860px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+}
+
+.ov-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--ink-2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), color 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ov-close:hover {
+  background: var(--raised);
+  color: var(--ink);
+}
+
+.ov-photo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+
+.ov-photo-media {
+  background: #ffffff;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid var(--border);
+}
+
+.ov-photo-media img {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  display: block;
+}
+
+.ov-photo-info {
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ov-header-block { padding-right: 40px; }
+
+.ov-photo-brand {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+.ov-photo-title {
+  margin: 4px 0 0;
+  font-family: "Lora", Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.ov-photo-inspired-text {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.ov-photo-inspired {
+  margin: 6px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 14px;
+  color: var(--accent);
+  text-align: left;
+}
+
+.ov-photo-inspired:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ov-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ov-block[hidden],
+.ov-wear-row[hidden] {
+  display: none !important;
+}
+
+.ov-block-label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+/* Native olfactory pyramid table */
+.ov-pyramid {
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.ov-pyr-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: baseline;
+}
+
+.ov-pyr-row dt { font-size: 12px; color: var(--ink-3); }
+
+.ov-pyr-row dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.ov-note-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.ov-note-btn:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ov-note-sep { color: var(--border-strong); font-size: 12px; }
+
+/* Real Fragrantica accord bars */
+.ov-accords {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ov-acc-row {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.ov-acc-name {
+  font-size: 13px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ov-acc-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--raised);
+  overflow: hidden;
+}
+
+.ov-acc-fill {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: #b9aea0;
+}
+
+.ov-acc-fill.lead { background: var(--accent); }
+
+/* Wear profile + Fragrantica rating */
+.ov-wear-row {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 0.85fr;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.ov-wear-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ov-wear-val { font-size: 13px; color: var(--ink); }
+.ov-nowrap { white-space: nowrap; }
+
+.ov-photo-actions {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.ov-decant-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ov-decant-btn:hover {
+  background: var(--raised);
+  border-color: var(--ink);
+}
+
+.ov-modal-stepper {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
+  align-items: center;
+  height: 44px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.ov-modal-stepper button {
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.ov-modal-stepper span {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.ov-modal-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ov-tg-link,
+.ov-share-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 12px;
+  color: var(--ink-3);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ov-tg-link:hover,
+.ov-share-btn:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Cart Drawer */
+.ov-drawer {
+  width: min(420px, 100%);
+  height: 100%;
+  background: var(--card);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.ov-drawer-head {
+  position: relative;
+  padding: 20px 60px 16px 24px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ov-drawer-howto {
+  font-size: 12px;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ov-drawer-howto:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ov-drawer-title { margin: 0; font-size: 20px; font-weight: 500; color: var(--ink); }
+.ov-drawer-sub { margin: 4px 0 0; font-size: 12px; color: var(--ink-3); }
+
+.ov-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ov-empty {
+  margin: 16px 0 8px;
+  text-align: left;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.ov-empty-picks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ov-quick-add {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ov-quick-add:hover {
+  background: var(--raised);
+  border-color: var(--ink);
+}
+
+.ov-undo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--raised);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.ov-undo-bar button {
+  padding: 4px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--card);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.ov-line {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.ov-line-img {
+  width: 44px;
+  height: 44px;
+  padding: 4px;
+  border-radius: 6px;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.ov-line-name { margin: 0; font-size: 13px; font-weight: 500; color: var(--ink); line-height: 1.25; }
+.ov-line-meta { margin: 2px 0 0; font-size: 12px; color: var(--ink-2); }
+
+.ov-qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--card);
+  padding: 2px;
+}
+
+.ov-acc-text-only {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.ov-qty button {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.ov-qty button:hover { background: var(--raised); }
+.ov-qty span { min-width: 18px; text-align: center; font-size: 12px; }
+
+.ov-drawer-foot {
+  padding: 16px 24px 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ov-label { display: block; font-size: 12px; color: var(--ink-3); margin-bottom: 6px; }
+
+.ov-seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  background: var(--raised);
+  padding: 4px;
+  border-radius: 8px;
+}
+
+.ov-seg-btn {
+  height: 36px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ov-seg-btn.active {
+  background: var(--card);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.ov-parcel-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+
+.ov-parcel-tip {
+  margin: -4px 0 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+
+.ov-parcel-tip[hidden] {
+  display: none !important;
+}
+
+.ov-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.ov-total-row strong { font-size: 18px; font-weight: 500; color: var(--ink); }
+
+.ov-avail-note {
+  margin: -6px 0 0;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.ov-fallback-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+}
+
+.ov-fallback-msg {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.ov-fallback-msg.ok { color: #15803d; }
+
+.ov-order-textarea {
+  width: 100%;
+  min-height: 84px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.4;
+  resize: none;
+}
+
+.ov-tg-direct-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.ov-primary {
+  height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ov-primary:hover { opacity: 0.92; }
+
+.ov-foot-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.ov-secondary {
+  height: 40px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ov-ghost {
+  height: 40px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+.ov-ghost:hover { color: var(--ink); }
+
+.ov-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 80;
+  background: var(--ink);
+  color: var(--card);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  .ov-backdrop {
+    padding: 8px;
+  }
+  .ov-photo-dialog {
+    max-height: 92dvh;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .ov-photo-grid { grid-template-columns: 1fr; }
+  .ov-photo-media {
+    padding: 14px 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .ov-photo-media img { max-height: 162px; }
+  .ov-photo-info { padding: 16px 16px 0; gap: 14px; }
+  .ov-photo-title { font-size: 24px; }
+  .ov-photo-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    margin: 0 -16px;
+    padding: 12px 16px 14px;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+  }
+  .ov-pyr-row { grid-template-columns: 72px minmax(0, 1fr); }
+  .ov-acc-row { grid-template-columns: 118px minmax(0, 1fr); }
+  .ov-wear-row { grid-template-columns: 1fr 1fr; }
+}

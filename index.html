@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riga Perfume Club</title>
+  <meta name="description" content="Riga Perfume Club — Arab, designer and niche fragrance decants in Riga (2 ml and 5 ml) with pickup or Omniva / DPD delivery." />
+  <meta property="og:title" content="Riga Perfume Club" />
+  <meta property="og:description" content="Arab, designer and niche fragrance decants — 2 ml &amp; 5 ml · EN / LV / RU." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rigaperfumeclub.github.io/" />
+  <meta property="og:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="shared-overlays.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="wordmark" id="brandHome">Riga Perfume Club</a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <button type="button" class="nav-tab active" data-section="catalog" id="navCatalogBtn" aria-current="page">Catalog</button>
+        <button type="button" class="nav-tab" data-section="bundles" id="navBundlesBtn">
+          <span id="navBundlesLabel">Bundles</span>
+          <span class="soon-tag" id="navBundlesSoon">soon</span>
+        </button>
+        <a href="#howToOrder" class="nav-how-link" id="navHowToLink">How to order</a>
+      </nav>
+
+      <div class="topbar-right">
+        <a href="https://t.me/rigaperfumeclubeng" class="channel-link mono" id="channelLink" target="_blank" rel="noopener noreferrer">@rigaperfumeclubeng ↗</a>
+        <div class="lang-seg" id="langSeg" role="group" aria-label="Language">
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="lv">LV</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
+        <button type="button" class="cart-btn" id="bagBtn" aria-label="Cart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-label" id="bagBtnLabel">Cart</span>
+          <span class="cart-meta mono" id="bagBtnMeta">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell" id="catalogSection">
+    <aside class="sidebar" id="sidebar" aria-label="Filters">
+      <div class="sidebar-mobile-head">
+        <strong id="sidebarMobileTitle">Filters</strong>
+        <button type="button" class="icon-btn" id="closeSidebarBtn" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="sidebar-scroll">
+        <div class="search-field">
+          <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
+          </svg>
+          <input type="search" id="searchInput" autocomplete="off" spellcheck="false" />
+          <kbd class="keycap mono">/</kbd>
+        </div>
+
+        <div class="facet-group">
+          <p class="facet-title" id="weatherHeading">Weather</p>
+          <div class="weather-seg" id="weatherSeg" role="group"></div>
+        </div>
+
+        <div class="facet-group">
+          <p class="facet-title" id="brandHeading">Brand</p>
+          <select class="brand-select" id="brandSelect" aria-label="Brand"></select>
+        </div>
+
+        <div class="facet-group">
+          <p class="facet-title" id="familyHeading">Scent family</p>
+          <div class="facet-list" id="accordList"></div>
+        </div>
+
+        <div class="facet-group">
+          <p class="facet-title" id="dnaHeading">Inspired by house</p>
+          <div class="facet-list" id="dnaList"></div>
+        </div>
+
+        <button type="button" class="reset-link" id="resetBtn" hidden>Reset all</button>
+      </div>
+
+      <div class="sidebar-mobile-foot">
+        <button type="button" class="sidebar-apply-btn" id="applySidebarBtn">Show scents</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
+
+    <main class="main">
+      <div class="main-head">
+        <div>
+          <h1 class="page-title" id="pageTitle">Decant catalog</h1>
+          <p class="page-intro" id="pageIntro"></p>
+          <div class="page-meta-row">
+            <p class="page-sub" id="pageSub" aria-live="polite"></p>
+            <a href="#howToOrder" class="mobile-howto-link" id="mobileHowToLink">How to order ↓</a>
+          </div>
+        </div>
+        <div class="main-controls">
+          <div class="mobile-search-wrap">
+            <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
+            </svg>
+            <input type="search" id="mobileSearchInput" autocomplete="off" spellcheck="false" />
+          </div>
+          <div class="controls-pair">
+            <button type="button" class="mobile-filter-btn" id="openSidebarBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+              <span id="mobileFilterLabel">Filters</span>
+              <span class="filter-dot" id="mobileFilterDot" hidden></span>
+            </button>
+            <label class="sort-wrap">
+              <span id="sortLabel">Sort</span>
+              <select id="sortSelect"></select>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="active-filters" id="activeFilters" hidden></div>
+
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <p class="empty-title" id="emptyTitle"></p>
+        <p class="empty-sub" id="emptySub"></p>
+        <button type="button" class="reset-btn" id="emptyReset"></button>
+      </div>
+
+      <section class="howto-section" id="howToOrder" aria-labelledby="howToTitle">
+        <h2 class="howto-title" id="howToTitle">How to order</h2>
+        <ol class="howto-steps" id="howToSteps"></ol>
+        <p class="howto-delivery" id="howToDelivery"></p>
+      </section>
+    </main>
+  </div>
+
+  <main class="bundles-shell" id="bundlesSection" hidden>
+    <div class="bundles-head">
+      <h1 class="page-title" id="bundlesTitle">Bundles</h1>
+      <p class="page-sub" id="bundlesSub"></p>
+    </div>
+    <div class="bundles-empty">
+      <h2 class="bundles-empty-title" id="bundlesEmptyTitle"></h2>
+      <p class="bundles-empty-desc" id="bundlesEmptyDesc"></p>
+      <button type="button" class="bundles-cta" id="bundlesCtaBtn"></button>
+    </div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
