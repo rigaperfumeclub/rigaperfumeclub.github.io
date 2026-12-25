@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Riga Perfume Club</title>
   <meta name="description" content="Riga Perfume Club — arābu, dizaineru un nišas smaržu dekanti (2 ml un 5 ml), tikšanās Rīgā." />
-  <meta name="theme-color" content="#f7f4ee" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://rigaperfumeclub.github.io/" />
   <meta property="og:title" content="Riga Perfume Club" />
-  <meta property="og:description" content="Arābu, dizaineru un nišas smaržu dekanti — 2 ml un 5 ml · LV / EN / RU." />
+  <meta property="og:description" content="Arābu, dizaineru un nišas smaržu dekanti, 2 ml un 5 ml. Tikšanās Rīgā." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rigaperfumeclub.github.io/" />
   <meta property="og:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
@@ -18,9 +18,9 @@
   <meta name="twitter:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="fonts.css?v=08876d365d" />
-  <link rel="stylesheet" href="shared-overlays.css?v=08876d365d" />
-  <link rel="stylesheet" href="styles.css?v=08876d365d" />
+  <link rel="stylesheet" href="fonts.css?v=ca13db33f2" />
+  <link rel="stylesheet" href="shared-overlays.css?v=ca13db33f2" />
+  <link rel="stylesheet" href="styles.css?v=ca13db33f2" />
 </head>
 <body>
   <header class="topbar">
@@ -30,19 +30,16 @@
         <span class="wordmark-text">Riga Perfume Club</span>
       </a>
 
-      <nav class="primary-nav" id="primaryNav" aria-label="Galvenā navigācija">
-        <button type="button" class="nav-tab active" id="navCatalogBtn" aria-current="page"></button>
-        <a href="#howToOrder" class="nav-how-link" id="navHowToLink"></a>
-      </nav>
-
       <div class="topbar-right">
-        <a href="https://t.me/rigaperfumeclublv" class="channel-link num" id="channelLink" target="_blank" rel="noopener noreferrer"></a>
+        <nav id="primaryNav" aria-label="Galvenā navigācija">
+          <a href="#howToOrder" class="nav-how-link" id="navHowToLink"></a>
+        </nav>
+        <a href="https://t.me/rigaperfumeclublv?direct" class="contact-btn" id="contactBtn" target="_blank" rel="noopener noreferrer"></a>
         <div class="lang-seg" id="langSeg" role="group" aria-label="Valoda">
           <button type="button" data-lang="en">EN</button>
           <button type="button" data-lang="lv">LV</button>
           <button type="button" data-lang="ru">RU</button>
         </div>
-        <a href="https://t.me/rigaperfumeclublv?direct" class="contact-btn" id="contactBtn" target="_blank" rel="noopener noreferrer"></a>
         <button type="button" class="cart-btn" id="bagBtn" aria-label="Grozs">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 8h12l1 12H5L6 8Z" />
@@ -54,6 +51,11 @@
       </div>
     </div>
   </header>
+
+  <div class="page-head">
+    <h1 class="page-title" id="pageTitle">Dekantu katalogs</h1>
+    <a href="https://t.me/rigaperfumeclublv?direct" class="mobile-contact-btn" id="mobileContactBtn" target="_blank" rel="noopener noreferrer">Saziņa</a>
+  </div>
 
   <div class="shell" id="catalogSection">
     <aside class="sidebar" id="sidebar" aria-label="Filtri">
@@ -76,27 +78,27 @@
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="genderHeading">Kam</p>
+          <p class="sr-only" id="genderHeading">Kam</p>
           <div class="weather-seg" id="genderSeg" role="group" aria-labelledby="genderHeading"></div>
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="weatherHeading">Laikapstākļi</p>
-          <div class="weather-seg" id="weatherSeg" role="group"></div>
+          <p class="sr-only" id="weatherHeading">Laikapstākļi</p>
+          <div class="weather-seg" id="weatherSeg" role="group" aria-labelledby="weatherHeading"></div>
         </div>
 
-        <div class="facet-group">
-          <p class="facet-title" id="familyHeading">Virziens</p>
+        <div class="facet-group is-families">
+          <p class="sr-only" id="familyHeading">Virziens</p>
           <div class="facet-list" id="accordList"></div>
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="brandHeading">Zīmols</p>
+          <p class="sr-only" id="brandHeading">Zīmols</p>
           <select class="facet-select" id="brandSelect" aria-label="Zīmols"></select>
         </div>
 
         <div class="facet-group">
-          <p class="facet-title" id="dnaHeading">Oriģināla nams</p>
+          <p class="sr-only" id="dnaHeading">Oriģināla nams</p>
           <select class="facet-select" id="dnaSelect" aria-label="Oriģināla nams"></select>
         </div>
       </div>
@@ -110,15 +112,10 @@
 
     <main class="main">
       <div class="main-head">
-        <div class="main-title-block">
-          <div class="main-title-row">
-            <h1 class="page-title" id="pageTitle">Dekantu katalogs</h1>
-            <a href="https://t.me/rigaperfumeclublv?direct" class="mobile-contact-btn" id="mobileContactBtn" target="_blank" rel="noopener noreferrer">Saziņa</a>
-          </div>
-          <div class="page-meta-row">
-            <p class="page-sub" id="pageSub" aria-live="polite"></p>
-            <a href="#howToOrder" class="mobile-howto-link" id="mobileHowToLink">Kā pasūtīt ↓</a>
-          </div>
+        <div class="page-meta-row">
+          <p class="page-sub" id="pageSub" aria-live="polite"></p>
+          <div class="active-filters" id="activeFilters" hidden></div>
+          <a href="#howToOrder" class="mobile-howto-link" id="mobileHowToLink">Kā pasūtīt</a>
         </div>
         <div class="main-controls">
           <div class="mobile-search-wrap">
@@ -144,23 +141,26 @@
         </div>
       </div>
 
-      <div class="active-filters" id="activeFilters" hidden></div>
-
       <div class="grid" id="grid"></div>
       <div class="empty" id="empty" hidden>
         <p class="empty-title" id="emptyTitle"></p>
         <p class="empty-sub" id="emptySub"></p>
         <button type="button" class="reset-btn" id="emptyReset"></button>
       </div>
-
-      <section class="howto-section" id="howToOrder" aria-labelledby="howToTitle">
-        <h2 class="howto-title" id="howToTitle">Kā pasūtīt</h2>
-        <ol class="howto-steps" id="howToSteps"></ol>
-        <p class="howto-delivery" id="howToDelivery"></p>
-      </section>
     </main>
   </div>
 
-  <script type="module" src="app.js?v=08876d365d"></script>
+  <section class="howto-section" id="howToOrder" aria-labelledby="howToTitle">
+    <div class="howto-inner">
+      <h2 class="howto-title" id="howToTitle">Kā pasūtīt</h2>
+      <ol class="howto-steps" id="howToSteps"></ol>
+      <div class="howto-foot">
+        <p class="howto-delivery" id="howToDelivery"></p>
+        <a href="https://t.me/rigaperfumeclublv" class="channel-link" id="channelLink" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="app.js?v=ca13db33f2"></script>
 </body>
 </html>

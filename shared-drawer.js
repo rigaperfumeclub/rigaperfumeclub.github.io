@@ -11,9 +11,9 @@ import {
   getLocalizedField,
   getWhatsAppOrderUrl,
   resolveInspiredAction,
-} from "./catalog-utils.js?v=08876d365d";
-import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js?v=08876d365d";
-import { translateAccord, translateNote } from "./notes-i18n.js?v=08876d365d";
+} from "./catalog-utils.js?v=ca13db33f2";
+import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js?v=ca13db33f2";
+import { translateAccord, translateNote } from "./notes-i18n.js?v=ca13db33f2";
 
 /**
  * Shared accessible native fragrance profile modal (studio bottle + verified Top/Heart/Base pyramid
@@ -154,7 +154,7 @@ export function mountSharedOverlays(getState, onChange) {
         const localized = translateNote(n, lang);
         return `<button type="button" class="ov-note-btn" data-ov-note="${esc(localized)}">${esc(localized)}</button>`;
       })
-      .join('<span class="ov-note-sep" aria-hidden="true">·</span>');
+      .join('<span class="ov-note-sep">, </span>');
   }
 
   function renderPhoto(id, opts = {}) {
@@ -173,7 +173,7 @@ export function mountSharedOverlays(getState, onChange) {
     imgEl.alt = formatTitle(item);
 
     document.getElementById("ovPhotoBrand").textContent = item.gender
-      ? `${item.brand} · ${d.genderOf[item.gender]}`
+      ? `${item.brand}, ${d.genderOf[item.gender]}`
       : item.brand;
     document.getElementById("ovPhotoTitle").textContent = item.name;
 
@@ -326,7 +326,7 @@ export function mountSharedOverlays(getState, onChange) {
 
     const tg = document.getElementById("ovPhotoTg");
     tg.href = getLocalizedField(item.telegram_urls, st.lang) || getChannelUrl(st.lang);
-    tg.textContent = `${d.openInTelegram} ↗`;
+    tg.textContent = `${d.openInTelegram}`;
 
     document.getElementById("ovShareBtn").textContent = d.shareBtn;
 
@@ -371,7 +371,7 @@ export function mountSharedOverlays(getState, onChange) {
     document.getElementById("ovBagTitle").textContent = d.cart;
     document.getElementById("ovBagHowTo").textContent = d.navHowTo;
     document.getElementById("ovBagSub").textContent =
-      summary.totalVials > 0 ? `${d.vialsCount(summary.totalVials)} · ${d.ml(summary.totalMl)}` : "";
+      summary.totalVials > 0 ? `${d.vialsCount(summary.totalVials)}, ${d.ml(summary.totalMl)}` : "";
 
     const linesEl = document.getElementById("ovBagLines");
     const footEl = document.getElementById("ovBagFoot");
@@ -423,7 +423,7 @@ export function mountSharedOverlays(getState, onChange) {
         <img class="ov-line-img" src="${esc(line.item.bottle_image || line.item.image)}" alt="${esc(formatTitle(line.item))}" width="44" height="44" loading="lazy" decoding="async" />
         <div class="ov-line-main">
           <p class="ov-line-name">${esc(formatTitle(line.item))}</p>
-          <p class="ov-line-meta num">${esc(d.ml(line.ml))} · ${esc(formatEuro(line.lineTotal))}</p>
+          <p class="ov-line-meta num">${esc(d.ml(line.ml))}, ${esc(formatEuro(line.lineTotal))}</p>
         </div>
         <div class="ov-qty">
           <button type="button" data-ov-qty="${esc(line.item.id)}" data-ov-var="${esc(line.variant)}" data-ov-delta="-1" aria-label="${esc(d.ariaDecrease)}">−</button>
@@ -457,7 +457,7 @@ export function mountSharedOverlays(getState, onChange) {
     msg.classList.toggle("ok", copiedOk);
     ta.value = text;
     link.href = getChannelDirectUrl(st.lang);
-    link.textContent = `${d.openTelegramDirect} ↗`;
+    link.textContent = `${d.openTelegramDirect}`;
     box.hidden = false;
   }
 

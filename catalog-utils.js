@@ -3,7 +3,7 @@
  * phonetic multilingual search (exact-first ranking + symbol tolerance + Cyrillic transliteration),
  * honest facet counts, smart Inspired-by resolution, modal history mode, sorting, bag math, and Telegram orders.
  */
-import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js?v=08876d365d";
+import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js?v=ca13db33f2";
 
 export const CHANNEL_HANDLES = {
   en: "rigaperfumeclubeng",

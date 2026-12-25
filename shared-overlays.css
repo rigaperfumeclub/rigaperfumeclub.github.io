@@ -4,7 +4,7 @@
   position: fixed;
   inset: 0;
   z-index: 90;
-  background: rgba(18, 16, 14, 0.44);
+  background: rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -27,12 +27,11 @@
 
 .ov-photo-dialog {
   position: relative;
-  width: min(860px, 100%);
+  width: min(960px, 100%);
   max-height: 92vh;
   overflow-y: auto;
   background: var(--card);
-  border: 1px solid var(--border-strong);
-  border-radius: 16px;
+  border-radius: 8px;
 }
 
 .ov-close {
@@ -40,11 +39,11 @@
   top: 12px;
   right: 12px;
   z-index: 4;
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: var(--card);
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 0;
+  background: var(--raised);
   color: var(--ink-2);
   display: inline-flex;
   align-items: center;
@@ -53,7 +52,7 @@
 }
 
 .ov-close:hover {
-  background: var(--raised);
+  background: var(--raised-2);
   color: var(--ink);
 }
 
@@ -63,20 +62,20 @@
 }
 
 .ov-photo-media {
-  background: var(--card);
-  padding: 32px;
+  background: var(--raised);
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-right: 1px solid var(--border);
 }
 
 .ov-photo-media img {
   width: 100%;
   height: auto;
-  max-height: 420px;
+  max-height: 520px;
   object-fit: contain;
   display: block;
+  mix-blend-mode: multiply;
 }
 
 .ov-photo-info {
@@ -96,11 +95,10 @@
 
 .ov-photo-title {
   margin: 4px 0 0;
-  font-family: "Lora", Georgia, serif;
-  font-size: 24px;
-  font-weight: 400;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   color: var(--ink);
 }
 
@@ -150,17 +148,17 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 6px;
+  gap: 4px 0;
   padding: 8px 0;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  font-size: 13px;
+  font-size: 14px;
   color: var(--ink);
 }
 
 .ov-block-label {
   margin: 0;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   color: var(--ink-3);
 }
@@ -180,15 +178,15 @@
   align-items: baseline;
 }
 
-.ov-pyr-row dt { font-size: 12px; color: var(--ink-3); }
+.ov-pyr-row dt { font-size: 13px; color: var(--ink-3); }
 
 .ov-pyr-row dd {
   margin: 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 6px;
-  font-size: 13px;
+  gap: 4px 0;
+  font-size: 14px;
   color: var(--ink);
 }
 
@@ -197,7 +195,7 @@
   border: 0;
   background: transparent;
   color: var(--ink);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.35;
 }
 
@@ -207,7 +205,7 @@
   text-underline-offset: 3px;
 }
 
-.ov-note-sep { color: var(--ink-3); font-size: 12px; }
+.ov-note-sep { white-space: pre; }
 
 /* Real Fragrantica accord bars */
 .ov-accords {
@@ -224,7 +222,7 @@
 }
 
 .ov-acc-name {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--ink-2);
   white-space: nowrap;
   overflow: hidden;
@@ -262,7 +260,7 @@
   gap: 2px;
 }
 
-.ov-wear-val { font-size: 13px; color: var(--ink); }
+.ov-wear-val { font-size: 14px; color: var(--ink); }
 .ov-nowrap { white-space: nowrap; }
 
 .ov-photo-actions {
@@ -278,19 +276,16 @@
   justify-content: space-between;
   height: 44px;
   padding: 0 12px;
-  border-radius: 8px;
-  border: 1px solid var(--border-strong);
-  background: var(--card);
+  border-radius: 6px;
+  border: 0;
+  background: var(--raised);
   color: var(--ink);
   font-size: 13px;
   font-weight: 500;
   transition: background-color 140ms var(--ease), border-color 140ms var(--ease);
 }
 
-.ov-decant-btn:hover {
-  background: var(--raised);
-  border-color: var(--ink);
-}
+.ov-decant-btn:hover { background: var(--ink); color: #ffffff; }
 
 .ov-modal-stepper {
   display: grid;
@@ -298,7 +293,7 @@
   align-items: center;
   height: 44px;
   border: 1px solid var(--accent);
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--accent);
   color: #ffffff;
 }
@@ -417,19 +412,16 @@
 .ov-quick-add {
   height: 36px;
   padding: 0 12px;
-  border: 1px solid var(--border-strong);
+  border: 0;
   border-radius: 6px;
-  background: var(--card);
+  background: var(--raised);
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   white-space: nowrap;
 }
 
-.ov-quick-add:hover {
-  background: var(--raised);
-  border-color: var(--ink);
-}
+.ov-quick-add:hover { background: var(--ink); color: #ffffff; }
 
 .ov-undo-bar {
   display: flex;
@@ -437,7 +429,7 @@
   justify-content: space-between;
   gap: 12px;
   padding: 8px 12px;
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--raised);
   font-size: 13px;
   color: var(--ink);
@@ -455,22 +447,22 @@
 
 .ov-line {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) auto;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
   padding: 8px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--bg);
+  border-radius: 8px;
+  background: var(--raised);
 }
 
 .ov-line-img {
-  width: 44px;
-  height: 44px;
-  padding: 4px;
+  width: 56px;
+  height: 56px;
+  padding: 0;
   border-radius: 6px;
   object-fit: contain;
-  background: #ffffff;
+  background: var(--raised);
+  mix-blend-mode: multiply;
   display: block;
 }
 
@@ -478,15 +470,14 @@
 .ov-line-meta { margin: 2px 0 0; font-size: 12px; color: var(--ink-2); }
 
 /* Suggestions must not look like something already in the cart */
-.ov-empty-picks .ov-line { background: transparent; }
+.ov-empty-picks .ov-line { background: transparent; padding: 8px 0; }
 .ov-line + .ov-empty-picks { margin-top: 16px; }
 
 .ov-qty {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  border: 1px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--card);
   padding: 2px;
 }
@@ -541,7 +532,7 @@
   flex-direction: column;
   gap: 8px;
   padding: 12px 12px;
-  border-radius: 8px;
+  border-radius: 6px;
   border: 1px solid var(--border-strong);
   background: var(--bg);
 }
@@ -584,7 +575,7 @@
 .ov-primary {
   height: 44px;
   border: 0;
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--accent);
   color: #ffffff;
   font-size: 14px;
@@ -597,7 +588,7 @@
 .ov-secondary {
   height: 40px;
   border: 1px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--card);
   color: var(--ink);
   font-size: 13px;
@@ -609,8 +600,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
   font-size: 14px;
   text-decoration: none;
 }
@@ -624,7 +615,7 @@
   background: var(--ink);
   color: var(--card);
   padding: 12px 16px;
-  border-radius: 8px;
+  border-radius: 6px;
   font-size: 13px;
   pointer-events: none;
 }
@@ -641,11 +632,11 @@
   }
   .ov-photo-grid { grid-template-columns: 1fr; }
   .ov-photo-media {
-    padding: 16px 16px;
+    padding: 0;
     border-right: 0;
     border-bottom: 1px solid var(--border);
   }
-  .ov-photo-media img { max-height: 162px; }
+  .ov-photo-media img { max-height: 220px; }
   .ov-photo-info { padding: 16px 16px 0; gap: 16px; }
   .ov-photo-title { font-size: 24px; }
   .ov-photo-actions {

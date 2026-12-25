@@ -11,7 +11,7 @@ import {
   getLocalizedField,
   resolveInspiredAction,
   resolveModalCloseMode,
-} from "./catalog-utils.js?v=08876d365d";
+} from "./catalog-utils.js?v=ca13db33f2";
 import {
   ACCORD_KEYS,
   I18N,
@@ -20,8 +20,8 @@ import {
   loadBag,
   saveBag,
   saveLang,
-} from "./i18n.js?v=08876d365d";
-import { mountSharedOverlays } from "./shared-drawer.js?v=08876d365d";
+} from "./i18n.js?v=ca13db33f2";
+import { mountSharedOverlays } from "./shared-drawer.js?v=ca13db33f2";
 
 const LANGS = ["en", "lv", "ru"];
 const SORT_KEYS = ["sortPopular", "sortRating", "sortDna", "sortBrand", "sortNewest", "sortName"];
@@ -302,9 +302,8 @@ function renderStatic() {
   document.getElementById("dnaSelect").setAttribute("aria-label", dict.dnaLabel);
 
   // Zero-shift header & sort labels: reserve exact grid width of the longest language
-  document.getElementById("navCatalogBtn").innerHTML = stableLabelHtml((l) => I18N[l].navCatalog, state.lang, "center");
   document.getElementById("navHowToLink").innerHTML = stableLabelHtml((l) => I18N[l].navHowTo, state.lang, "start");
-  document.getElementById("mobileHowToLink").textContent = `${dict.navHowTo} ↓`;
+  document.getElementById("mobileHowToLink").textContent = dict.navHowTo;
 
   document.getElementById("howToTitle").textContent = dict.howToTitle;
   document.getElementById("howToSteps").innerHTML = dict.howToSteps.map((s) => `<li>${esc(s)}</li>`).join("");
@@ -312,7 +311,7 @@ function renderStatic() {
 
   const chLink = document.getElementById("channelLink");
   chLink.href = getChannelUrl(state.lang);
-  chLink.innerHTML = stableLabelHtml((l) => `@${CHANNEL_HANDLES[l]} ↗`, state.lang, "end");
+  chLink.textContent = `Telegram: @${CHANNEL_HANDLES[state.lang]}`;
 
   const directUrl = getChannelDirectUrl(state.lang);
   const contactBtn = document.getElementById("contactBtn");
@@ -432,7 +431,7 @@ function renderSidebar() {
     .join("");
 
   document.getElementById("weatherSeg").innerHTML = [
-    ["all", dict.all],
+    ["all", dict.weatherAll],
     ["warm", dict.weatherWarm],
     ["cool", dict.weatherCool],
   ]
@@ -453,7 +452,7 @@ function renderSidebar() {
 
   const allBrands = [...new Set(state.items.map((i) => i.brand))].sort((a, b) => a.localeCompare(b));
   const brandSel = document.getElementById("brandSelect");
-  brandSel.innerHTML = `<option value="all">${esc(dict.all)} (${counts.brandsTotal})</option>`;
+  brandSel.innerHTML = `<option value="all">${esc(dict.brandAll)}</option>`;
   for (const b of allBrands) {
     const c = counts.brands[b] || 0;
     if (c === 0 && state.brand !== b) continue;
@@ -470,13 +469,13 @@ function renderSidebar() {
     if (key !== "all" && count === 0 && state.dnaHouse !== key) continue;
     const label =
       key === "all"
-        ? dict.all
+        ? dict.dnaAll
         : key === "other"
           ? dict.otherNiche
           : key;
     const opt = document.createElement("option");
     opt.value = key;
-    opt.textContent = `${label} (${count})`;
+    opt.textContent = key === "all" ? label : `${label} (${count})`;
     dnaSel.appendChild(opt);
   }
   dnaSel.value = state.dnaHouse;
@@ -576,7 +575,7 @@ function renderBagButton() {
   document.getElementById("bagBtnLabel").innerHTML = stableLabelHtml((l) => I18N[l].cart, state.lang, "start");
   btn.classList.toggle("has-items", s.totalVials > 0);
   document.getElementById("bagBtnMeta").innerHTML = s.totalVials > 0
-    ? `${s.totalVials}<span class="cart-sum"> · ${esc(formatEuro(s.totalEur))}</span>`
+    ? `${s.totalVials}<span class="cart-sum">${esc(formatEuro(s.totalEur))}</span>`
     : "0";
 }
 
@@ -626,10 +625,6 @@ function bind() {
   document.getElementById("brandHome").addEventListener("click", (e) => {
     e.preventDefault();
     resetFilters();
-    window.scrollTo({ top: 0, behavior: scrollBehavior() });
-  });
-
-  document.getElementById("navCatalogBtn").addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: scrollBehavior() });
   });
 
@@ -744,7 +739,7 @@ function bind() {
       adjustBagQty(pick.dataset.pick, pick.dataset.var, 1, false);
       const pickedItem = state.items.find((i) => i.id === pick.dataset.pick);
       if (pickedItem) {
-        overlays.toast(`${pickedItem.brand} ${pickedItem.name} · ${d().ml(pick.dataset.var.replace("ml", ""))}`);
+        overlays.toast(`${pickedItem.brand} ${pickedItem.name}, ${d().ml(pick.dataset.var.replace("ml", ""))}`);
       }
       return;
     }
