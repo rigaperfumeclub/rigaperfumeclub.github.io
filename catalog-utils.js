@@ -553,7 +553,9 @@ export function filterAndSortDecants(items, options = {}) {
       return (a.name || "").localeCompare(b.name || "", "en", { sensitivity: "base" });
     }
     if (sort === "name") {
-      return formatTitle(a).localeCompare(formatTitle(b), "en", { sensitivity: "base" }) * dir;
+      const cmp = (a.name || "").localeCompare(b.name || "", "en", { sensitivity: "base" });
+      if (cmp !== 0) return cmp * dir;
+      return (a.brand || "").localeCompare(b.brand || "", "en", { sensitivity: "base" }) * dir;
     }
     if (sort === "weather") {
       const rank = { warm: 0, all: 1, cool: 2, unknown: 3 };
