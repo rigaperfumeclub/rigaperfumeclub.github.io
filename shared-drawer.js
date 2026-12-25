@@ -11,9 +11,9 @@ import {
   getLocalizedField,
   getWhatsAppOrderUrl,
   resolveInspiredAction,
-} from "./catalog-utils.js";
-import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js";
-import { translateAccord, translateNote } from "./notes-i18n.js";
+} from "./catalog-utils.js?v=08876d365d";
+import { I18N, copyToClipboard, copyToClipboardSync, esc } from "./i18n.js?v=08876d365d";
+import { translateAccord, translateNote } from "./notes-i18n.js?v=08876d365d";
 
 /**
  * Shared accessible native fragrance profile modal (studio bottle + verified Top/Heart/Base pyramid
@@ -172,7 +172,9 @@ export function mountSharedOverlays(getState, onChange) {
     imgEl.src = item.bottle_image || item.image;
     imgEl.alt = formatTitle(item);
 
-    document.getElementById("ovPhotoBrand").textContent = item.brand;
+    document.getElementById("ovPhotoBrand").textContent = item.gender
+      ? `${item.brand} · ${d.genderOf[item.gender]}`
+      : item.brand;
     document.getElementById("ovPhotoTitle").textContent = item.name;
 
     // A1 + A2 + A3: Honest similarity line + subtle disclaimer in modal only
@@ -385,7 +387,7 @@ export function mountSharedOverlays(getState, onChange) {
          </div>`
       : "";
 
-    const picks = getCartSuggestions(st.items, st.bag, 3);
+    const picks = getCartSuggestions(st.items, st.bag, 3, st.gender);
     const picksHtml = picks.length
       ? `<div class="ov-empty-picks">
            <p class="ov-block-label">${esc(summary.lines.length ? d.cartMorePopular : d.cartEmptyPopular)}</p>

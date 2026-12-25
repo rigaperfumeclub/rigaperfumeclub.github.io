@@ -11,7 +11,7 @@ import {
   getLocalizedField,
   resolveInspiredAction,
   resolveModalCloseMode,
-} from "./catalog-utils.js";
+} from "./catalog-utils.js?v=08876d365d";
 import {
   ACCORD_KEYS,
   I18N,
@@ -20,8 +20,8 @@ import {
   loadBag,
   saveBag,
   saveLang,
-} from "./i18n.js";
-import { mountSharedOverlays } from "./shared-drawer.js";
+} from "./i18n.js?v=08876d365d";
+import { mountSharedOverlays } from "./shared-drawer.js?v=08876d365d";
 
 const LANGS = ["en", "lv", "ru"];
 const SORT_KEYS = ["sortPopular", "sortRating", "sortDna", "sortBrand", "sortNewest", "sortName"];
@@ -46,6 +46,7 @@ function readFiltersFromUrl() {
   return {
     lang: LANGS.includes(rawLang) ? rawLang : "",
     query: p.get("q") || "",
+    gender: ["men", "women"].includes(p.get("for")) ? p.get("for") : "all",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
     accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
     dnaHouse: p.get("dna") && p.get("dna") !== "original" ? p.get("dna") : "all",
@@ -61,6 +62,7 @@ const state = {
   items: [],
   lang: detectLang(),
   query: initialUrl.query,
+  gender: initialUrl.gender,
   weather: initialUrl.weather,
   accord: initialUrl.accord,
   dnaHouse: initialUrl.dnaHouse,
@@ -80,6 +82,7 @@ function buildUrl() {
   };
   url.searchParams.set("lang", state.lang);
   setOrDel("q", state.query.trim(), "");
+  setOrDel("for", state.gender, "all");
   setOrDel("weather", state.weather, "all");
   setOrDel("accord", state.accord, "all");
   setOrDel("dna", state.dnaHouse, "all");
@@ -129,6 +132,7 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyNoteFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
+      state.gender = "all";
       state.weather = "all";
       state.accord = "all";
       state.dnaHouse = "all";
@@ -143,6 +147,7 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyInspiredFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
+      state.gender = "all";
       state.weather = "all";
       state.accord = "all";
       state.brand = "all";
@@ -278,6 +283,7 @@ function getDynamicHeading() {
   }
   if (state.brand !== "all") return state.brand;
   if (state.accord !== "all") return dict.accords[state.accord];
+  if (state.gender !== "all") return state.gender === "men" ? dict.genderMen : dict.genderWomen;
   if (state.weather === "warm") return dict.weatherWarm;
   if (state.weather === "cool") return dict.weatherCool;
   return dict.pageTitle;
@@ -325,6 +331,7 @@ function renderStatic() {
   mobileSearch.setAttribute("aria-label", dict.search);
 
   document.getElementById("sidebarTitle").textContent = dict.filters;
+  document.getElementById("genderHeading").textContent = dict.genderLabel;
   document.getElementById("weatherHeading").textContent = dict.weatherLabel;
   document.getElementById("familyHeading").textContent = dict.familyLabel;
   document.getElementById("dnaHeading").textContent = dict.dnaLabel;
@@ -359,6 +366,7 @@ function renderStatic() {
 function hasActiveFilters() {
   return (
     Boolean(state.query.trim()) ||
+    state.gender !== "all" ||
     state.weather !== "all" ||
     state.accord !== "all" ||
     state.dnaHouse !== "all" ||
@@ -370,6 +378,7 @@ function renderActiveFilterChips() {
   const dict = d();
   const chips = [];
   if (state.query.trim()) chips.push(["query", `“${state.query.trim()}”`]);
+  if (state.gender !== "all") chips.push(["gender", state.gender === "men" ? dict.genderMen : dict.genderWomen]);
   if (state.weather !== "all") {
     chips.push(["weather", state.weather === "warm" ? dict.weatherWarm : dict.weatherCool]);
   }
@@ -403,12 +412,24 @@ function renderSidebar() {
   const dict = d();
   const counts = computeFacetCounts(state.items, {
     query: state.query,
+    gender: state.gender,
     weather: state.weather,
     accord: state.accord,
     dnaHouse: state.dnaHouse,
     brand: state.brand,
     lang: state.lang,
   });
+
+  document.getElementById("genderSeg").innerHTML = [
+    ["all", dict.all],
+    ["men", dict.genderMen],
+    ["women", dict.genderWomen],
+  ]
+    .map(
+      ([key, label]) =>
+        `<button type="button" class="${state.gender === key ? "active" : ""}" aria-pressed="${state.gender === key}" data-gender="${key}">${esc(label)}</button>`,
+    )
+    .join("");
 
   document.getElementById("weatherSeg").innerHTML = [
     ["all", dict.all],
@@ -487,6 +508,7 @@ function renderGrid() {
 
   const list = filterAndSortDecants(state.items, {
     query: state.query,
+    gender: state.gender,
     weather: state.weather,
     accord: state.accord,
     dnaHouse: state.dnaHouse,
@@ -590,6 +612,7 @@ function closeSidebarDrawer() {
 
 function resetFilters() {
   syncSearchInputs("");
+  state.gender = "all";
   state.weather = "all";
   state.accord = "all";
   state.dnaHouse = "all";
@@ -641,6 +664,15 @@ function bind() {
   };
   document.getElementById("searchInput").addEventListener("input", onSearch);
   document.getElementById("mobileSearchInput").addEventListener("input", onSearch);
+
+  document.getElementById("genderSeg").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-gender]");
+    if (!b) return;
+    state.gender = b.dataset.gender;
+    syncUrl(false);
+    renderSidebar();
+    renderGrid();
+  });
 
   document.getElementById("weatherSeg").addEventListener("click", (e) => {
     const b = e.target.closest("[data-weather]");
@@ -725,6 +757,7 @@ function bind() {
     if (inspBtn) {
       const mode = inspBtn.dataset.inspMode;
       const val = inspBtn.dataset.inspVal;
+      state.gender = "all";
       state.weather = "all";
       state.accord = "all";
       state.brand = "all";
@@ -751,6 +784,7 @@ function bind() {
       state.lang = next.lang;
       saveLang(state.lang);
     }
+    state.gender = next.gender;
     state.weather = next.weather;
     state.accord = next.accord;
     state.dnaHouse = next.dnaHouse;

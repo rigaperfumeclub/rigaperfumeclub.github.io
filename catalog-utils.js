@@ -3,7 +3,7 @@
  * phonetic multilingual search (exact-first ranking + symbol tolerance + Cyrillic transliteration),
  * honest facet counts, smart Inspired-by resolution, modal history mode, sorting, bag math, and Telegram orders.
  */
-import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js";
+import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js?v=08876d365d";
 
 export const CHANNEL_HANDLES = {
   en: "rigaperfumeclubeng",
@@ -194,10 +194,28 @@ export function getTopPopularItems(items = [], count = 3) {
     .slice(0, count);
 }
 
-/** Popular scents for the cart, without those already in it. */
-export function getCartSuggestions(items, bag, count = 3) {
+/** The owner's safe picks: well liked by thousands, easy to wear, nothing for connoisseurs only. */
+export const STARTER_IDS = [
+  "armaf-club-de-nuit-intense-men-edt",
+  "lattafa-khamrah-qahwa",
+  "french-avenue-liquid-brun",
+  "lattafa-bade-e-al-oud-honor-and-glory",
+  "afnan-supremacy-collectors-edition",
+  "lattafa-asad",
+];
+
+/** Unisex scents suit both; one without a mark (a fresh post) is never hidden. */
+export function matchesGender(item, gender = "all") {
+  return !gender || gender === "all" || !item.gender || item.gender === "unisex" || item.gender === gender;
+}
+
+/** What to offer in the cart: the safe picks first, then the most popular, without those already in it. */
+export function getCartSuggestions(items, bag, count = 3, gender = "all") {
   const taken = new Set(bag.map((b) => b.id));
-  return getTopPopularItems(items.filter((it) => !taken.has(it.id)), count);
+  const free = items.filter((it) => !taken.has(it.id) && matchesGender(it, gender));
+  const starters = STARTER_IDS.map((id) => free.find((it) => it.id === id)).filter(Boolean);
+  const rest = getTopPopularItems(free.filter((it) => !STARTER_IDS.includes(it.id)), count);
+  return [...starters, ...rest].slice(0, count);
 }
 
 export function getChannelUrl(lang = "en") {
@@ -544,6 +562,7 @@ export function filterAndSortDecants(items, options = {}) {
     accord = "all",
     weather = "all",
     dnaHouse = "all",
+    gender = "all",
     sort = "popular",
     lang = "en",
   } = options;
@@ -558,6 +577,7 @@ export function filterAndSortDecants(items, options = {}) {
     const house = extractOriginalHouse(inspired);
     const bucket = getWeatherBucket(item.seasons);
 
+    if (!matchesGender(item, gender)) continue;
     if (brand && brand !== "all" && item.brand !== brand) continue;
     if (accord && accord !== "all" && !(item.accords || []).includes(accord)) continue;
     if (weather && weather !== "all") {
@@ -632,6 +652,10 @@ export function filterAndSortDecants(items, options = {}) {
 
   scored.sort((a, b) => {
     if (a.tier !== b.tier) return a.tier - b.tier;
+    if (gender !== "all" && sort === "popular") {
+      const own = Number(b.item.gender === gender) - Number(a.item.gender === gender);
+      if (own !== 0) return own;
+    }
     return compareItems(a.item, b.item);
   });
 
@@ -639,15 +663,15 @@ export function filterAndSortDecants(items, options = {}) {
 }
 
 export function computeFacetCounts(items, filters = {}) {
-  const { query = "", weather = "all", accord = "all", dnaHouse = "all", brand = "all", lang = "en" } = filters;
+  const { query = "", weather = "all", accord = "all", dnaHouse = "all", brand = "all", gender = "all", lang = "en" } = filters;
 
-  const forAccords = filterAndSortDecants(items, { query, weather, dnaHouse, brand, accord: "all", lang });
+  const forAccords = filterAndSortDecants(items, { gender, query, weather, dnaHouse, brand, accord: "all", lang });
   const accords = { all: forAccords.length };
   for (const acc of ["fresh", "sweet", "spicy", "woody", "smoky", "fruity", "floral"]) {
     accords[acc] = forAccords.filter((i) => (i.accords || []).includes(acc)).length;
   }
 
-  const forDna = filterAndSortDecants(items, { query, weather, accord, brand, dnaHouse: "all", lang });
+  const forDna = filterAndSortDecants(items, { gender, query, weather, accord, brand, dnaHouse: "all", lang });
   const dna = { all: forDna.length };
   for (const it of forDna) {
     if (it.disputed) continue;
@@ -655,7 +679,7 @@ export function computeFacetCounts(items, filters = {}) {
     dna[h] = (dna[h] || 0) + 1;
   }
 
-  const forBrands = filterAndSortDecants(items, { query, weather, accord, dnaHouse, brand: "all", lang });
+  const forBrands = filterAndSortDecants(items, { gender, query, weather, accord, dnaHouse, brand: "all", lang });
   const brands = {};
   for (const it of forBrands) {
     brands[it.brand] = (brands[it.brand] || 0) + 1;
