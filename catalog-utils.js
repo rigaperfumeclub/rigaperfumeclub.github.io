@@ -3,7 +3,7 @@
  * phonetic multilingual search (exact-first ranking + symbol tolerance + Cyrillic transliteration),
  * honest facet counts, smart Inspired-by resolution, modal history mode, sorting, bag math, and Telegram orders.
  */
-import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js?v=2107595745";
+import { ACCORD_DICT, NOTE_DICT, getAllNoteForms } from "./notes-i18n.js?v=10b763e206";
 
 export const CHANNEL_HANDLES = {
   en: "rigaperfumeclubeng",
@@ -555,6 +555,16 @@ function scoreTokenMatch(index, tokenObj) {
   return -1;
 }
 
+/** A group of ticked values: [] or "all" means the whole group, one string is an old single choice. */
+export function toList(value) {
+  if (Array.isArray(value)) return value;
+  return value && value !== "all" ? [value] : [];
+}
+
+export function toggleValue(list, value) {
+  return list.includes(value) ? list.filter((v) => v !== value) : [...list, value];
+}
+
 export function filterAndSortDecants(items, options = {}) {
   const {
     query = "",
@@ -571,6 +581,10 @@ export function filterAndSortDecants(items, options = {}) {
   const isStrictNoteOrAccord = Boolean(cleanFullQuery && KNOWN_NOTE_ACCORD_PHRASES.has(cleanFullQuery));
   const queryTokens = isStrictNoteOrAccord ? [] : parseQueryTokens(query);
 
+  const brands = toList(brand);
+  const accords = toList(accord);
+  const houses = toList(dnaHouse);
+
   const scored = [];
   for (const item of items) {
     const inspired = getLocalizedField(item.inspired_by, lang);
@@ -578,17 +592,14 @@ export function filterAndSortDecants(items, options = {}) {
     const bucket = getWeatherBucket(item.seasons);
 
     if (!matchesGender(item, gender)) continue;
-    if (brand && brand !== "all" && item.brand !== brand) continue;
-    if (accord && accord !== "all" && !(item.accords || []).includes(accord)) continue;
+    if (brands.length && !brands.includes(item.brand)) continue;
+    if (accords.length && !accords.some((a) => (item.accords || []).includes(a))) continue;
     if (weather && weather !== "all") {
       if (bucket === "unknown") continue;
       if (weather === "warm" && bucket === "cool") continue;
       if (weather === "cool" && bucket === "warm") continue;
     }
-    if (dnaHouse && dnaHouse !== "all") {
-      if (item.disputed) continue;
-      if (house !== dnaHouse) continue;
-    }
+    if (houses.length && (item.disputed || !houses.includes(house))) continue;
 
     let maxTier = 0;
     if (isStrictNoteOrAccord) {

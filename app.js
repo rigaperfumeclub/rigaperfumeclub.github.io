@@ -11,7 +11,8 @@ import {
   getLocalizedField,
   resolveInspiredAction,
   resolveModalCloseMode,
-} from "./catalog-utils.js?v=2107595745";
+  toggleValue,
+} from "./catalog-utils.js?v=10b763e206";
 import {
   ACCORD_KEYS,
   I18N,
@@ -20,11 +21,21 @@ import {
   loadBag,
   saveBag,
   saveLang,
-} from "./i18n.js?v=2107595745";
-import { mountSharedOverlays } from "./shared-drawer.js?v=2107595745";
+} from "./i18n.js?v=10b763e206";
+import { mountSharedOverlays } from "./shared-drawer.js?v=10b763e206";
 
 const LANGS = ["en", "lv", "ru"];
-const SORT_KEYS = ["sortPopular", "sortRating", "sortDna", "sortBrand", "sortNewest", "sortName"];
+const SORTS = [
+  ["popular", "sortPopular"],
+  ["rating", "sortRating"],
+  ["newest", "sortNewest"],
+  ["brand", "sortBrand"],
+  ["name", "sortName"],
+  ["dna", "sortDna"],
+];
+// The groups where several values can be ticked at once: state key -> URL key
+const MULTI = { accord: "accord", brand: "brand", dnaHouse: "dna" };
+const SHORT_LIST = 6;
 
 function scrollBehavior() {
   return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
@@ -41,16 +52,16 @@ function stableLabelHtml(getText, activeLang, align = "start") {
 
 function readFiltersFromUrl() {
   const p = new URLSearchParams(window.location.search);
-  const validSorts = new Set(["popular", "rating", "dna", "brand", "newest", "name"]);
+  const validSorts = new Set(SORTS.map(([key]) => key));
   const rawLang = (p.get("lang") || "").toLowerCase();
   return {
     lang: LANGS.includes(rawLang) ? rawLang : "",
     query: p.get("q") || "",
     gender: ["men", "women"].includes(p.get("for")) ? p.get("for") : "all",
     weather: ["warm", "cool"].includes(p.get("weather")) ? p.get("weather") : "all",
-    accord: ACCORD_KEYS.includes(p.get("accord")) ? p.get("accord") : "all",
-    dnaHouse: p.get("dna") && p.get("dna") !== "original" ? p.get("dna") : "all",
-    brand: p.get("brand") || "all",
+    accord: p.getAll("accord").filter((a) => a !== "all" && ACCORD_KEYS.includes(a)),
+    dnaHouse: p.getAll("dna").filter((h) => h && h !== "all" && h !== "original"),
+    brand: p.getAll("brand").filter((b) => b && b !== "all"),
     sort: validSorts.has(p.get("sort")) ? p.get("sort") : "popular",
     scent: p.get("scent") || "",
   };
@@ -68,6 +79,7 @@ const state = {
   dnaHouse: initialUrl.dnaHouse,
   brand: initialUrl.brand,
   sort: initialUrl.sort,
+  expanded: { brand: false, dnaHouse: false },
   bag: loadBag(),
   loadError: false,
   activeScentId: "",
@@ -84,9 +96,10 @@ function buildUrl() {
   setOrDel("q", state.query.trim(), "");
   setOrDel("for", state.gender, "all");
   setOrDel("weather", state.weather, "all");
-  setOrDel("accord", state.accord, "all");
-  setOrDel("dna", state.dnaHouse, "all");
-  setOrDel("brand", state.brand, "all");
+  for (const [key, param] of Object.entries(MULTI)) {
+    url.searchParams.delete(param);
+    for (const value of state[key]) url.searchParams.append(param, value);
+  }
   setOrDel("sort", state.sort, "popular");
   setOrDel("scent", state.activeScentId, "");
   return url;
@@ -132,11 +145,7 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyNoteFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
-      state.gender = "all";
-      state.weather = "all";
-      state.accord = "all";
-      state.dnaHouse = "all";
-      state.brand = "all";
+      clearChoices();
       syncSearchInputs(action.note);
       syncUrl(false);
       syncDocumentTitle();
@@ -147,17 +156,7 @@ const overlays = mountSharedOverlays(
     } else if (action.type === "applyInspiredFromModal") {
       state.activeScentId = "";
       state.modalPushedHistory = false;
-      state.gender = "all";
-      state.weather = "all";
-      state.accord = "all";
-      state.brand = "all";
-      if (action.mode === "dnaHouse") {
-        syncSearchInputs("");
-        state.dnaHouse = action.value;
-      } else {
-        state.dnaHouse = "all";
-        syncSearchInputs(action.value);
-      }
+      showOriginal(action.mode, action.value);
       syncUrl(false);
       syncDocumentTitle();
       renderSidebar();
@@ -275,14 +274,16 @@ function getDnaHouseRows(dnaCounts) {
   return rows;
 }
 
+function choiceLabel(key, value) {
+  if (key === "accord") return d().accords[value];
+  return key === "dnaHouse" && value === "other" ? d().otherNiche : value;
+}
+
 function getDynamicHeading() {
   const dict = d();
-  if (state.dnaHouse !== "all") {
-    if (state.dnaHouse === "other") return dict.otherNiche;
-    return state.dnaHouse;
-  }
-  if (state.brand !== "all") return state.brand;
-  if (state.accord !== "all") return dict.accords[state.accord];
+  const ticked = Object.keys(MULTI).flatMap((key) => state[key].map((value) => choiceLabel(key, value)));
+  if (ticked.length > 1) return dict.pageTitle;
+  if (ticked.length === 1) return ticked[0];
   if (state.gender !== "all") return state.gender === "men" ? dict.genderMen : dict.genderWomen;
   if (state.weather === "warm") return dict.weatherWarm;
   if (state.weather === "cool") return dict.weatherCool;
@@ -298,8 +299,6 @@ function renderStatic() {
   document.getElementById("sidebar").setAttribute("aria-label", dict.ariaFilters);
   document.getElementById("closeSidebarBtn").setAttribute("aria-label", dict.ariaClose);
   document.getElementById("bagBtn").setAttribute("aria-label", dict.ariaCart);
-  document.getElementById("brandSelect").setAttribute("aria-label", dict.brandLabel);
-  document.getElementById("dnaSelect").setAttribute("aria-label", dict.dnaLabel);
 
   // Zero-shift header & sort labels: reserve exact grid width of the longest language
   document.getElementById("navHowToLink").innerHTML = stableLabelHtml((l) => I18N[l].navHowTo, state.lang, "start");
@@ -344,22 +343,14 @@ function renderStatic() {
     b.setAttribute("aria-pressed", String(active));
   });
 
-  document.getElementById("sortLabel").innerHTML = stableLabelHtml((l) => I18N[l].sortLabel, state.lang, "end");
-  const sizer = document.getElementById("sortSelectSizer");
-  if (!sizer.hasChildNodes()) {
-    sizer.innerHTML = LANGS.flatMap((l) => SORT_KEYS.map((k) => `<span>${esc(I18N[l][k])}</span>`)).join("");
+  document.getElementById("sortLabel").textContent = dict.sortLabel;
+  document.getElementById("mobileSortSelect").setAttribute("aria-label", dict.sortLabel);
+  const options = SORTS.map(([key, name]) => `<option value="${key}">${esc(dict[name])}</option>`).join("");
+  for (const id of ["sortSelect", "mobileSortSelect"]) {
+    const select = document.getElementById(id);
+    select.innerHTML = options;
+    select.value = state.sort;
   }
-
-  const sortSel = document.getElementById("sortSelect");
-  sortSel.innerHTML = `
-    <option value="popular">${esc(dict.sortPopular)}</option>
-    <option value="rating">${esc(dict.sortRating)}</option>
-    <option value="dna">${esc(dict.sortDna)}</option>
-    <option value="brand">${esc(dict.sortBrand)}</option>
-    <option value="newest">${esc(dict.sortNewest)}</option>
-    <option value="name">${esc(dict.sortName)}</option>
-  `;
-  sortSel.value = state.sort;
 }
 
 function hasActiveFilters() {
@@ -367,9 +358,7 @@ function hasActiveFilters() {
     Boolean(state.query.trim()) ||
     state.gender !== "all" ||
     state.weather !== "all" ||
-    state.accord !== "all" ||
-    state.dnaHouse !== "all" ||
-    state.brand !== "all"
+    Object.keys(MULTI).some((key) => state[key].length > 0)
   );
 }
 
@@ -381,14 +370,8 @@ function renderActiveFilterChips() {
   if (state.weather !== "all") {
     chips.push(["weather", state.weather === "warm" ? dict.weatherWarm : dict.weatherCool]);
   }
-  if (state.brand !== "all") chips.push(["brand", state.brand]);
-  if (state.accord !== "all") chips.push(["accord", dict.accords[state.accord]]);
-  if (state.dnaHouse !== "all") {
-    const lbl =
-      state.dnaHouse === "other"
-        ? dict.otherNiche
-        : state.dnaHouse;
-    chips.push(["dnaHouse", lbl]);
+  for (const key of Object.keys(MULTI)) {
+    for (const value of state[key]) chips.push([key, choiceLabel(key, value), value]);
   }
 
   const wrap = document.getElementById("activeFilters");
@@ -401,10 +384,39 @@ function renderActiveFilterChips() {
   wrap.innerHTML =
     chips
       .map(
-        ([k, lbl]) =>
-          `<button type="button" class="af-chip" data-clear-chip="${k}">${esc(lbl)} <span class="af-x" aria-hidden="true">×</span></button>`,
+        ([k, lbl, value = ""]) =>
+          `<button type="button" class="af-chip" data-clear-chip="${k}" data-value="${esc(value)}">${esc(lbl)} <span class="af-x" aria-hidden="true">×</span></button>`,
       )
       .join("") + `<button type="button" class="af-clear" data-clear-chip="all">${esc(dict.clearFilters)}</button>`;
+}
+
+/** Rows keep their places: a value with nothing to show turns grey instead of disappearing. */
+function renderCheckList(id, key, rows) {
+  const dict = d();
+  const box = document.getElementById(id);
+  const focused = box.contains(document.activeElement) ? document.activeElement.value || "more" : "";
+  const canFold = key in state.expanded && rows.length > SHORT_LIST + 1;
+  const shown = canFold && !state.expanded[key] ? rows.filter(([value], i) => i < SHORT_LIST || state[key].includes(value)) : rows;
+
+  box.innerHTML =
+    shown
+      .map(([value, count]) => {
+        const on = state[key].includes(value);
+        return `
+      <label class="check-row">
+        <input type="checkbox" value="${esc(value)}" ${on ? "checked" : ""} ${count === 0 && !on ? "disabled" : ""} />
+        <span class="facet-name">${esc(choiceLabel(key, value))}</span>
+        <span class="facet-count num">${count}</span>
+      </label>`;
+      })
+      .join("") +
+    (canFold
+      ? `<button type="button" class="more-btn" aria-expanded="${state.expanded[key]}">${esc(state.expanded[key] ? dict.showLess : dict.showAll(rows.length))}</button>`
+      : "");
+
+  if (!focused) return;
+  const next = focused === "more" ? box.querySelector(".more-btn") : box.querySelector(`input[value="${CSS.escape(focused)}"]`);
+  next?.focus({ preventScroll: true });
 }
 
 function renderSidebar() {
@@ -441,44 +453,16 @@ function renderSidebar() {
     )
     .join("");
 
-  document.getElementById("accordList").innerHTML = ACCORD_KEYS.map((acc) => {
-    const count = counts.accords[acc] ?? 0;
-    return `
-      <button type="button" class="facet-row ${state.accord === acc ? "active" : ""}" data-accord="${acc}" ${count === 0 && state.accord !== acc ? "disabled" : ""}>
-        <span class="facet-name">${esc(dict.accords[acc])}</span>
-        <span class="facet-count num">${count}</span>
-      </button>`;
-  }).join("");
+  renderCheckList("accordList", "accord", ACCORD_KEYS.filter((key) => key !== "all").map((key) => [key, counts.accords[key] ?? 0]));
 
-  const allBrands = [...new Set(state.items.map((i) => i.brand))].sort((a, b) => a.localeCompare(b));
-  const brandSel = document.getElementById("brandSelect");
-  brandSel.innerHTML = `<option value="all">${esc(dict.brandAll)}</option>`;
-  for (const b of allBrands) {
-    const c = counts.brands[b] || 0;
-    if (c === 0 && state.brand !== b) continue;
-    const opt = document.createElement("option");
-    opt.value = b;
-    opt.textContent = `${b} (${c})`;
-    brandSel.appendChild(opt);
-  }
-  brandSel.value = state.brand;
+  const perBrand = new Map();
+  for (const item of state.items) perBrand.set(item.brand, (perBrand.get(item.brand) || 0) + 1);
+  const brandRows = [...perBrand]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([brand]) => [brand, counts.brands[brand] || 0]);
+  renderCheckList("brandList", "brand", brandRows);
 
-  const dnaSel = document.getElementById("dnaSelect");
-  dnaSel.innerHTML = "";
-  for (const [key, count] of getDnaHouseRows(counts.dna)) {
-    if (key !== "all" && count === 0 && state.dnaHouse !== key) continue;
-    const label =
-      key === "all"
-        ? dict.dnaAll
-        : key === "other"
-          ? dict.otherNiche
-          : key;
-    const opt = document.createElement("option");
-    opt.value = key;
-    opt.textContent = key === "all" ? label : `${label} (${count})`;
-    dnaSel.appendChild(opt);
-  }
-  dnaSel.value = state.dnaHouse;
+  renderCheckList("dnaList", "dnaHouse", getDnaHouseRows(counts.dna).filter(([key]) => key !== "all"));
 
   const dirty = hasActiveFilters();
   const resetBtn = document.getElementById("resetBtn");
@@ -587,6 +571,29 @@ function syncSearchInputs(val) {
   if (mobile.value !== val) mobile.value = val;
 }
 
+function clearChoices() {
+  state.gender = "all";
+  state.weather = "all";
+  for (const key of Object.keys(MULTI)) state[key] = [];
+}
+
+/** "Similar to …" on a card or in the scent window: its whole house, or a search for that one original. */
+function showOriginal(mode, value) {
+  clearChoices();
+  syncSearchInputs(mode === "dnaHouse" ? "" : value);
+  if (mode === "dnaHouse") state.dnaHouse = [value];
+}
+
+/** Redraw after any choice; deep in the page, go back to where the results start. */
+function applyChoices() {
+  syncUrl(false);
+  renderSidebar();
+  renderGrid();
+  const results = document.getElementById("resultsHead");
+  const top = results.getBoundingClientRect().top + window.scrollY - document.querySelector(".topbar").offsetHeight - 12;
+  if (window.scrollY > top) window.scrollTo({ top });
+}
+
 let sidebarTriggerEl = null;
 
 function openSidebarDrawer() {
@@ -611,14 +618,8 @@ function closeSidebarDrawer() {
 
 function resetFilters() {
   syncSearchInputs("");
-  state.gender = "all";
-  state.weather = "all";
-  state.accord = "all";
-  state.dnaHouse = "all";
-  state.brand = "all";
-  syncUrl(false);
-  renderSidebar();
-  renderGrid();
+  clearChoices();
+  applyChoices();
 }
 
 function bind() {
@@ -653,9 +654,7 @@ function bind() {
 
   const onSearch = (e) => {
     syncSearchInputs(e.target.value);
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
+    applyChoices();
   };
   document.getElementById("searchInput").addEventListener("input", onSearch);
   document.getElementById("mobileSearchInput").addEventListener("input", onSearch);
@@ -664,48 +663,37 @@ function bind() {
     const b = e.target.closest("[data-gender]");
     if (!b) return;
     state.gender = b.dataset.gender;
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
+    applyChoices();
   });
 
   document.getElementById("weatherSeg").addEventListener("click", (e) => {
     const b = e.target.closest("[data-weather]");
     if (!b) return;
     state.weather = b.dataset.weather;
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
+    applyChoices();
   });
 
-  document.getElementById("accordList").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-accord]");
-    if (!b || b.disabled) return;
-    state.accord = b.dataset.accord;
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
-  });
+  for (const [id, key] of [["accordList", "accord"], ["brandList", "brand"], ["dnaList", "dnaHouse"]]) {
+    const box = document.getElementById(id);
+    box.addEventListener("change", (e) => {
+      state[key] = toggleValue(state[key], e.target.value);
+      applyChoices();
+    });
+    box.addEventListener("click", (e) => {
+      if (!e.target.closest(".more-btn")) return;
+      state.expanded[key] = !state.expanded[key];
+      renderSidebar();
+    });
+  }
 
-  document.getElementById("brandSelect").addEventListener("change", (e) => {
-    state.brand = e.target.value;
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
-  });
-
-  document.getElementById("dnaSelect").addEventListener("change", (e) => {
-    state.dnaHouse = e.target.value;
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
-  });
-
-  document.getElementById("sortSelect").addEventListener("change", (e) => {
-    state.sort = e.target.value;
-    syncUrl(false);
-    renderGrid();
-  });
+  for (const id of ["sortSelect", "mobileSortSelect"]) {
+    document.getElementById(id).addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      document.getElementById("sortSelect").value = state.sort;
+      document.getElementById("mobileSortSelect").value = state.sort;
+      applyChoices();
+    });
+  }
 
   document.getElementById("activeFilters").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-clear-chip]");
@@ -713,10 +701,8 @@ function bind() {
     const key = btn.dataset.clearChip;
     if (key === "all") return resetFilters();
     if (key === "query") syncSearchInputs("");
-    else state[key] = "all";
-    syncUrl(false);
-    renderSidebar();
-    renderGrid();
+    else state[key] = key in MULTI ? toggleValue(state[key], btn.dataset.value) : "all";
+    applyChoices();
   });
 
   document.getElementById("resetBtn").addEventListener("click", () => {
@@ -752,17 +738,7 @@ function bind() {
     if (inspBtn) {
       const mode = inspBtn.dataset.inspMode;
       const val = inspBtn.dataset.inspVal;
-      state.gender = "all";
-      state.weather = "all";
-      state.accord = "all";
-      state.brand = "all";
-      if (mode === "dnaHouse") {
-        syncSearchInputs("");
-        state.dnaHouse = val;
-      } else {
-        state.dnaHouse = "all";
-        syncSearchInputs(val);
-      }
+      showOriginal(mode, val);
       syncUrl(true);
       renderSidebar();
       renderGrid();

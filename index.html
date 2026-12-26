@@ -18,9 +18,9 @@
   <meta name="twitter:image" content="https://rigaperfumeclub.github.io/og-cover.jpg" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="fonts.css?v=2107595745" />
-  <link rel="stylesheet" href="shared-overlays.css?v=2107595745" />
-  <link rel="stylesheet" href="styles.css?v=2107595745" />
+  <link rel="stylesheet" href="fonts.css?v=10b763e206" />
+  <link rel="stylesheet" href="shared-overlays.css?v=10b763e206" />
+  <link rel="stylesheet" href="styles.css?v=10b763e206" />
 </head>
 <body>
   <header class="topbar">
@@ -52,11 +52,6 @@
     </div>
   </header>
 
-  <div class="page-head">
-    <h1 class="page-title" id="pageTitle">Dekantu katalogs</h1>
-    <a href="https://t.me/rigaperfumeclublv?direct" class="mobile-contact-btn" id="mobileContactBtn" target="_blank" rel="noopener noreferrer">Saziņa</a>
-  </div>
-
   <div class="shell" id="catalogSection">
     <aside class="sidebar" id="sidebar" aria-label="Filtri">
       <div class="sidebar-head">
@@ -77,6 +72,11 @@
           <input type="search" id="searchInput" autocomplete="off" spellcheck="false" />
         </div>
 
+        <div class="sort-field">
+          <span class="sort-label" id="sortLabel"></span>
+          <select id="sortSelect" aria-labelledby="sortLabel"></select>
+        </div>
+
         <div class="facet-group">
           <p class="sr-only" id="genderHeading">Kam</p>
           <div class="weather-seg" id="genderSeg" role="group" aria-labelledby="genderHeading"></div>
@@ -87,19 +87,19 @@
           <div class="weather-seg" id="weatherSeg" role="group" aria-labelledby="weatherHeading"></div>
         </div>
 
-        <div class="facet-group is-families">
-          <p class="sr-only" id="familyHeading">Virziens</p>
+        <div class="facet-group" role="group" aria-labelledby="familyHeading">
+          <p class="facet-title" id="familyHeading">Virziens</p>
           <div class="facet-list" id="accordList"></div>
         </div>
 
-        <div class="facet-group">
-          <p class="sr-only" id="brandHeading">Zīmols</p>
-          <select class="facet-select" id="brandSelect" aria-label="Zīmols"></select>
+        <div class="facet-group" role="group" aria-labelledby="brandHeading">
+          <p class="facet-title" id="brandHeading">Zīmols</p>
+          <div class="facet-list" id="brandList"></div>
         </div>
 
-        <div class="facet-group">
-          <p class="sr-only" id="dnaHeading">Oriģināla nams</p>
-          <select class="facet-select" id="dnaSelect" aria-label="Oriģināla nams"></select>
+        <div class="facet-group" role="group" aria-labelledby="dnaHeading">
+          <p class="facet-title" id="dnaHeading">Līdzīgs</p>
+          <div class="facet-list" id="dnaList"></div>
         </div>
       </div>
 
@@ -111,7 +111,12 @@
     <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
 
     <main class="main">
-      <div class="main-head">
+      <div class="page-head">
+        <h1 class="page-title" id="pageTitle">Dekantu katalogs</h1>
+        <a href="https://t.me/rigaperfumeclublv?direct" class="mobile-contact-btn" id="mobileContactBtn" target="_blank" rel="noopener noreferrer">Saziņa</a>
+      </div>
+
+      <div class="main-head" id="resultsHead">
         <div class="page-meta-row">
           <p class="page-sub" id="pageSub" aria-live="polite"></p>
           <div class="active-filters" id="activeFilters" hidden></div>
@@ -130,13 +135,7 @@
               <span id="mobileFilterLabel">Filtri</span>
               <span class="filter-dot" id="mobileFilterDot" hidden></span>
             </button>
-            <label class="sort-wrap">
-              <span class="sort-label" id="sortLabel"></span>
-              <span class="stable-select-wrap" id="sortSelectWrap">
-                <span class="stable-select-sizer" id="sortSelectSizer" aria-hidden="true"></span>
-                <select id="sortSelect"></select>
-              </span>
-            </label>
+            <select id="mobileSortSelect"></select>
           </div>
         </div>
       </div>
@@ -161,6 +160,6 @@
     </div>
   </section>
 
-  <script type="module" src="app.js?v=2107595745"></script>
+  <script type="module" src="app.js?v=10b763e206"></script>
 </body>
 </html>
